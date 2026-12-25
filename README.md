@@ -1,6 +1,6 @@
 # Digital IC Design Diploma – Portfolio
 
-This repo aggregates ~50 Verilog modules across 11 assignments, plus two capstone projects:
+This repo aggregates Verilog RTL designs and SystemVerilog verification exercises, plus two capstone projects:
 - **Project 1:** Spartan-6 DSP48A1 slice design & flow (QuestaSim + Vivado)
                   https://github.com/AhmedNour26/spartan6-dsp48a1-design
 - **Project 2:** SPI Slave with Single-Port RAM (FSM encodings + implementation flow)
@@ -22,7 +22,7 @@ This repo aggregates ~50 Verilog modules across 11 assignments, plus two capston
 
 ## Modules by Assignment
 
-Here is a comprehensive list of the Verilog modules I implemented across the diploma assignments.  
+The original RTL exercises are grouped below. Additional verification assignments are listed in the next section.
 
 
 ### Assignment 1
@@ -70,3 +70,26 @@ Here is a comprehensive list of the Verilog modules I implemented across the dip
 - `ram_single_port` — single-port synchronous RAM
 - `fifo_buffer` — FIFO buffer
 
+## Additional Verification Assignments
+
+The following folders extend the RTL exercises with SystemVerilog testbenches and verification environments. Folder names ending in `_extra_ver` contain additional exercises.
+
+| Folder | Topics |
+| --- | --- |
+| `Assignment_1_ver` | Adder, priority encoder, 4-bit ALU and DSP modules with testbenches |
+| `Assignment_1_extra_ver` | D flip-flop and two SystemVerilog testbenches |
+| `Assignment_2_ver` | Counter, ALSU, dynamic-array testbench and traffic-light controller testbench |
+| `Assignment_2_extra_ver` | ALU and sequence-detection FSM verification |
+| `Assignment_3_ver` | Sequential ALU, counter, ALSU and memory verification |
+| `Assignment_3_extra_ver` | Adder and FSM verification with additional SystemVerilog exercises |
+| `Assignment_4_ver` | ALSU verification, counter assertions and configuration exercises |
+| `Assignment_4_extra_ver` | Priority encoder and ALU verification |
+| `Assignment_5_ver` | Class-based ALSU testbench with interface, driver, environment, configuration and test |
+| `Assignment_6_ver` | ALSU verification with sequences, sequencer, agent, driver, monitor, scoreboard, coverage and assertions |
+| `Assignment_6_extra_ver` | Extended ALSU and shift-register verification environments with separate agents, monitors, scoreboards and coverage |
+
+## Running the Verification Examples
+
+Open the desired assignment folder in QuestaSim or ModelSim and inspect its `run.do` file. From the simulator transcript, change to that folder and run `do run.do`. Some exercises include additional `.do` scripts for individual testbenches or waveforms. Use the script corresponding to the exercise you want to simulate.
+
+The SystemVerilog class-based environments require a simulator with SystemVerilog support. Review the transcript and waveforms for test results. For synthesis and implementation examples, see the linked capstone repositories.
