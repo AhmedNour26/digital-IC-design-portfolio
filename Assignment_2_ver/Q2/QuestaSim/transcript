@@ -1,0 +1,49 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 21:11:20 on Sep 04,2025
+# vlog -reportprogress 300 counter.v counter_pkg.sv counter_tb.sv "+cover" -covercells 
+# -- Compiling module counter
+# -- Compiling package counter_pkg
+# -- Compiling module counter_tb
+# -- Importing package counter_pkg
+# 
+# Top level modules:
+# 	counter_tb
+# End time: 21:11:20 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.counter_tb -coverage 
+# Start time: 21:11:20 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.counter_pkg(fast)
+# Loading work.counter_tb(fast)
+# Loading work.counter(fast)
+# test is done errors found =           0, correct found =         100
+# ** Note: $stop    : counter_tb.sv(46)
+#    Time: 1010 ns  Iteration: 1  Instance: /counter_tb
+# Break in Module counter_tb at counter_tb.sv line 46
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:11:35 on Sep 04,2025
+# vcover report counter_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:11:35 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit
+# Saving coverage database on exit...
+# End time: 21:13:20 on Sep 04,2025, Elapsed time: 0:02:00
+# Errors: 0, Warnings: 0

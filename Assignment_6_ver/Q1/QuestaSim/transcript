@@ -1,0 +1,413 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 03:26:34 on Oct 04,2025
+# vlog -reportprogress 300 -f src_files.list "+cover" -covercells 
+# -- Compiling module ALSU
+# -- Compiling package pkg_shared
+# -- Compiling interface ALSU_if
+# -- Importing package pkg_shared
+# -- Compiling package pkg_seq_item
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# ** Note: (vlog-2286) alsu_seq_item.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package pkg_sequence
+# -- Importing package pkg_seq_item
+# -- Compiling package pkg_sequencer
+# -- Compiling package pkg_config
+# -- Compiling package pkg_driver
+# -- Compiling package pkg_monitor
+# -- Compiling package pkg_alsu_agent
+# -- Importing package pkg_config
+# -- Importing package pkg_driver
+# -- Importing package pkg_monitor
+# -- Importing package pkg_sequencer
+# -- Compiling package pkg_coverage
+# ** Warning: alsu_coverage.sv(75): (vlog-13203) option.cross_auto_bin_max = 0 setting is non-LRM compliant. No auto cross bins will be generated.
+# ** Warning: alsu_coverage.sv(79): (vlog-13203) option.cross_auto_bin_max = 0 setting is non-LRM compliant. No auto cross bins will be generated.
+# -- Compiling package pkg_scoreboard
+# -- Compiling package pkg_env
+# -- Importing package pkg_alsu_agent
+# -- Importing package pkg_scoreboard
+# -- Importing package pkg_coverage
+# -- Compiling package pkg_test
+# -- Importing package pkg_env
+# -- Importing package pkg_sequence
+# -- Compiling module assertions
+# -- Compiling package top_sv_unit
+# -- Importing package pkg_test
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 03:26:34 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.top -classdebug -uvmcontrol=all -coverage 
+# Start time: 03:26:34 on Oct 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
+# Loading sv_std.std
+# Loading work.ALSU_if(fast)
+# Loading work.pkg_shared(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pkg_seq_item(fast)
+# Loading work.pkg_sequence(fast)
+# Loading work.pkg_coverage(fast)
+# Loading work.pkg_config(fast)
+# Loading work.pkg_scoreboard(fast)
+# Loading work.pkg_sequencer(fast)
+# Loading work.pkg_monitor(fast)
+# Loading work.pkg_driver(fast)
+# Loading work.pkg_alsu_agent(fast)
+# Loading work.pkg_env(fast)
+# Loading work.pkg_test(fast)
+# Loading work.top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.ALSU_if(fast__2)
+# Loading work.ALSU(fast)
+# Loading work.assertions(fast)
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test alsu_test...
+# UVM_INFO alsu_test.sv(38) @ 0: uvm_test_top [run_phase] Reset asserted
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO alsu_test.sv(40) @ 2: uvm_test_top [run_phase] Reset deasserted
+# UVM_INFO alsu_test.sv(43) @ 2: uvm_test_top [run_phase] Stimulus Generation started
+# UVM_INFO alsu_test.sv(45) @ 20002: uvm_test_top [run_phase] Stimulus Generation ended
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 20002: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO alsu_scoreboard.sv(160) @ 20002: uvm_test_top.env.sb [report_phase] Total succesful transaction: 10001
+# UVM_INFO alsu_scoreboard.sv(161) @ 20002: uvm_test_top.env.sb [report_phase] Total failed transaction: 0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   10
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [report_phase]     2
+# [run_phase]     4
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 20002 ns  Iteration: 61  Instance: /top
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# coverage exclude -src ALSU.sv -line 111 -code b
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 03:27:00 on Oct 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 03:27:00 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 03:28:01 on Oct 04,2025
+# vlog -reportprogress 300 -f src_files.list "+cover" -covercells 
+# -- Compiling module ALSU
+# -- Compiling package pkg_shared
+# -- Compiling interface ALSU_if
+# -- Importing package pkg_shared
+# -- Compiling package pkg_seq_item
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# ** Note: (vlog-2286) alsu_seq_item.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package pkg_sequence
+# -- Importing package pkg_seq_item
+# -- Compiling package pkg_sequencer
+# -- Compiling package pkg_config
+# -- Compiling package pkg_driver
+# -- Compiling package pkg_monitor
+# -- Compiling package pkg_alsu_agent
+# -- Importing package pkg_config
+# -- Importing package pkg_driver
+# -- Importing package pkg_monitor
+# -- Importing package pkg_sequencer
+# -- Compiling package pkg_coverage
+# ** Warning: alsu_coverage.sv(75): (vlog-13203) option.cross_auto_bin_max = 0 setting is non-LRM compliant. No auto cross bins will be generated.
+# ** Warning: alsu_coverage.sv(79): (vlog-13203) option.cross_auto_bin_max = 0 setting is non-LRM compliant. No auto cross bins will be generated.
+# -- Compiling package pkg_scoreboard
+# -- Compiling package pkg_env
+# -- Importing package pkg_alsu_agent
+# -- Importing package pkg_scoreboard
+# -- Importing package pkg_coverage
+# -- Compiling package pkg_test
+# -- Importing package pkg_env
+# -- Importing package pkg_sequence
+# -- Compiling module assertions
+# -- Compiling package top_sv_unit
+# -- Importing package pkg_test
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 03:28:01 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
+# Saving coverage database on exit...
+# End time: 03:28:13 on Oct 04,2025, Elapsed time: 0:01:39
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.top -classdebug -uvmcontrol=all -coverage 
+# Start time: 03:28:13 on Oct 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
+# Loading sv_std.std
+# Loading work.ALSU_if(fast)
+# Loading work.pkg_shared(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pkg_seq_item(fast)
+# Loading work.pkg_sequence(fast)
+# Loading work.pkg_coverage(fast)
+# Loading work.pkg_config(fast)
+# Loading work.pkg_scoreboard(fast)
+# Loading work.pkg_sequencer(fast)
+# Loading work.pkg_monitor(fast)
+# Loading work.pkg_driver(fast)
+# Loading work.pkg_alsu_agent(fast)
+# Loading work.pkg_env(fast)
+# Loading work.pkg_test(fast)
+# Loading work.top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.ALSU_if(fast__2)
+# Loading work.ALSU(fast)
+# Loading work.assertions(fast)
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test alsu_test...
+# UVM_INFO alsu_test.sv(38) @ 0: uvm_test_top [run_phase] Reset asserted
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO alsu_test.sv(40) @ 2: uvm_test_top [run_phase] Reset deasserted
+# UVM_INFO alsu_test.sv(43) @ 2: uvm_test_top [run_phase] Stimulus Generation started
+# UVM_INFO alsu_test.sv(45) @ 20002: uvm_test_top [run_phase] Stimulus Generation ended
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 20002: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO alsu_scoreboard.sv(160) @ 20002: uvm_test_top.env.sb [report_phase] Total succesful transaction: 10001
+# UVM_INFO alsu_scoreboard.sv(161) @ 20002: uvm_test_top.env.sb [report_phase] Total failed transaction: 0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   10
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [report_phase]     2
+# [run_phase]     4
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 20002 ns  Iteration: 61  Instance: /top
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 03:28:39 on Oct 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 03:28:39 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 03:58:52 on Oct 04,2025
+# vlog -reportprogress 300 -f src_files.list "+cover" -covercells 
+# -- Compiling module ALSU
+# -- Compiling package pkg_shared
+# -- Compiling interface ALSU_if
+# -- Importing package pkg_shared
+# -- Compiling package pkg_seq_item
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# ** Note: (vlog-2286) alsu_seq_item.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package pkg_sequence
+# -- Importing package pkg_seq_item
+# -- Compiling package pkg_sequencer
+# -- Compiling package pkg_config
+# -- Compiling package pkg_driver
+# -- Compiling package pkg_monitor
+# -- Compiling package pkg_alsu_agent
+# -- Importing package pkg_config
+# -- Importing package pkg_driver
+# -- Importing package pkg_monitor
+# -- Importing package pkg_sequencer
+# -- Compiling package pkg_coverage
+# ** Warning: alsu_coverage.sv(75): (vlog-13203) option.cross_auto_bin_max = 0 setting is non-LRM compliant. No auto cross bins will be generated.
+# ** Warning: alsu_coverage.sv(79): (vlog-13203) option.cross_auto_bin_max = 0 setting is non-LRM compliant. No auto cross bins will be generated.
+# -- Compiling package pkg_scoreboard
+# -- Compiling package pkg_env
+# -- Importing package pkg_alsu_agent
+# -- Importing package pkg_scoreboard
+# -- Importing package pkg_coverage
+# -- Compiling package pkg_test
+# -- Importing package pkg_env
+# -- Importing package pkg_sequence
+# -- Compiling module assertions
+# -- Compiling package top_sv_unit
+# -- Importing package pkg_test
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 03:58:53 on Oct 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2
+# Saving coverage database on exit...
+# End time: 03:59:01 on Oct 04,2025, Elapsed time: 0:30:48
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.top -classdebug -uvmcontrol=all -coverage 
+# Start time: 03:59:01 on Oct 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.ALSU_if(fast)
+# Loading work.pkg_shared(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pkg_seq_item(fast)
+# Loading work.pkg_sequence(fast)
+# Loading work.pkg_coverage(fast)
+# Loading work.pkg_config(fast)
+# Loading work.pkg_scoreboard(fast)
+# Loading work.pkg_sequencer(fast)
+# Loading work.pkg_monitor(fast)
+# Loading work.pkg_driver(fast)
+# Loading work.pkg_alsu_agent(fast)
+# Loading work.pkg_env(fast)
+# Loading work.pkg_test(fast)
+# Loading work.top_sv_unit(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.top(fast)
+# Loading work.ALSU_if(fast__2)
+# Loading work.ALSU(fast)
+# Loading work.assertions(fast)
+# Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(all)
+# UVM_INFO @ 0: reporter [RNTST] Running test alsu_test...
+# UVM_INFO alsu_test.sv(38) @ 0: uvm_test_top [run_phase] Reset asserted
+# **************************************************************************
+# * Questa UVM Transaction Recording Turned ON.                            *
+# * recording_detail has been set.                                         *
+# *  To turn off, set 'recording_detail' to off:                           *
+# * uvm_config_db#(int)            ::set(null, "", "recording_detail", 0); *
+# * uvm_config_db#(uvm_bitstream_t)::set(null, "", "recording_detail", 0); *
+# **************************************************************************
+# UVM_INFO alsu_test.sv(40) @ 2: uvm_test_top [run_phase] Reset deasserted
+# UVM_INFO alsu_test.sv(43) @ 2: uvm_test_top [run_phase] Stimulus Generation started
+# UVM_INFO alsu_test.sv(45) @ 20002: uvm_test_top [run_phase] Stimulus Generation ended
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 20002: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO alsu_scoreboard.sv(160) @ 20002: uvm_test_top.env.sb [report_phase] Total succesful transaction: 10001
+# UVM_INFO alsu_scoreboard.sv(161) @ 20002: uvm_test_top.env.sb [report_phase] Total failed transaction: 0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   10
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [report_phase]     2
+# [run_phase]     4
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 20002 ns  Iteration: 61  Instance: /top
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 03:59:25 on Oct 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 03:59:25 on Oct 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 04:04:24 on Oct 04,2025, Elapsed time: 0:05:23
+# Errors: 0, Warnings: 0
+quit

@@ -1,0 +1,64 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:24:34 on Aug 27,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# ** Error: adder_tb.sv(25): (vlog-2730) Undefined variable: 'errors'.
+# ** Error: adder_tb.sv(25): (vlog-2730) Undefined variable: 'corrects'.
+# End time: 20:24:34 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog adder.v adder_tb.sv  +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:25:22 on Aug 27,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 20:25:22 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 20:25:22 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.adder_tb(fast)
+# Loading work.adder(fast)
+# Test done number of Errors =           0 and correct was =         116
+# ** Note: $finish    : adder_tb.sv(61)
+#    Time: 3680 ns  Iteration: 1  Instance: /adder_tb
+# 1
+# Break in Module adder_tb at adder_tb.sv line 61
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:25:55 on Aug 27,2025
+# vcover report adder_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:25:55 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit 
+# Saving coverage database on exit...
+# End time: 20:32:01 on Aug 27,2025, Elapsed time: 0:06:39
+# Errors: 0, Warnings: 0

@@ -1,0 +1,94 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_3/Q4/QuestaSim
+T_opt
+!s110 1757619995
+VIOaYVKgSb^SVYeI1:LJkJ2
+Z2 04 9 4 work my_mem_tb fast 0
+=1-ac198e6a4ffa-68c3271b-148-60ec
+Z3 !s124 OEM100
+Z4 o-quiet -auto_acc_if_foreign -work work +acc
+Z5 tCvgOpt 0
+n@_opt
+Z6 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1757620051
+V2Ob:fGT4Q2GQmd`d6lID^0
+R2
+=1-ac198e6a4ffa-68c32753-1c-82a4
+R3
+R4
+R5
+n@_opt1
+R6
+vmy_mem
+Z7 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z8 !s110 1757620050
+!i10b 1
+!s100 fW22QcQ^nQBERY8316l]:2
+ITcO7Q[NV8DDMQ1VDU8f]h0
+S1
+R1
+w1757619444
+8my_mem.sv
+Fmy_mem.sv
+!i122 14
+L0 1 21
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z11 !s108 1757620050.000000
+Z12 !s107 my_mem_tb.sv|my_mem.sv|
+Z13 !s90 -reportprogress|300|my_mem.sv|my_mem_tb.sv|+cover|-covercells|
+!i113 0
+Z14 !s102 +cover -covercells
+Z15 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R5
+vmy_mem_tb
+R7
+R8
+!i10b 1
+!s100 mDLD7nVIDIzB[OBJUgzIc2
+IWzYgX]PHUUjTHAE978bJY1
+S1
+R1
+w1757619980
+8my_mem_tb.sv
+Fmy_mem_tb.sv
+!i122 14
+L0 1 81
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R5

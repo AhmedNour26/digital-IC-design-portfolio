@@ -1,0 +1,131 @@
+# 
+# 
+# 
+# 
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 01:05:04 on Sep 26,2025
+# vlog -reportprogress 300 ALU.v ALU_tb.sv "+cover" -covercells 
+# -- Compiling module ALU_4_bit
+# -- Compiling module ALU_tb
+# ** Error: ALU_tb.sv(141): (vlog-2730) Undefined variable: 'C_tb'.
+# ** Error: ALU_tb.sv(141): (vlog-2730) Undefined variable: 'Opcode_tb'.
+# ALU_tb.sv(168): Verilog Compiler exiting
+# End time: 01:05:04 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALU.v ALU_tb.sv  +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 01:06:36 on Sep 26,2025
+# vlog -reportprogress 300 ALU.v ALU_tb.sv "+cover" -covercells 
+# -- Compiling module ALU_4_bit
+# -- Compiling module ALU_tb
+# 
+# Top level modules:
+# 	ALU_tb
+# End time: 01:06:36 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALU_tb -coverage 
+# Start time: 01:06:36 on Sep 26,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.ALU_tb(fast)
+# Loading work.ALU_4_bit(fast)
+# test is done errors found =           0, correct found =          44
+# ** Note: $stop    : ALU_tb.sv(95)
+#    Time: 940 ns  Iteration: 1  Instance: /ALU_tb
+# Break in Module ALU_tb at ALU_tb.sv line 95
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 01:06:52 on Sep 26,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALU_tb.ucdb'.
+# End time: 01:06:52 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 01:12:50 on Sep 26,2025
+# vlog -reportprogress 300 ALU.v ALU_tb.sv "+cover" -covercells 
+# -- Compiling module ALU_4_bit
+# -- Compiling module ALU_tb
+# 
+# Top level modules:
+# 	ALU_tb
+# End time: 01:12:50 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 01:12:54 on Sep 26,2025, Elapsed time: 0:06:18
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALU_tb -coverage 
+# Start time: 01:12:54 on Sep 26,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.ALU_tb(fast)
+# Loading work.ALU_4_bit(fast)
+# test is done errors found =           0, correct found =          44
+# ** Note: $stop    : ALU_tb.sv(95)
+#    Time: 940 ns  Iteration: 1  Instance: /ALU_tb
+# Break in Module ALU_tb at ALU_tb.sv line 95
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 01:13:06 on Sep 26,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALU_tb.ucdb'.
+# End time: 01:13:06 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quti -sim 
+# invalid command name "quti"
+quit -sim
+# Saving coverage database on exit...
+# End time: 01:14:34 on Sep 26,2025, Elapsed time: 0:01:40
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 01:15:19 on Sep 26,2025
+# vlog -reportprogress 300 ALU.v ALU_tb.sv "+cover" -covercells 
+# -- Compiling module ALU_4_bit
+# -- Compiling module ALU_tb
+# 
+# Top level modules:
+# 	ALU_tb
+# End time: 01:15:19 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALU_tb -coverage 
+# Start time: 01:15:19 on Sep 26,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.ALU_tb(fast)
+# Loading work.ALU_4_bit(fast)
+# test is done errors found =           0, correct found =          44
+# ** Note: $stop    : ALU_tb.sv(95)
+#    Time: 940 ns  Iteration: 1  Instance: /ALU_tb
+# Break in Module ALU_tb at ALU_tb.sv line 95
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 01:15:31 on Sep 26,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 01:15:31 on Sep 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

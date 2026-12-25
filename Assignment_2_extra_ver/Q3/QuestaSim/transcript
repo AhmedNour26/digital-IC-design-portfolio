@@ -1,0 +1,637 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:37:05 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling module FSM_010_tb
+# ** Error: FSM_010_tb.sv(2): (vlog-13006) Could not find the package (pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg.sv(12): near ";": syntax error, unexpected ';', expecting ')'.
+# End time: 18:37:05 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:37:44 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling module FSM_010_tb
+# ** Error: FSM_010_tb.sv(2): (vlog-13006) Could not find the package (pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Compiling package pkg
+# ** Error: pkg.sv(15): (vlog-2730) Undefined variable: 'X'.
+# End time: 18:37:44 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:38:38 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling module FSM_010_tb
+# ** Error: FSM_010_tb.sv(2): (vlog-13006) Could not find the package (pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Compiling package pkg
+# End time: 18:38:38 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:39:31 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling module FSM_010_tb
+# ** Error: FSM_010_tb.sv(2): (vlog-13006) Could not find the package (FSM_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# -- Compiling package FSM_pkg
+# End time: 18:39:31 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog FSM_GM.v FSM_010.v FSM_010_tb.sv pkg.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:40:24 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# ** Error: FSM_010_tb.sv(18): (vlog-2110) Illegal reference to net "clk".
+# ** Error: FSM_010_tb.sv(20): (vlog-2110) Illegal reference to net "clk".
+# End time: 18:40:24 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:40:56 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:40:56 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:40:56 on Sep 04,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "FSM_010_GM(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "FSM_010(fast)".
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =         500
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 5 us  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# coverage exclude -du ALU_tb -togglenode corrects
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# coverage exclude -du ALU_tb -togglenode errors
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:41:12 on Sep 04,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALU_tb.ucdb'.
+# End time: 18:41:12 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:42:14 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:42:14 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:42:31 on Sep 04,2025, Elapsed time: 0:01:35
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:42:31 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =         500
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 5 us  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# coverage exclude -du ALU_tb -togglenode corrects
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# coverage exclude -du ALU_tb -togglenode errors
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:42:44 on Sep 04,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:42:44 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:45:21 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:45:21 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:45:30 on Sep 04,2025, Elapsed time: 0:02:59
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:45:31 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =         500
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 1004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# coverage exclude -du ALU_tb -togglenode corrects
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# coverage exclude -du ALU_tb -togglenode errors
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:45:40 on Sep 04,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:45:40 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:48:47 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:48:48 on Sep 04,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:48:57 on Sep 04,2025, Elapsed time: 0:03:26
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:48:57 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       10000
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 20004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# coverage exclude -du ALU_tb -togglenode corrects
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# coverage exclude -du ALU_tb -togglenode errors
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:49:08 on Sep 04,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:49:08 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage exclude -src FSM_010.v -line 42 -code s
+coverage exclude -src FSM_010.v -line 42 -code b
+coverage exclude -src FSM_010.v -line 42 -code b
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+#     * matching coverage data is already excluded.
+# 
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:52:26 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:52:26 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:52:33 on Sep 04,2025, Elapsed time: 0:03:36
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:52:33 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       10000
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 20004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# coverage exclude -du ALU_tb -togglenode corrects
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# coverage exclude -du ALU_tb -togglenode errors
+# ** UI-Msg: (vsim-4053) Design unit 'ALU_tb' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:52:42 on Sep 04,2025
+# vcover report ALU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:52:42 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:54:02 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:54:02 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:54:10 on Sep 04,2025, Elapsed time: 0:01:37
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:54:10 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       20000
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 40004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:54:21 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "FSM_010.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'FSM_010.ucdb'.
+# End time: 18:54:21 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:55:46 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 18:55:46 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:55:53 on Sep 04,2025, Elapsed time: 0:01:43
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 18:55:53 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =      100000
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 200004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:56:03 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:56:03 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:01:44 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 19:01:44 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 19:01:52 on Sep 04,2025, Elapsed time: 0:05:59
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 19:01:52 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =    10000000
+# ** Note: $stop    : FSM_010_tb.sv(41)
+#    Time: 20000004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 41
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 19:02:20 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 19:02:20 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:04:24 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 19:04:24 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 19:04:33 on Sep 04,2025, Elapsed time: 0:02:41
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 19:04:33 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       10000
+# ** Note: $stop    : FSM_010_tb.sv(49)
+#    Time: 24003 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 49
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 19:04:57 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 19:04:57 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:05:21 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 19:05:21 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 19:05:29 on Sep 04,2025, Elapsed time: 0:00:56
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 19:05:29 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       12000
+# ** Note: $stop    : FSM_010_tb.sv(50)
+#    Time: 24004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 50
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 19:05:40 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 19:05:40 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:07:45 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 19:07:45 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 19:07:53 on Sep 04,2025, Elapsed time: 0:02:24
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 19:07:53 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       13070
+# ** Note: $stop    : FSM_010_tb.sv(50)
+#    Time: 26144 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 50
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 19:08:14 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 19:08:14 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:09:46 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 19:09:46 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 19:09:54 on Sep 04,2025, Elapsed time: 0:02:01
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 19:09:54 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       15000
+# ** Note: $stop    : FSM_010_tb.sv(50)
+#    Time: 30004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 50
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 19:10:05 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 19:10:05 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:11:51 on Sep 04,2025
+# vlog -reportprogress 300 FSM_GM.v FSM_010.v pkg.sv FSM_010_tb.sv "+cover" -covercells 
+# -- Compiling module FSM_010_GM
+# -- Compiling module FSM_010
+# -- Compiling package FSM_pkg
+# -- Compiling module FSM_010_tb
+# -- Importing package FSM_pkg
+# 
+# Top level modules:
+# 	FSM_010_tb
+# End time: 19:11:51 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 19:12:01 on Sep 04,2025, Elapsed time: 0:02:07
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.FSM_010_tb -coverage 
+# Start time: 19:12:01 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.FSM_pkg(fast)
+# Loading work.FSM_010_tb(fast)
+# Loading work.FSM_010_GM(fast)
+# Loading work.FSM_010(fast)
+# test is done errors found =           0, correct found =       16000
+# ** Note: $stop    : FSM_010_tb.sv(51)
+#    Time: 32004 ns  Iteration: 1  Instance: /FSM_010_tb
+# Break in Module FSM_010_tb at FSM_010_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 19:12:12 on Sep 04,2025
+# vcover report FSM_010.ucdb -details -annotate -all -output coverage.txt 
+# End time: 19:12:12 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit
+# Saving coverage database on exit...
+# End time: 19:23:59 on Sep 04,2025, Elapsed time: 0:11:58
+# Errors: 0, Warnings: 0

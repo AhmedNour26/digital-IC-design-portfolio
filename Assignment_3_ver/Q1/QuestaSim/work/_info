@@ -1,0 +1,160 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_3/Q1/QuestaSim
+T_opt
+!s110 1757623701
+VDPM@0kClBSRnOHOkzOKK20
+04 6 4 work alu_tb fast 0
+=1-ac198e6a4ffa-68c33594-38f-6dac
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+valu_seq
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 DXx4 work 3 pkg 0 22 0Loc;ITkjng>B_P01B7L>3
+DXx4 work 15 alu_seq_sv_unit 0 22 14X_kITEZ16j[aUoWeIQ_0
+Z5 !s110 1757623673
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 Z33<aoL@DT3ZWBNb3k^FC2
+I>[a:VX8PSTm=BMA@le<Bn3
+!s105 alu_seq_sv_unit
+S1
+R1
+Z7 w1757622384
+Z8 8alu_seq.sv
+Z9 Falu_seq.sv
+!i122 5
+L0 2 19
+Z10 OL;L;2021.1;73
+31
+Z11 !s108 1757623673.000000
+Z12 !s107 alu_tb.sv|alu_seq.sv|pkg.sv|
+Z13 !s90 -reportprogress|300|pkg.sv|alu_seq.sv|alu_tb.sv|+cover|-covercells|
+!i113 0
+Z14 !s102 +cover -covercells
+Z15 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+Xalu_seq_sv_unit
+R3
+R4
+R5
+V14X_kITEZ16j[aUoWeIQ_0
+r1
+!s85 0
+!i10b 1
+!s100 Vi^>AbfPX6^i?XZ]>5;8Z0
+I14X_kITEZ16j[aUoWeIQ_0
+!i103 1
+S1
+R1
+R7
+R8
+R9
+!i122 5
+Z16 L0 1 0
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+valu_tb
+R3
+R3
+R4
+DXx4 work 14 alu_tb_sv_unit 0 22 9YYS_dIXi0zbk:Fikb[@d1
+R5
+R6
+r1
+!s85 0
+!i10b 1
+!s100 2N9bfnn:bneke0mSHQ40H0
+I40oAd<J>fTL=F[30a5RjZ3
+!s105 alu_tb_sv_unit
+S1
+R1
+Z17 w1757623626
+Z18 8alu_tb.sv
+Z19 Falu_tb.sv
+!i122 5
+L0 2 69
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+Xalu_tb_sv_unit
+R3
+R3
+R4
+R5
+V9YYS_dIXi0zbk:Fikb[@d1
+r1
+!s85 0
+!i10b 1
+!s100 BFZ`MCLF3SFCoMO^1]Oc_1
+I9YYS_dIXi0zbk:Fikb[@d1
+!i103 1
+S1
+R1
+R17
+R18
+R19
+!i122 5
+R16
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+Xpkg
+R3
+R5
+!i10b 1
+!s100 f`?2KSOQ9;ob92z]6L@GD0
+I0Loc;ITkjng>B_P01B7L>3
+S1
+R1
+w1757622729
+8pkg.sv
+Fpkg.sv
+!i122 5
+R16
+V0Loc;ITkjng>B_P01B7L>3
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2

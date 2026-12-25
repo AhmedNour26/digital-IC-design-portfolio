@@ -1,0 +1,76 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_4/Q4/QuestaSim
+T_opt
+!s110 1758830596
+VTSiS_M6MYaX7XjATAm2V53
+04 9 4 work config_tb fast 0
+=1-e88088df5efe-68d5a004-201-7bfc
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vconfig_reg
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1758830592
+!i10b 1
+!s100 6bfXA:jazf2nZa;mROfhQ1
+IUOeI]]=bHa[d<UYHF9l0;2
+!i119 1
+S1
+R1
+w1758161894
+8config_reg_buggy_questa.svp
+Fconfig_reg_buggy_questa.svp
+!i122 7
+L0 1 15
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1758830592.000000
+Z8 !s107 config_tb.sv|config_reg_buggy_questa.svp|
+Z9 !s90 -reportprogress|300|config_reg_buggy_questa.svp|config_tb.sv|+cover|-covercells|
+!i113 0
+Z10 !s102 +cover -covercells
+Z11 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vconfig_tb
+R3
+R4
+!i10b 1
+!s100 [o[<]z6:2>J7=RkLZ6[H63
+IOPNLizK03X`IC5I3_>:aF1
+S1
+R1
+w1758830584
+8config_tb.sv
+Fconfig_tb.sv
+!i122 7
+L0 1 107
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R2

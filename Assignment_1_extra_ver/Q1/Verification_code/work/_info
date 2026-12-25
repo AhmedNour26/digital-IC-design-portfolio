@@ -1,0 +1,120 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_1_extra/Q1/Verification_code
+T_opt
+!s110 1756966159
+Vfa90Nfo]gXmhM>F>9k`j33
+04 9 4 work dff_t1_tb fast 0
+=1-e88088df5efe-68b92d0f-5-531c
+Z2 !s124 OEM100
+Z3 o-quiet -auto_acc_if_foreign -work work +acc
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1756966667
+Vl;n_6@C_Z3ACHHiCT;Q8?0
+04 9 4 work dff_t2_tb fast 0
+=1-e88088df5efe-68b92f0a-374-5d5c
+R2
+R3
+R4
+n@_opt1
+R5
+R1
+vdff
+Z6 !s110 1756966862
+!i10b 1
+!s100 T]68c;@8amgiA9aKH7e350
+I1jG]NKEeBz[9jeW:RZbVn1
+R1
+w1756322204
+8dff.v
+Fdff.v
+!i122 22
+L0 1 17
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z9 !s108 1756966862.000000
+!s107 dff_t2_tb.sv|dff_t1_tb.sv|dff.v|
+Z10 !s90 -reportprogress|300|dff.v|dff_t1_tb.sv|dff_t2_tb.sv|+cover|-covercells|
+!i113 0
+Z11 !s102 +cover -covercells
+Z12 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+vdff_t1_tb
+Z13 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R6
+!i10b 1
+!s100 [USHc_IVTmiGlm`joFnBI0
+IQDcA7KgjQoc;1j[7I^:eh3
+S1
+R1
+w1756966155
+8dff_t1_tb.sv
+Fdff_t1_tb.sv
+!i122 22
+Z14 L0 1 73
+R7
+R8
+r1
+!s85 0
+31
+R9
+Z15 !s107 dff_t2_tb.sv|dff_t1_tb.sv|dff.v|
+R10
+!i113 0
+R11
+R12
+R4
+vdff_t2_tb
+R13
+R6
+!i10b 1
+!s100 1izEVRaVOL4;^ezJb?4690
+I_C[Z>@6WUVIX=izFSD6Bo0
+S1
+R1
+w1756966656
+8dff_t2_tb.sv
+Fdff_t2_tb.sv
+!i122 22
+R14
+R7
+R8
+r1
+!s85 0
+31
+R9
+R15
+R10
+!i113 0
+R11
+R12
+R4

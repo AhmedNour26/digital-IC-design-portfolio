@@ -1,0 +1,126 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_3/Q2/QuestaSim
+T_opt
+!s110 1757625185
+V9k`EK]z2__li7LQHT9dD=2
+04 10 4 work counter_tb fast 0
+=1-ac198e6a4ffa-68c33b61-2e1-724c
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vcounter
+Z3 !s110 1757625174
+!i10b 1
+!s100 6KNS9SJNGNGHjHGNlVNVA3
+I5SWaFzlg5]5S=dF?JO>jf1
+R1
+w1757624657
+8counter.v
+Fcounter.v
+!i122 2
+L0 1 28
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1757625174.000000
+Z7 !s107 pkg.sv|counter_tb.sv|counter.v|
+Z8 !s90 -reportprogress|300|counter.v|counter_tb.sv|pkg.sv|+cover|-covercells|
+!i113 0
+Z9 !s102 +cover -covercells
+Z10 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vcounter_tb
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z12 DXx4 work 3 pkg 0 22 5o^l0=5DLV5gbCe2MN=RW1
+DXx4 work 18 counter_tb_sv_unit 0 22 n00B?O0UYl[7Saj2UbCXL0
+R3
+R4
+r1
+!s85 0
+!i10b 1
+!s100 mh]<CX?e<H9EHldKG36HR2
+I9]PN5n=5zU=^fX67D3z=l1
+!s105 counter_tb_sv_unit
+S1
+R1
+Z13 w1757625139
+Z14 8counter_tb.sv
+Z15 Fcounter_tb.sv
+!i122 2
+L0 2 107
+R5
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R2
+Xcounter_tb_sv_unit
+R11
+R12
+R3
+Vn00B?O0UYl[7Saj2UbCXL0
+r1
+!s85 0
+!i10b 1
+!s100 hHiJk3T@:VCc8gb>C:A]E1
+In00B?O0UYl[7Saj2UbCXL0
+!i103 1
+S1
+R1
+R13
+R14
+R15
+!i122 2
+Z16 L0 1 0
+R5
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R2
+Xpkg
+R11
+R3
+!i10b 1
+!s100 YMBoZSgM_f7:15O:_XkXz1
+I5o^l0=5DLV5gbCe2MN=RW1
+S1
+R1
+w1757624781
+8pkg.sv
+Fpkg.sv
+!i122 2
+R16
+V5o^l0=5DLV5gbCe2MN=RW1
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R2

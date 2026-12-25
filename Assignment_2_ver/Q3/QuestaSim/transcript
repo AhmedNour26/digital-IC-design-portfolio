@@ -1,0 +1,1845 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:17:30 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:17:30 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 15:17:30 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 0c, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 04, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=1e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=0f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=34
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=04
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 20, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3e, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=34
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 06, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=10
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 1f, and found it=04
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=09
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# test is done errors found =         163, correct found =          37
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 400 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 15:17:46 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 15:17:46 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:27:26 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:27:26 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 15:27:36 on Sep 04,2025, Elapsed time: 0:10:06
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 15:27:36 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=3e
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=1e
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=0f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=34
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3a, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=04
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=3e
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=20
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 20, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=34
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= ffff, and found it= ffff , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=02
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=10
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 1f, and found it=04
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=20
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=09
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# test is done errors found =         125, correct found =          75
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 15:27:46 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 15:27:46 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:35:51 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(54): near "]": syntax error, unexpected ']'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(58): near "]": syntax error, unexpected ']'.
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# End time: 15:35:51 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:37:28 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:37:28 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 15:38:19 on Sep 04,2025, Elapsed time: 0:10:43
+# Errors: 1, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 15:38:19 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 04, and found it=39
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3b
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3e, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=1e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=0c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=04
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=37
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3b
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 06, and found it=03
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=03
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=07
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 38, and found it=38
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# test is done errors found =         123, correct found =          77
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 15:38:29 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 15:38:29 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:44:44 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:44:44 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 15:44:51 on Sep 04,2025, Elapsed time: 0:06:32
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 15:44:51 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 04, and found it=39
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3b
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=1e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=0c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=05
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=37
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3b
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 06, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=07
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 38, and found it=38
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# test is done errors found =         143, correct found =          57
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 15:45:00 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 15:45:00 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:53:19 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:53:19 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 15:53:27 on Sep 04,2025, Elapsed time: 0:08:36
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 15:53:27 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 04, and found it=39
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3b
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=1e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=0c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=05
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=37
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3b
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 06, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=07
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# test is done errors found =         117, correct found =          83
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 15:53:37 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 15:53:37 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:56:57 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# ** Error: ALSU_GM.v(64): (vlog-2110) Illegal reference to net "invalid".
+# ** Error: ALSU_GM.v(80): (vlog-2110) Illegal reference to net "invalid".
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# End time: 15:56:57 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:57:17 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:57:17 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 15:57:26 on Sep 04,2025, Elapsed time: 0:03:59
+# Errors: 1, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 15:57:26 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 04, and found it=39
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3b
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=20
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=1e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=0c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=05
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=37
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3b
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 06, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=3d
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=3f
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3c, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3c
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 03, and found it=03
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 01, and found it=07
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 3d, and found it=3d
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 02, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= ffff , as also the out was expected to be= 00, and found it=00
+# Error as was expected leds= ffff, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# test is done errors found =         147, correct found =          53
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 15:57:36 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 15:57:36 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:59:55 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 15:59:55 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 16:00:02 on Sep 04,2025, Elapsed time: 0:02:36
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:00:02 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 04, and found it=39
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3b
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=20
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=1e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=0c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 03, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=06
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=05
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=37
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3b
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=06
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 06, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=3f
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3a, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=03
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 02, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3d, and found it=3c
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3c, and found it=3e
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=02
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=01
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=07
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3f, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 3e, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 01, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=01
+# test is done errors found =          55, correct found =         145
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:00:12 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:00:12 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:03:29 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:03:29 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 16:03:37 on Sep 04,2025, Elapsed time: 0:03:35
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:03:37 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# test is done errors found =           2, correct found =         198
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:03:53 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:03:53 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# Causality operation skipped due to absence of debug database file
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:08:18 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:08:18 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 16:08:25 on Sep 04,2025, Elapsed time: 0:04:48
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:08:25 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 00, and found it=xx
+# test is done errors found =           1, correct found =         199
+# ** Note: $stop    : ALSU_tb.sv(48)
+#    Time: 2 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 48
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:08:35 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:08:35 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:11:55 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:11:55 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 16:12:04 on Sep 04,2025, Elapsed time: 0:03:39
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:12:04 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:12:15 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:12:15 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:13:08 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:13:08 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 16:13:15 on Sep 04,2025, Elapsed time: 0:01:11
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:13:15 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:13:24 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:13:24 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:13:58 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:13:58 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:14:05 on Sep 04,2025, Elapsed time: 0:00:50
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:14:06 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:14:15 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:14:15 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:14:43 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:14:43 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# DU name is not found.
+# End time: 16:14:50 on Sep 04,2025, Elapsed time: 0:00:44
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:14:50 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:15:00 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:15:00 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:15:29 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:15:29 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:15:49 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 16:15:49 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:15:55 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:15:55 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:16:03 on Sep 04,2025, Elapsed time: 0:01:13
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:16:03 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:16:13 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:16:13 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:20:42 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:20:42 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:20:49 on Sep 04,2025, Elapsed time: 0:04:46
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:20:49 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 08, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 08, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 04, and found it=00
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 0a, and found it=3a
+# test is done errors found =           5, correct found =         295
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:20:59 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:20:59 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+# Error: invalid command name "::.main_pane.dataflow.interior.cs.body.pw.df.c"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:29:59 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:29:59 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:30:08 on Sep 04,2025, Elapsed time: 0:09:19
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:30:08 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# Error as was expected leds= 0000, and found it= 0000 , as also the out was expected to be= 05, and found it=3d
+# Error as was expected leds= ffff, and found it= ffff , as also the out was expected to be= 04, and found it=3c
+# test is done errors found =           2, correct found =         298
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:30:17 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:30:17 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:32:40 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:32:40 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:32:48 on Sep 04,2025, Elapsed time: 0:02:40
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:32:48 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:32:57 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:32:57 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage exclude -src ALSU.v -line 76 -code b -item 2
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+coverage exclude -du ALSU -togglenode {cin_reg[1]}
+coverage exclude -src ALSU.v -line 76 -code b -item 2
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+coverage exclude -src ALSU.v -line 76 -code b
+coverage exclude -clear -src ALSU.v -code b -line 76
+coverage exclude -src ALSU.v -scope /ALSU_tb/DUT/#ALWAYS#23 -line 76 -code b -item 2
+# ** UI-Msg: (vsim-4053) Scope '/ALSU_tb/DUT/#ALWAYS#23' was not found or has null coverage data.
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+# no matching coverage data was found.
+# 
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:36:17 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:36:17 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage exclude -clear -du ALSU -togglenode {cin_reg[1]}
+coverage exclude -du ALSU -togglenode {cin_reg[1]}
+coverage exclude -du ALSU -togglenode {cin_reg[1]}
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+#     * matching coverage data is already excluded.
+#     * Unaffected toggles: /ALSU_tb/DUT/cin_reg[1]
+# 
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:42:31 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:42:31 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:42:39 on Sep 04,2025, Elapsed time: 0:09:51
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:42:39 on Sep 04,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:42:49 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:42:49 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage exclude -src ALSU.v -line 111 -code b
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:44:05 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:44:05 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage save ALSU_tb.ucdb -onexit -du ALSU
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:44:53 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:44:53 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:45:18 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:45:18 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:45:26 on Sep 04,2025, Elapsed time: 0:02:47
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:45:26 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:45:42 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:45:42 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage exclude -src ALSU.v -line 111 -code s
+coverage exclude -src ALSU.v -line 111 -code s
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+#     * matching coverage data is already excluded.
+# 
+coverage exclude -src ALSU.v -line 111 -code s
+# ** UI-Msg: (vsim-4036) The 'coverage exclude' command had no effect on some/all objects because
+#     * matching coverage data is already excluded.
+# 
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:48:53 on Sep 04,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 16:48:53 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:49:01 on Sep 04,2025, Elapsed time: 0:03:35
+# Errors: 0, Warnings: 2
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 16:49:01 on Sep 04,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 16
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 18
+# test is done errors found =           0, correct found =         300
+# ** Note: $stop    : ALSU_tb.sv(51)
+#    Time: 3 us  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 51
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:49:13 on Sep 04,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:49:13 on Sep 04,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit
+# Saving coverage database on exit...
+# End time: 17:13:55 on Sep 04,2025, Elapsed time: 0:24:54
+# Errors: 0, Warnings: 2

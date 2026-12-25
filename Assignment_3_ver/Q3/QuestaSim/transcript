@@ -1,0 +1,952 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:46:48 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(43): near "bins": syntax error, unexpected "SystemVerilog keyword 'bins'", expecting '.'.
+# -- Compiling module ALSU_tb
+# ** Error: ALSU_tb.sv(2): (vlog-13006) Could not find the package (pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Warning: (vlog-2051) coverage is still off at the end of file 'pkg_ALSU.sv'.
+# End time: 19:46:49 on Sep 11,2025, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 1
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:48:42 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(51): Variables of embedded Covergroup type 'cvr_gp' cannot be created.
+# ** Error: pkg_ALSU.sv(72): (vlog-2730) Undefined variable: 'cg'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(76): near "begin": syntax error, unexpected begin.
+# ** Error: (vlog-13069) pkg_ALSU.sv(96): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) pkg_ALSU.sv(114): near "begin": syntax error, unexpected begin.
+# ** Error: ALSU_tb.sv(3): Illegal to use typedef "ALSU_cc" as a variable.
+# ** Error: ALSU_tb.sv(11): Illegal to use typedef "ALSU_cc" as a variable.
+# ** Error: ALSU_tb.sv(15): (vlog-2730) Undefined variable: 'ALSU'.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: ALSU_tb.sv(25): (vlog-2730) Undefined variable: 'corrects'.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(31): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: (vlog-13069) ALSU_tb.sv(31): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: (vlog-13069) ALSU_tb.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(50): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: ALSU_tb.sv(56): (vlog-2730) Undefined variable: 'i'.
+# ** Error: (vlog-13069) ALSU_tb.sv(56): near ")": syntax error, unexpected ')'.
+# ** Error: (vlog-13069) ALSU_tb.sv(59): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(67): near "begin": syntax error, unexpected begin.
+# ** Error: ALSU_tb.sv(69): (vlog-2730) Undefined variable: 'errors'.
+# End time: 19:48:42 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 25, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:51:36 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(51): Variables of embedded Covergroup type 'cvr_gp' cannot be created.
+# ** Error: pkg_ALSU.sv(72): (vlog-2730) Undefined variable: 'cg'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(76): near "begin": syntax error, unexpected begin.
+# ** Error: (vlog-13069) pkg_ALSU.sv(96): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) pkg_ALSU.sv(114): near "begin": syntax error, unexpected begin.
+# ** Error: ALSU_tb.sv(3): Illegal to use typedef "ALSU_cc" as a variable.
+# ** Error: ALSU_tb.sv(11): Illegal to use typedef "ALSU_cc" as a variable.
+# ** Error: ALSU_tb.sv(15): (vlog-2730) Undefined variable: 'ALSU'.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: ALSU_tb.sv(25): (vlog-2730) Undefined variable: 'corrects'.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(31): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: (vlog-13069) ALSU_tb.sv(31): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: (vlog-13069) ALSU_tb.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(50): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: ALSU_tb.sv(56): (vlog-2730) Undefined variable: 'i'.
+# ** Error: (vlog-13069) ALSU_tb.sv(56): near ")": syntax error, unexpected ')'.
+# ** Error: (vlog-13069) ALSU_tb.sv(59): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(67): near "begin": syntax error, unexpected begin.
+# ** Error: ALSU_tb.sv(69): (vlog-2730) Undefined variable: 'errors'.
+# End time: 19:51:36 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 25, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:53:21 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(74): near "begin": syntax error, unexpected begin.
+# ** Error: (vlog-13069) pkg_ALSU.sv(94): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) pkg_ALSU.sv(112): near "begin": syntax error, unexpected begin.
+# ** Error: ALSU_tb.sv(3): Illegal to use typedef "ALSU_cc" as a variable.
+# ** Error: ALSU_tb.sv(11): Illegal to use typedef "ALSU_cc" as a variable.
+# ** Error: ALSU_tb.sv(15): (vlog-2730) Undefined variable: 'ALSU'.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: ALSU_tb.sv(25): (vlog-2730) Undefined variable: 'corrects'.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(31): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: (vlog-13069) ALSU_tb.sv(31): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: (vlog-13069) ALSU_tb.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(50): near "=": syntax error, unexpected '=', expecting ++ or --.
+# ** Error: ALSU_tb.sv(56): (vlog-2730) Undefined variable: 'i'.
+# ** Error: (vlog-13069) ALSU_tb.sv(56): near ")": syntax error, unexpected ')'.
+# ** Error: (vlog-13069) ALSU_tb.sv(59): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(67): near "begin": syntax error, unexpected begin.
+# ** Error: ALSU_tb.sv(69): (vlog-2730) Undefined variable: 'errors'.
+# End time: 19:53:21 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 23, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 19:55:52 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(113): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(3): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'ALSU_cc' not found.
+# ** Error: ALSU_tb.sv(11): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(15): Illegal declaration after the statement near line '11'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(22): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(75): near "endmodule": syntax error, unexpected endmodule, expecting function or task or "SystemVerilog keyword 'pure'".
+# End time: 19:55:52 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 14, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:01:59 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(113): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(3): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'ALSU_cc' not found.
+# ** Error: ALSU_tb.sv(11): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(15): Illegal declaration after the statement near line '11'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(22): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(75): near "endmodule": syntax error, unexpected endmodule, expecting function or task or "SystemVerilog keyword 'pure'".
+# End time: 20:01:59 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 14, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:05:08 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(112): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(3): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'ALSU_cc' not found.
+# ** Error: ALSU_tb.sv(11): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(15): Illegal declaration after the statement near line '11'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(22): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(73): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:05:08 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 14, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:05:39 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(114): near "endfunction": syntax error, unexpected endfunction.
+# ** Error: ALSU_tb.sv(3): Illegal declaration after the statement near line '111'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'ALSU_cc' not found.
+# ** Error: ALSU_tb.sv(11): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(15): Illegal declaration after the statement near line '11'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(22): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(73): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:05:39 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 14, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:08:03 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(50): Variables of embedded Covergroup type 'cvr_gp' cannot be created.
+# ** Error: pkg_ALSU.sv(70): (vlog-2730) Undefined variable: 'my_cvr'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(113): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(3): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'ALSU_cc' not found.
+# ** Error: ALSU_tb.sv(11): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(15): Illegal declaration after the statement near line '11'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(22): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(73): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:08:03 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 16, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:11:13 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(51): Variables of embedded Covergroup type 'cvr_gp' cannot be created.
+# ** Error: pkg_ALSU.sv(72): (vlog-2730) Undefined variable: 'my_cvr'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(115): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(3): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'ALSU_cc' not found.
+# ** Error: ALSU_tb.sv(11): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(15): Illegal declaration after the statement near line '11'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(17): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(22): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(26): (vlog-2730) Undefined variable: 'pkg1'.
+# ** Error: (vlog-13069) ALSU_tb.sv(63): near "end": syntax error, unexpected end.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't1d'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2e'.
+# ** Error: ALSU_tb.sv(67): (vlog-2730) Undefined variable: 't2d'.
+# ** Error: (vlog-13069) ALSU_tb.sv(73): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:11:13 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 16, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:18:13 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(52): Variables of embedded Covergroup type 'cvr_gp' cannot be created.
+# ** Error: pkg_ALSU.sv(73): (vlog-2730) Undefined variable: 'my_cvr'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(117): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(16): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(22): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(32): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(87): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(99): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:18:13 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 8, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:19:24 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(70): (vlog-2730) Undefined variable: 'my_cvr'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(114): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(16): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(22): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(32): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(87): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(99): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:19:24 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 7, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:19:51 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(70): near "=": syntax error, unexpected '=', expecting '('.
+# ** Error: (vlog-13069) pkg_ALSU.sv(114): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(16): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(22): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(32): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(87): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(99): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:19:51 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 7, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:20:56 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: (vlog-13069) pkg_ALSU.sv(70): near ";": syntax error, unexpected ';', expecting '('.
+# ** Error: pkg_ALSU.sv(71): (vlog-2730) Undefined variable: 'my_cvr'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(115): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(16): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(22): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(32): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(87): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(99): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:20:56 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 8, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:30:01 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(51): Variables of embedded Covergroup type 'cvr_gp' cannot be created.
+# ** Error: pkg_ALSU.sv(72): (vlog-2730) Undefined variable: 'my_cvr'.
+# ** Error: (vlog-13069) pkg_ALSU.sv(115): near ";": syntax error, unexpected ';', expecting ',' or '}'.
+# ** Error: ALSU_tb.sv(16): Illegal declaration after the statement near line '1'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ALSU_tb.sv(22): (vlog-2730) Undefined variable: 'ALSU_GM'.
+# ** Error: (vlog-13069) ALSU_tb.sv(32): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(87): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ALSU_tb.sv(99): near "endtask": syntax error, unexpected endtask, expecting endfunction.
+# End time: 20:30:01 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 8, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:37:09 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# ** Error: pkg_ALSU.sv(59): (vlog-2730) Undefined variable: 'my_cvr'.
+# -- Compiling module ALSU_tb
+# ** Error: ALSU_tb.sv(2): (vlog-13006) Could not find the package (pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: ALSU_tb.sv(11): (vlog-2164) Class or package 'pkg' not found.
+# ** Error: (vlog-13069) ALSU_tb.sv(11): near "::": syntax error, unexpected ::.
+# ** Error: ALSU_tb.sv(11): (vlog-13205) Syntax error found in the scope following 'pkg'. Is there a missing '::'?
+# End time: 20:37:10 on Sep 11,2025, Elapsed time: 0:00:01
+# Errors: 5, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:37:42 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# ** Error: ALSU_tb.sv(13): Failed to find the name 'cvr_gp' in scope 'pkg' at pkg_ALSU.sv(1).
+# ** Error: (vlog-13069) ALSU_tb.sv(13): near ";": syntax error, unexpected ';', expecting '('.
+# End time: 20:37:42 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:38:39 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# ** Error: (vlog-13069) ALSU_tb.sv(14): near ";": syntax error, unexpected ';', expecting '('.
+# End time: 20:38:39 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:39:08 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# ** Error: ALSU_tb.sv(14): Checker 'cvr_gp' not found.  Instantiation 'my_cvr' must be of a visible checker.
+# 
+# End time: 20:39:08 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:44:10 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# ** Error (suppressible): (vlog-13276) ALSU_tb.sv(61): Could not find field/method name (sample_cvr_gp) in 'pkg1' of 'pkg1.sample_cvr_gp'.
+# ** Error (suppressible): (vlog-13276) ALSU_tb.sv(83): Could not find field/method name (sample_cvr_gp) in 'pkg1' of 'pkg1.sample_cvr_gp'.
+# End time: 20:44:10 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:45:30 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 20:45:30 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 20:45:31 on Sep 11,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:45:56 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "ALSU_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'ALSU_tb.ucdb'.
+# End time: 20:45:56 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:46:21 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 20:46:21 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 20:46:27 on Sep 11,2025, Elapsed time: 0:00:56
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 20:46:27 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:46:54 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:46:54 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:52:31 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 20:52:31 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 20:52:38 on Sep 11,2025, Elapsed time: 0:06:11
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 20:52:38 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:52:47 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:52:47 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+coverage exclude -clear -src ALSU.v -code s -line 111
+coverage exclude -src ALSU.v -line 111 -code s
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:56:22 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 20:56:23 on Sep 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 20:56:30 on Sep 11,2025, Elapsed time: 0:03:52
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 20:56:30 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:56:40 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:56:40 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:58:23 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:58:23 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:59:11 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:59:11 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:59:23 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 20:59:23 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 20:59:31 on Sep 11,2025, Elapsed time: 0:03:01
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 20:59:31 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 20:59:50 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 20:59:50 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 21:00:21 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 21:00:21 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 21:00:34 on Sep 11,2025, Elapsed time: 0:01:03
+# Errors: 0, Warnings: 4
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 21:00:34 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:00:44 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:00:44 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim 
+# Saving coverage database on exit...
+# End time: 21:02:57 on Sep 11,2025, Elapsed time: 0:02:23
+# Errors: 0, Warnings: 4
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:03:02 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:03:02 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:03:58 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:03:58 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 21:04:01 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 21:04:01 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 21:04:01 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:04:18 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:04:18 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 21:06:06 on Sep 11,2025, Elapsed time: 0:02:05
+# Errors: 0, Warnings: 4
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:06:10 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:06:10 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 21:07:21 on Sep 11,2025
+# vlog -reportprogress 300 ALSU_GM.v ALSU.v pkg_ALSU.sv ALSU_tb.sv "+cover" -covercells 
+# -- Compiling module ALSU_GM
+# -- Compiling module ALSU
+# -- Compiling package pkg
+# -- Compiling module ALSU_tb
+# -- Importing package pkg
+# 
+# Top level modules:
+# 	ALSU_tb
+# End time: 21:07:21 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.ALSU_tb -coverage 
+# Start time: 21:07:21 on Sep 11,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.pkg(fast)
+# Loading work.ALSU_tb(fast)
+# Loading work.ALSU(fast)
+# Loading work.ALSU_GM(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/DUT File: ALSU_tb.sv Line: 18
+# ** Warning: (vsim-3015) [PCDPC] - Port size (3) does not match connection size (32) for port 'opcode'. The port definition is at: ALSU_GM.v(1).
+#    Time: 0 ns  Iteration: 0  Instance: /ALSU_tb/Golden_model File: ALSU_tb.sv Line: 24
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'A_data_walkingones' of Coverpoint 'A_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 27
+# ** Warning: (vsim-8474) A higher value '4' is found in bin 'B_data_walkingones' of Coverpoint 'B_cp'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /ALSU_tb/#INITIAL#37 File: pkg_ALSU.sv Line: 34
+# Test is done: errors found =           0, correct found =         306
+# ** Note: $stop    : ALSU_tb.sv(88)
+#    Time: 3060 ns  Iteration: 1  Instance: /ALSU_tb
+# Break in Module ALSU_tb at ALSU_tb.sv line 88
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:07:35 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:07:35 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim 
+# Saving coverage database on exit...
+# End time: 21:07:50 on Sep 11,2025, Elapsed time: 0:00:29
+# Errors: 0, Warnings: 4
+vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 21:07:52 on Sep 11,2025
+# vcover report ALSU_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 21:07:52 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

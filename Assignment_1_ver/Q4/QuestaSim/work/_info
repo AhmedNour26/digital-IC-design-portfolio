@@ -1,0 +1,126 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_1/Q4/QuestaSim
+T_opt
+!s110 1756307593
+V2nH@KnA2gGX?fOP5;R@?P0
+04 6 4 work DSP_tb fast 0
+=1-e88088df5efe-68af2089-170-6f7c
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+vDSP
+Z3 !s110 1756307589
+!i10b 1
+!s100 <17mR?C5bHS7ZM1o;;R1E0
+Ii073`zg9RK>NlPFb_cSG:3
+R1
+w1756306480
+8DSP.v
+FDSP.v
+!i122 32
+L0 1 41
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1756307589.000000
+Z7 !s107 DSP_tb.sv|DSP.v|
+Z8 !s90 -reportprogress|300|DSP.v|DSP_tb.sv|+cover|-covercells|
+!i113 0
+Z9 !s102 +cover -covercells
+Z10 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@d@s@p
+vDSP_TB
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+!s110 1756298681
+!i10b 1
+!s100 FD^NED[Z?0miSCHj3Mh251
+IfgH@j_nOhWDE^LSdjf6=[3
+S1
+R1
+w1756298634
+Z12 8DSP_tb.sv
+Z13 FDSP_tb.sv
+!i122 1
+L0 1 68
+R4
+R5
+r1
+!s85 0
+31
+!s108 1756298681.000000
+R7
+R8
+!i113 0
+R9
+R10
+R2
+n@d@s@p_@t@b
+vDSP_tb
+R11
+R3
+!i10b 1
+!s100 [dLmE0<c=ACHPj`]G:k@U2
+IeDk<iFz1ai]K4JfkVDaf30
+S1
+R1
+w1756307579
+R12
+R13
+!i122 32
+L0 1 67
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+R2
+n@d@s@p_tb

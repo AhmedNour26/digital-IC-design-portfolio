@@ -1,0 +1,44 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 11:41:54 on Aug 27,2025
+# vlog -reportprogress 300 priority_enc.v priority_enc_tb.sv "+cover" -covercells 
+# -- Compiling module priority_enc
+# -- Compiling module priority_enc_tb
+# 
+# Top level modules:
+# 	priority_enc_tb
+# End time: 11:41:54 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.priority_enc_tb -coverage 
+# Start time: 11:41:54 on Aug 27,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.priority_enc_tb(fast)
+# Loading work.priority_enc(fast)
+# test is done with correct tests:          16, errors:           0 out of:          16
+# ** Note: $finish    : priority_enc_tb.sv(59)
+#    Time: 360 ns  Iteration: 1  Instance: /priority_enc_tb
+# 1
+# Break in Module priority_enc_tb at priority_enc_tb.sv line 59
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 11:42:08 on Aug 27,2025
+# vcover report priority_enc_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 11:42:08 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# error: Profile::PerfProfileAvailable -> 

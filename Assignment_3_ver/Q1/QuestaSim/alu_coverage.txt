@@ -1,0 +1,140 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /alu_tb
+=== Design Unit: work.alu_tb
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/alu_tb/#ublk#109295266#30/immed__31
+                     alu_tb.sv(31)                      0          1
+
+=================================================================================
+=== Instance: /pkg
+=== Design Unit: work.pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          3        na        na        na
+            Covergroup Bins         11        11         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg/alu_seq_cc/CovCode                         100.00%        100          -    Covered              
+    covered/total bins:                                    11         11          -                      
+    missing/total bins:                                     0         11          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint operand1_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint opcode_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross opcode_operand1                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg::alu_seq_cc::CovCode       100.00%        100          -    Covered              
+    covered/total bins:                                    11         11          -                      
+    missing/total bins:                                     0         11          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint operand1_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin max_neg                                       145          1          -    Covered              
+        bin zero                                          143          1          -    Covered              
+        bin max_pos                                       125          1          -    Covered              
+        default bin misc                                  588                     -    Occurred             
+    Coverpoint opcode_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin no_div                                267                     -    Occurred             
+        bin add_sub                                       481          1          -    Covered              
+        bin then_sub                                       59          1          -    Covered              
+    Cross opcode_operand1                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin max_pos_add_or_sub                         63          1          -    Covered              
+            bin max_neg_add_or_sub                         70          1          -    Covered              
+            bin <max_pos,then_sub>                         10          1          -    Covered              
+            bin <zero,then_sub>                             9          1          -    Covered              
+            bin <zero,add_sub>                             68          1          -    Covered              
+            bin <max_neg,then_sub>                          9          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg/alu_seq_cc/CovCode                         100.00%        100          -    Covered              
+    covered/total bins:                                    11         11          -                      
+    missing/total bins:                                     0         11          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint operand1_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint opcode_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross opcode_operand1                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg::alu_seq_cc::CovCode       100.00%        100          -    Covered              
+    covered/total bins:                                    11         11          -                      
+    missing/total bins:                                     0         11          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint operand1_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin max_neg                                       145          1          -    Covered              
+        bin zero                                          143          1          -    Covered              
+        bin max_pos                                       125          1          -    Covered              
+        default bin misc                                  588                     -    Occurred             
+    Coverpoint opcode_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin no_div                                267                     -    Occurred             
+        bin add_sub                                       481          1          -    Covered              
+        bin then_sub                                       59          1          -    Covered              
+    Cross opcode_operand1                             100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin max_pos_add_or_sub                         63          1          -    Covered              
+            bin max_neg_add_or_sub                         70          1          -    Covered              
+            bin <max_pos,then_sub>                         10          1          -    Covered              
+            bin <zero,then_sub>                             9          1          -    Covered              
+            bin <zero,add_sub>                             68          1          -    Covered              
+            bin <max_neg,then_sub>                          9          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/alu_tb/#ublk#109295266#30/immed__31
+                     alu_tb.sv(31)                      0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

@@ -1,0 +1,394 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /priority_enc_tb/DUT
+=== Design Unit: work.priority_enc
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         7         7         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /priority_enc_tb/DUT
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File priority_enc.v
+------------------------------------IF Branch------------------------------------
+    10                                        18     Count coming in to IF
+    10              1                          1       if (rst)begin
+    14              1                         17       else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    15                                        17     Count coming in to CASE
+    16              1                          2       		4'b1000: Y <= 0;
+    17              1                          2       		4'bX100: Y <= 1;
+    18              1                          4       		4'bXX10: Y <= 2;
+    19              1                          8       		4'bXXX1: Y <= 3;
+                                               1     All False Count
+Branch totals: 5 hits of 5 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       8         8         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /priority_enc_tb/DUT --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File priority_enc.v
+    1                                                module priority_enc (
+    2                                                input  clk,
+    3                                                input  rst,
+    4                                                input  [3:0] D,	
+    5                                                output reg [1:0] Y, //wasn't referenced as reg	
+    6                                                output reg valid
+    7                                                );
+    8                                                
+    9               1                         18     always @(posedge clk) begin
+    10                                                 if (rst)begin
+    11              1                          1     	Y <= 2'b0;
+    12              1                          1     	valid <= 1'b0; //rst should reset the outputs as referenced in the specs
+    13                                                 end
+    14                                                 else begin
+    15                                               	casex (D)
+    16              1                          2       		4'b1000: Y <= 0;
+    17              1                          2       		4'bX100: Y <= 1;
+    18              1                          4       		4'bXX10: Y <= 2;
+    19              1                          8       		4'bXXX1: Y <= 3;
+    20                                                 	endcase
+    21              1                         17       	valid <= (~|D)? 1'b0: 1'b1;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         18        18         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /priority_enc_tb/DUT --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                            D[0-3]           1           1      100.00 
+                                            Y[1-0]           1           1      100.00 
+                                               clk           1           1      100.00 
+                                               rst           1           1      100.00 
+                                             valid           1           1      100.00 
+
+Total Node Count     =          9 
+Toggled Node Count   =          9 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (18 of 18 bins)
+
+=================================================================================
+=== Instance: /priority_enc_tb
+=== Design Unit: work.priority_enc_tb
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       6         6         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/priority_enc_tb/assert__p_y_11
+                     priority_enc_tb.sv(128)            0          1
+/priority_enc_tb/assert__p_y_10
+                     priority_enc_tb.sv(125)            0          1
+/priority_enc_tb/assert__p_y_01
+                     priority_enc_tb.sv(122)            0          1
+/priority_enc_tb/assert__p_y_00
+                     priority_enc_tb.sv(119)            0          1
+/priority_enc_tb/assert__p_valid
+                     priority_enc_tb.sv(116)            0          1
+/priority_enc_tb/assert__p_not_valid
+                     priority_enc_tb.sv(113)            0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         7         2         5    28.57%
+
+================================Branch Details================================
+
+Branch Coverage for instance /priority_enc_tb
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File priority_enc_tb.sv
+------------------------------------IF Branch------------------------------------
+    67                                        16     Count coming in to IF
+    67              1                    ***0***             if(rst)begin
+    73              1                         16             else begin
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                   ***0***     Count coming in to IF
+    68              1                    ***0***                 if(Y_tb !== y || valid_tb !== z)begin
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                        16     Count coming in to IF
+    74              1                    ***0***                 if((Y_tb !== y || valid_tb !== z) && x !== 0)begin
+    78              1                    ***0***                 else if (x === 0 && valid_tb !== z) begin
+    82              1                         16                 else begin
+Branch totals: 1 hit of 3 branches = 33.33%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       7         0         7     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /priority_enc_tb --
+
+  File priority_enc_tb.sv
+----------------Focused Condition View-------------------
+Line       68 Item    1  ((Y_tb !== y) || (valid_tb !== z))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+      (Y_tb !== y)         N  No hits                  Hit '_0' and '_1'
+  (valid_tb !== z)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (Y_tb !== y)_0        ~(valid_tb !== z)             
+  Row   2:    ***0***  (Y_tb !== y)_1        -                             
+  Row   3:    ***0***  (valid_tb !== z)_0    ~(Y_tb !== y)                 
+  Row   4:    ***0***  (valid_tb !== z)_1    ~(Y_tb !== y)                 
+
+----------------Focused Condition View-------------------
+Line       74 Item    1  (((Y_tb !== y) || (valid_tb !== z)) && (x !== 0))
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+      (Y_tb !== y)         N  '_1' not hit             Hit '_1'
+  (valid_tb !== z)         N  '_1' not hit             Hit '_1'
+         (x !== 0)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (Y_tb !== y)_0        ~(valid_tb !== z)             
+  Row   2:    ***0***  (Y_tb !== y)_1        (x !== 0)                     
+  Row   3:          1  (valid_tb !== z)_0    ~(Y_tb !== y)                 
+  Row   4:    ***0***  (valid_tb !== z)_1    ((x !== 0) && ~(Y_tb !== y))  
+  Row   5:          1  (x !== 0)_0           ((Y_tb !== y) || (valid_tb !== z))
+  Row   6:    ***0***  (x !== 0)_1           ((Y_tb !== y) || (valid_tb !== z))
+
+----------------Focused Condition View-------------------
+Line       78 Item    1  ((x === 0) && (valid_tb !== z))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+         (x === 0)         N  '_1' not hit             Hit '_1'
+  (valid_tb !== z)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (x === 0)_0           -                             
+  Row   2:    ***0***  (x === 0)_1           (valid_tb !== z)              
+  Row   3:          1  (valid_tb !== z)_0    (x === 0)                     
+  Row   4:    ***0***  (valid_tb !== z)_1    (x === 0)                     
+
+
+
+Directive Coverage:
+    Directives                       6         6         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/priority_enc_tb/cover__p_y_11           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(129)
+                                                                                 6 Covered   
+/priority_enc_tb/cover__p_y_10           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(126)
+                                                                                 4 Covered   
+/priority_enc_tb/cover__p_y_01           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(123)
+                                                                                 2 Covered   
+/priority_enc_tb/cover__p_y_00           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(120)
+                                                                                 1 Covered   
+/priority_enc_tb/cover__p_valid          priority_enc_tb Verilog  SVA  priority_enc_tb.sv(117)
+                                                                                13 Covered   
+/priority_enc_tb/cover__p_not_valid      priority_enc_tb Verilog  SVA  priority_enc_tb.sv(114)
+                                                                                 1 Covered   
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      51        45         6    88.23%
+
+================================Statement Details================================
+
+Statement Coverage for instance /priority_enc_tb --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File priority_enc_tb.sv
+    1                                                module priority_enc_tb;
+    2                                                    logic clk_tb, rst_tb, valid_tb;
+    3                                                    logic [3:0] D_tb;
+    4                                                    logic [1:0] Y_tb;
+    5                                                    int error_counter, correct_counter;
+    6                                                
+    7                                                    priority_enc DUT (.clk(clk_tb), .rst(rst_tb), .D(D_tb), .Y(Y_tb), .valid(valid_tb));
+    8                                                
+    9                                                    initial begin
+    10              1                          1             clk_tb = 0;
+    11              1                          1             forever begin
+    12              1                         37                 #1 clk_tb = ~clk_tb;
+    12              2                         36     
+    13                                                       end
+    14                                                   end
+    15                                               
+    16                                                   initial begin
+    17                                                       //Check_1
+    18              1                          1             rst_tb = 0;
+    19              1                          1             @(negedge clk_tb);
+    20                                                       
+    21              1                          1             rst_tb = 1;
+    22              1                          1             #3;
+    23              1                          1             rst_tb = 0;
+    24                                               
+    25                                                       //Check_2
+    26              1                          1             D_tb = 1;
+    27              1                          1             check(rst_tb, D_tb, 3, 1);
+    28              1                          1             D_tb = 2;
+    29              1                          1             check(rst_tb, D_tb, 2, 1);
+    30              1                          1             D_tb = 3;
+    31              1                          1             check(rst_tb, D_tb, 3, 1);
+    32              1                          1             D_tb = 4;
+    33              1                          1             check(rst_tb, D_tb, 1, 1);
+    34              1                          1             D_tb = 5;
+    35              1                          1             check(rst_tb, D_tb, 3, 1);
+    36              1                          1             D_tb = 6;
+    37              1                          1             check(rst_tb, D_tb, 2, 1);
+    38              1                          1             D_tb = 7;
+    39              1                          1             check(rst_tb, D_tb, 3, 1);
+    40              1                          1             D_tb = 8;
+    41              1                          1             check(rst_tb, D_tb, 0, 1);
+    42              1                          1             D_tb = 9;
+    43              1                          1             check(rst_tb, D_tb, 3, 1);
+    44              1                          1             D_tb = 10;
+    45              1                          1             check(rst_tb, D_tb, 2, 1);
+    46              1                          1             D_tb = 11;
+    47              1                          1             check(rst_tb, D_tb, 3, 1);
+    48              1                          1             D_tb = 12;
+    49              1                          1             check(rst_tb, D_tb, 1, 1);
+    50              1                          1             D_tb = 13;
+    51              1                          1             check(rst_tb, D_tb, 3, 1);
+    52              1                          1             D_tb = 14;
+    53              1                          1             check(rst_tb, D_tb, 2, 1);
+    54              1                          1             D_tb = 0;
+    55              1                          1             check(rst_tb, D_tb, 0, 0);
+    56              1                          1             D_tb = 15;
+    57              1                          1             check(rst_tb, D_tb, 3, 1);
+    58                                                       
+    59                                               
+    60              1                          1             $display("test is done with correct tests: %d, errors: %d out of: %d", correct_counter, error_counter, (correct_counter+error_counter));
+    61              1                          1             $stop;
+    62                                                   end
+    63                                               
+    64                                                   task check (input logic rst, input logic [3:0] x, input [1:0] y, input logic z);
+    65                                                       logic [1:0] temp1;  
+    66              1                         16             @(negedge clk_tb);
+    67                                                       if(rst)begin
+    68                                                           if(Y_tb !== y || valid_tb !== z)begin
+    69              1                    ***0***                     $display("incorrect result in reset operation as expected Y = %d, Valid = %b, found Y= %d, Valid= %b", y, z, Y_tb, valid_tb);
+    70              1                    ***0***                     error_counter = error_counter + 1;
+    71                                                           end
+    72                                                       end
+    73                                                       else begin
+    74                                                           if((Y_tb !== y || valid_tb !== z) && x !== 0)begin
+    75              1                    ***0***                     $display("incorrect result in Function operation at range 1:15 as expected Y = %d, Valid = %b, found Y= %d, Valid= %b", y, z, Y_tb, valid_tb);
+    76              1                    ***0***                     error_counter = error_counter + 1;
+    77                                                           end
+    78                                                           else if (x === 0 && valid_tb !== z) begin
+    79              1                    ***0***                     $display("incorrect result in Function operation at 0 as expected Valid = %b, found Valid= %b", z, valid_tb);
+    80              1                    ***0***                     error_counter = error_counter + 1;
+    81                                                           end
+    82                                                           else begin
+    83              1                         16                     correct_counter = correct_counter + 1;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        146        25       121    17.12%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /priority_enc_tb --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                         D_tb[0-3]           1           1      100.00 
+                                         Y_tb[0-1]           1           1      100.00 
+                                            clk_tb           1           1      100.00 
+                              correct_counter[0-2]           1           1      100.00 
+                                correct_counter[3]           0           1       50.00 
+                             correct_counter[4-31]           0           0        0.00 
+                               error_counter[0-31]           0           0        0.00 
+                                            rst_tb           1           1      100.00 
+                                          valid_tb           1           1      100.00 
+
+Total Node Count     =         73 
+Toggled Node Count   =         12 
+Untoggled Node Count =         61 
+
+Toggle Coverage      =      17.12% (25 of 146 bins)
+
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/priority_enc_tb/cover__p_y_11           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(129)
+                                                                                 6 Covered   
+/priority_enc_tb/cover__p_y_10           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(126)
+                                                                                 4 Covered   
+/priority_enc_tb/cover__p_y_01           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(123)
+                                                                                 2 Covered   
+/priority_enc_tb/cover__p_y_00           priority_enc_tb Verilog  SVA  priority_enc_tb.sv(120)
+                                                                                 1 Covered   
+/priority_enc_tb/cover__p_valid          priority_enc_tb Verilog  SVA  priority_enc_tb.sv(117)
+                                                                                13 Covered   
+/priority_enc_tb/cover__p_not_valid      priority_enc_tb Verilog  SVA  priority_enc_tb.sv(114)
+                                                                                 1 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 6
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/priority_enc_tb/assert__p_y_11
+                     priority_enc_tb.sv(128)            0          1
+/priority_enc_tb/assert__p_y_10
+                     priority_enc_tb.sv(125)            0          1
+/priority_enc_tb/assert__p_y_01
+                     priority_enc_tb.sv(122)            0          1
+/priority_enc_tb/assert__p_y_00
+                     priority_enc_tb.sv(119)            0          1
+/priority_enc_tb/assert__p_valid
+                     priority_enc_tb.sv(116)            0          1
+/priority_enc_tb/assert__p_not_valid
+                     priority_enc_tb.sv(113)            0          1
+
+Total Coverage By Instance (filtered view): 63.38%
+

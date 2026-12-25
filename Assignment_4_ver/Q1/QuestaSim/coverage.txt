@@ -1,0 +1,1838 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /ALSU_tb/DUT
+=== Design Unit: work.ALSU
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        31        31         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /ALSU_tb/DUT
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ALSU.v
+------------------------------------IF Branch------------------------------------
+    24                                     11212     Count coming in to IF
+    24              1                        413       if(rst) begin
+    35              1                      10799       end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    51                                     11216     Count coming in to IF
+    51              1                        417       if(rst) begin
+    53              1                      10799       end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                     10799     Count coming in to IF
+    54              1                       5688           if (invalid)
+    56              1                       5111           else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    63                                     11210     Count coming in to IF
+    63              1                        412       if(rst) begin
+    66              1                      10798       else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                     10798     Count coming in to IF
+    67              1                          2         if (bypass_A_reg && bypass_B_reg)
+    69              1                        215         else if (bypass_A_reg)
+    71              1                        198         else if (bypass_B_reg)
+    73              1                       5450         else if (invalid) 
+    75              1                       4933         else begin
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    76                                      4933     Count coming in to CASE
+    77              1                       1788               3'h0: begin 
+    87              1                       1581               3'h1: begin
+    97              1                        362               3'h2: out <= (FULL_ADDER == "ON") ? (A_reg + B_reg + cin_reg) : (A_reg + B_reg); //consider the ON
+    98              1                        380               3'h3: out <= A_reg * B_reg;
+    99              1                        439               3'h4: begin
+    105             1                        383               3'h5: begin
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    78                                      1788     Count coming in to IF
+    78              1                        250                 if (red_op_A_reg && red_op_B_reg)
+    80              1                        141                 else if (red_op_A_reg) 
+    82              1                        194                 else if (red_op_B_reg)
+    84              1                       1203                 else 
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    88                                      1581     Count coming in to IF
+    88              1                        231                 if (red_op_A_reg && red_op_B_reg)
+    90              1                        168                 else if (red_op_A_reg) 
+    92              1                        172                 else if (red_op_B_reg)
+    94              1                       1010                 else 
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                      439     Count coming in to IF
+    100             1                        201                 if (direction_reg)
+    102             1                        238                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    106                                      383     Count coming in to IF
+    106             1                        190                 if (direction_reg)
+    108             1                        193                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       6         6         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ALSU_tb/DUT --
+
+  File ALSU.v
+----------------Focused Condition View-------------------
+Line       67 Item    1  (bypass_A_reg && bypass_B_reg)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  bypass_A_reg         Y
+  bypass_B_reg         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  bypass_A_reg_0        -                             
+  Row   2:          1  bypass_A_reg_1        bypass_B_reg                  
+  Row   3:          1  bypass_B_reg_0        bypass_A_reg                  
+  Row   4:          1  bypass_B_reg_1        bypass_A_reg                  
+
+----------------Focused Condition View-------------------
+Line       78 Item    1  (red_op_A_reg && red_op_B_reg)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  red_op_A_reg         Y
+  red_op_B_reg         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  red_op_A_reg_0        -                             
+  Row   2:          1  red_op_A_reg_1        red_op_B_reg                  
+  Row   3:          1  red_op_B_reg_0        red_op_A_reg                  
+  Row   4:          1  red_op_B_reg_1        red_op_A_reg                  
+
+----------------Focused Condition View-------------------
+Line       88 Item    1  (red_op_A_reg && red_op_B_reg)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  red_op_A_reg         Y
+  red_op_B_reg         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  red_op_A_reg_0        -                             
+  Row   2:          1  red_op_A_reg_1        red_op_B_reg                  
+  Row   3:          1  red_op_B_reg_0        red_op_A_reg                  
+  Row   4:          1  red_op_B_reg_1        red_op_A_reg                  
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      8         8         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /ALSU_tb/DUT --
+
+  File ALSU.v
+----------------Focused Expression View-----------------
+Line       18 Item    1  ((red_op_A_reg | red_op_B_reg) & (opcode_reg[1] | opcode_reg[2]))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+   red_op_A_reg         Y
+   red_op_B_reg         Y
+  opcode_reg[1]         Y
+  opcode_reg[2]         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  red_op_A_reg_0        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_B_reg)
+  Row   2:          1  red_op_A_reg_1        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_B_reg)
+  Row   3:          1  red_op_B_reg_0        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_A_reg)
+  Row   4:          1  red_op_B_reg_1        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_A_reg)
+  Row   5:          1  opcode_reg[1]_0       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[2])
+  Row   6:          1  opcode_reg[1]_1       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[2])
+  Row   7:          1  opcode_reg[2]_0       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[1])
+  Row   8:          1  opcode_reg[2]_1       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[1])
+
+----------------Focused Expression View-----------------
+Line       19 Item    1  (opcode_reg[1] & opcode_reg[2])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  opcode_reg[1]         Y
+  opcode_reg[2]         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  opcode_reg[1]_0       opcode_reg[2]                 
+  Row   2:          1  opcode_reg[1]_1       opcode_reg[2]                 
+  Row   3:          1  opcode_reg[2]_0       opcode_reg[1]                 
+  Row   4:          1  opcode_reg[2]_1       opcode_reg[1]                 
+
+----------------Focused Expression View-----------------
+Line       20 Item    1  (invalid_red_op | invalid_opcode)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  invalid_red_op         Y
+  invalid_opcode         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  invalid_red_op_0      ~invalid_opcode               
+  Row   2:          1  invalid_red_op_1      ~invalid_opcode               
+  Row   3:          1  invalid_opcode_0      ~invalid_red_op               
+  Row   4:          1  invalid_opcode_1      ~invalid_red_op               
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      48        48         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /ALSU_tb/DUT --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ALSU.v
+    1                                                module ALSU(A, B, cin, serial_in, red_op_A, red_op_B, opcode, bypass_A, bypass_B, clk, rst, direction, leds, out);
+    2                                                parameter INPUT_PRIORITY = "A";
+    3                                                parameter FULL_ADDER = "ON";
+    4                                                input clk, cin, rst, red_op_A, red_op_B, bypass_A, bypass_B, direction, serial_in;
+    5                                                input [2:0] opcode;
+    6                                                input signed [2:0] A, B;
+    7                                                output reg [15:0] leds;
+    8                                                output reg signed [5:0] out;
+    9                                                
+    10                                               reg red_op_A_reg, red_op_B_reg, bypass_A_reg, bypass_B_reg, direction_reg, serial_in_reg;
+    11                                               reg signed [1:0] cin_reg;
+    12                                               reg [2:0] opcode_reg;
+    13                                               reg signed [2:0] A_reg, B_reg;
+    14                                               
+    15                                               wire invalid_red_op, invalid_opcode, invalid;
+    16                                               
+    17                                               //Invalid handling
+    18              1                      10442     assign invalid_red_op = (red_op_A_reg | red_op_B_reg) & (opcode_reg[1] | opcode_reg[2]);
+    19              1                       9359     assign invalid_opcode = opcode_reg[1] & opcode_reg[2];
+    20              1                       6364     assign invalid = invalid_red_op | invalid_opcode;
+    21                                               
+    22                                               //Registering input signals
+    23              1                      11212     always @(posedge clk or posedge rst) begin
+    24                                                 if(rst) begin
+    25              1                        413          cin_reg <= 0;
+    26              1                        413          red_op_B_reg <= 0;
+    27              1                        413          red_op_A_reg <= 0;
+    28              1                        413          bypass_B_reg <= 0;
+    29              1                        413          bypass_A_reg <= 0;
+    30              1                        413          direction_reg <= 0;
+    31              1                        413          serial_in_reg <= 0;
+    32              1                        413          opcode_reg <= 0;
+    33              1                        413          A_reg <= 0;
+    34              1                        413          B_reg <= 0;
+    35                                                 end else begin
+    36              1                      10799          cin_reg <= cin;
+    37              1                      10799          red_op_B_reg <= red_op_B;
+    38              1                      10799          red_op_A_reg <= red_op_A;
+    39              1                      10799          bypass_B_reg <= bypass_B;
+    40              1                      10799          bypass_A_reg <= bypass_A;
+    41              1                      10799          direction_reg <= direction;
+    42              1                      10799          serial_in_reg <= serial_in;
+    43              1                      10799          opcode_reg <= opcode;
+    44              1                      10799          A_reg <= A;
+    45              1                      10799          B_reg <= B;
+    46                                                 end
+    47                                               end
+    48                                               
+    49                                               //leds output blinking 
+    50              1                      11216     always @(posedge clk or posedge rst) begin
+    51                                                 if(rst) begin
+    52              1                        417          leds <= 0;
+    53                                                 end else begin
+    54                                                     if (invalid)
+    55              1                       5688             leds <= ~leds;
+    56                                                     else
+    57              1                       5111             leds <= 0;
+    58                                                 end
+    59                                               end
+    60                                               
+    61                                               //ALSU output processing
+    62              1                      11210     always @(posedge clk or posedge rst) begin
+    63                                                 if(rst) begin
+    64              1                        412         out <= 0;
+    65                                                 end
+    66                                                 else begin
+    67                                                   if (bypass_A_reg && bypass_B_reg)
+    68              1                          2           out <= (INPUT_PRIORITY == "A")? A_reg: B_reg;
+    69                                                   else if (bypass_A_reg)
+    70              1                        215           out <= A_reg;
+    71                                                   else if (bypass_B_reg)
+    72              1                        198           out <= B_reg;
+    73                                                   else if (invalid) 
+    74              1                       5450             out <= 0;
+    75                                                   else begin
+    76                                                       case (opcode_reg) //should use opcode_reg instead of opcode
+    77                                                         3'h0: begin 
+    78                                                           if (red_op_A_reg && red_op_B_reg)
+    79              1                        250                   out <= (INPUT_PRIORITY == "A")? |A_reg: |B_reg;
+    80                                                           else if (red_op_A_reg) 
+    81              1                        141                   out <= |A_reg;
+    82                                                           else if (red_op_B_reg)
+    83              1                        194                   out <= |B_reg;
+    84                                                           else 
+    85              1                       1203                   out <= A_reg | B_reg;
+    86                                                         end
+    87                                                         3'h1: begin
+    88                                                           if (red_op_A_reg && red_op_B_reg)
+    89              1                        231                   out <= (INPUT_PRIORITY == "A")? ^A_reg: ^B_reg;
+    90                                                           else if (red_op_A_reg) 
+    91              1                        168                   out <= ^A_reg;
+    92                                                           else if (red_op_B_reg)
+    93              1                        172                   out <= ^B_reg;
+    94                                                           else 
+    95              1                       1010                   out <= A_reg ^ B_reg;
+    96                                                         end
+    97              1                        362               3'h2: out <= (FULL_ADDER == "ON") ? (A_reg + B_reg + cin_reg) : (A_reg + B_reg); //consider the ON
+    98              1                        380               3'h3: out <= A_reg * B_reg;
+    99                                                         3'h4: begin
+    100                                                          if (direction_reg)
+    101             1                        201                   out <= {out[4:0], serial_in_reg};
+    102                                                          else
+    103             1                        238                   out <= {serial_in_reg, out[5:1]};
+    104                                                        end
+    105                                                        3'h5: begin
+    106                                                          if (direction_reg)
+    107             1                        190                   out <= {out[4:0], out[5]};
+    108                                                          else
+    109             1                        193                   out <= {out[0], out[5:1]};
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        118       118         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /ALSU_tb/DUT --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                            A[0-2]           1           1                              100.00 
+                                        A_reg[2-0]           1           1                              100.00 
+                                            B[0-2]           1           1                              100.00 
+                                        B_reg[2-0]           1           1                              100.00 
+                                          bypass_A           1           1                              100.00 
+                                      bypass_A_reg           1           1                              100.00 
+                                          bypass_B           1           1                              100.00 
+                                      bypass_B_reg           1           1                              100.00 
+                                               cin           1           1                              100.00 
+                                        cin_reg[0]           1           1                              100.00 
+                                               clk           1           1                              100.00 
+                                         direction           1           1                              100.00 
+                                     direction_reg           1           1                              100.00 
+                                           invalid           1           1                              100.00 
+                                    invalid_opcode           1           1                              100.00 
+                                    invalid_red_op           1           1                              100.00 
+                                        leds[15-0]           1           1                              100.00 
+                                       opcode[0-2]           1           1                              100.00 
+                                   opcode_reg[2-0]           1           1                              100.00 
+                                          out[5-0]           1           1                              100.00 
+                                          red_op_A           1           1                              100.00 
+                                      red_op_A_reg           1           1                              100.00 
+                                          red_op_B           1           1                              100.00 
+                                      red_op_B_reg           1           1                              100.00 
+                                               rst           1           1                              100.00 
+                                         serial_in           1           1                              100.00 
+                                     serial_in_reg           1           1                              100.00 
+
+Total Node Count     =         59 
+Toggled Node Count   =         59 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (118 of 118 bins)
+
+=================================================================================
+=== Instance: /ALSU_tb/Golden_model
+=== Design Unit: work.ALSU_GM
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        29        28         1    96.55%
+
+================================Branch Details================================
+
+Branch Coverage for instance /ALSU_tb/Golden_model
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ALSU_GM.v
+------------------------------------IF Branch------------------------------------
+    28                                     11212     Count coming in to IF
+    28              1                        413             if (rst) begin
+    43              1                      10799             else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    56                                     10799     Count coming in to IF
+    56              1                        415                 if (bypass_A_reg || bypass_B_reg) begin
+    64              1                      10384                 else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    57                                       415     Count coming in to CASE
+    58              1                        198                         1: out <= B_reg;
+    59              1                        215                         2: out <= A_reg;
+    60              1                          2                         3: out <= priority_var;
+                                         ***0***     All False Count
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------CASE Branch------------------------------------
+    65                                     10384     Count coming in to CASE
+    66              1                       1203                         6'b000_0_0: out <= A_reg | B_reg;
+    67              1                        194                         6'b000_0_1: out <= |B_reg;
+    68              1                        141                         6'b000_1_0: out <= |A_reg;
+    69              1                        250                         6'b000_1_1: out <= |priority_var;
+    70              1                       1010                         6'b001_0_0: out <= A_reg ^ B_reg;
+    71              1                        172                         6'b001_0_1: out <= ^B_reg;
+    72              1                        168                         6'b001_1_0: out <= ^A_reg;
+    73              1                        231                         6'b001_1_1: out <= ^priority_var;
+    74              1                        362                         6'b010_0_0: out <= (FULL_ADDER == "ON") ? (A_reg + B_reg + cin_reg) : (A_reg + B_reg);
+    75              1                        380                         6'b011_0_0: out <= A_reg * B_reg;
+    76              1                        439                         6'b100_0_0: out <= direction_reg ? {out[4:0], serial_in_reg} : {serial_in_reg, out[5:1]};
+    77              1                        383                         6'b101_0_0: out <= direction_reg ? {out[4:0], out[5]} : {out[0], out[5:1]};
+    78              1                       5451                         default   : out <= 0;         
+Branch totals: 13 hits of 13 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    76                                       439     Count coming in to IF
+    76              2                        201                         6'b100_0_0: out <= direction_reg ? {out[4:0], serial_in_reg} : {serial_in_reg, out[5:1]};
+    76              3                        238                         6'b100_0_0: out <= direction_reg ? {out[4:0], serial_in_reg} : {serial_in_reg, out[5:1]};
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    77                                       383     Count coming in to IF
+    77              2                        190                         6'b101_0_0: out <= direction_reg ? {out[4:0], out[5]} : {out[0], out[5:1]};
+    77              3                        193                         6'b101_0_0: out <= direction_reg ? {out[4:0], out[5]} : {out[0], out[5:1]};
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    85                                     11216     Count coming in to IF
+    85              1                        417             if(rst) begin
+    87              1                      10799             end else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    88                                     10799     Count coming in to IF
+    88              1                       5688                 if (invalid)
+    90              1                       5111                 else
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         2         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ALSU_tb/Golden_model --
+
+  File ALSU_GM.v
+----------------Focused Condition View-------------------
+Line       56 Item    1  (bypass_A_reg || bypass_B_reg)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  bypass_A_reg         Y
+  bypass_B_reg         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  bypass_A_reg_0        ~bypass_B_reg                 
+  Row   2:          1  bypass_A_reg_1        -                             
+  Row   3:          1  bypass_B_reg_0        ~bypass_A_reg                 
+  Row   4:          1  bypass_B_reg_1        ~bypass_A_reg                 
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      8         8         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /ALSU_tb/Golden_model --
+
+  File ALSU_GM.v
+----------------Focused Expression View-----------------
+Line       23 Item    1  ((red_op_A_reg | red_op_B_reg) & (opcode_reg[1] | opcode_reg[2]))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+   red_op_A_reg         Y
+   red_op_B_reg         Y
+  opcode_reg[1]         Y
+  opcode_reg[2]         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  red_op_A_reg_0        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_B_reg)
+  Row   2:          1  red_op_A_reg_1        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_B_reg)
+  Row   3:          1  red_op_B_reg_0        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_A_reg)
+  Row   4:          1  red_op_B_reg_1        ((opcode_reg[1] | opcode_reg[2]) && ~red_op_A_reg)
+  Row   5:          1  opcode_reg[1]_0       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[2])
+  Row   6:          1  opcode_reg[1]_1       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[2])
+  Row   7:          1  opcode_reg[2]_0       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[1])
+  Row   8:          1  opcode_reg[2]_1       ((red_op_A_reg | red_op_B_reg) && ~opcode_reg[1])
+
+----------------Focused Expression View-----------------
+Line       24 Item    1  (opcode_reg[1] & opcode_reg[2])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  opcode_reg[1]         Y
+  opcode_reg[2]         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  opcode_reg[1]_0       opcode_reg[2]                 
+  Row   2:          1  opcode_reg[1]_1       opcode_reg[2]                 
+  Row   3:          1  opcode_reg[2]_0       opcode_reg[1]                 
+  Row   4:          1  opcode_reg[2]_1       opcode_reg[1]                 
+
+----------------Focused Expression View-----------------
+Line       25 Item    1  (invalid_red_op | invalid_opcode)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  invalid_red_op         Y
+  invalid_opcode         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  invalid_red_op_0      ~invalid_opcode               
+  Row   2:          1  invalid_red_op_1      ~invalid_opcode               
+  Row   3:          1  invalid_opcode_0      ~invalid_red_op               
+  Row   4:          1  invalid_opcode_1      ~invalid_red_op               
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      47        47         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /ALSU_tb/Golden_model --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ALSU_GM.v
+    1                                                module ALSU_GM (out, leds, A, B, opcode, clk, rst, cin, serial_in, 
+    2                                                            red_op_A, red_op_B, bypass_A, bypass_B, direction);
+    3                                                
+    4                                                    parameter INPUT_PRIORITY = "A";
+    5                                                    parameter FULL_ADDER = "ON";
+    6                                                
+    7                                                    input signed [2:0] A, B;
+    8                                                    input [2:0] opcode;
+    9                                                    input clk, rst, cin, serial_in, red_op_A, red_op_B, bypass_A, bypass_B, direction;
+    10                                               
+    11                                                   output reg signed [5:0] out; 
+    12                                                   output reg [15:0] leds;
+    13                                               
+    14                                                   wire invalid_red_op, invalid_opcode, invalid;
+    15                                                   reg signed [2:0] A_reg, B_reg;
+    16                                                   reg [2:0] opcode_reg;
+    17                                               
+    18                                                   reg signed [1:0] cin_reg; 
+    19                                                   reg serial_in_reg, red_op_A_reg, red_op_B_reg, bypass_A_reg, bypass_B_reg, direction_reg;
+    20                                               
+    21              1                       9426         wire signed [2:0] priority_var = (INPUT_PRIORITY == "A") ? A_reg : (INPUT_PRIORITY == "B") ?  B_reg : 0;
+    22                                               
+    23              1                      10442         assign invalid_red_op = (red_op_A_reg | red_op_B_reg) & (opcode_reg[1] | opcode_reg[2]);
+    24              1                       9359         assign invalid_opcode = opcode_reg[1] & opcode_reg[2];
+    25              1                       6364         assign invalid = invalid_red_op | invalid_opcode;
+    26                                                       
+    27              1                      11212         always @(posedge clk or posedge rst) begin
+    28                                                       if (rst) begin
+    29              1                        413                 out <= 0;
+    30              1                        413                 leds <= 0;
+    31              1                        413                 cin_reg <= 0;
+    32              1                        413                 red_op_B_reg <= 0;
+    33              1                        413                 red_op_A_reg <= 0;
+    34              1                        413                 bypass_B_reg <= 0;
+    35              1                        413                 bypass_A_reg <= 0;
+    36              1                        413                 direction_reg <= 0;
+    37              1                        413                 serial_in_reg <= 0;
+    38              1                        413                 opcode_reg <= 0;
+    39              1                        413                 A_reg <= 0;
+    40              1                        413                 B_reg <= 0;
+    41                                                       end
+    42                                               
+    43                                                       else begin
+    44              1                      10799                 cin_reg       <= cin;
+    45              1                      10799                 red_op_B_reg  <= red_op_B;
+    46              1                      10799                 red_op_A_reg  <= red_op_A;
+    47              1                      10799                 bypass_B_reg  <= bypass_B;
+    48              1                      10799                 bypass_A_reg  <= bypass_A;
+    49              1                      10799                 direction_reg <= direction;
+    50              1                      10799                 serial_in_reg <= serial_in;
+    51              1                      10799                 opcode_reg    <= opcode;
+    52              1                      10799                 A_reg         <= A;
+    53              1                      10799                 B_reg         <= B;
+    54                                                           
+    55                                               
+    56                                                           if (bypass_A_reg || bypass_B_reg) begin
+    57                                                               case ({bypass_A_reg, bypass_B_reg})
+    58              1                        198                         1: out <= B_reg;
+    59              1                        215                         2: out <= A_reg;
+    60              1                          2                         3: out <= priority_var;
+    61                                                               endcase
+    62                                                           end 
+    63                                                           
+    64                                                           else begin
+    65                                                               case ({opcode_reg, red_op_A_reg, red_op_B_reg})
+    66              1                       1203                         6'b000_0_0: out <= A_reg | B_reg;
+    67              1                        194                         6'b000_0_1: out <= |B_reg;
+    68              1                        141                         6'b000_1_0: out <= |A_reg;
+    69              1                        250                         6'b000_1_1: out <= |priority_var;
+    70              1                       1010                         6'b001_0_0: out <= A_reg ^ B_reg;
+    71              1                        172                         6'b001_0_1: out <= ^B_reg;
+    72              1                        168                         6'b001_1_0: out <= ^A_reg;
+    73              1                        231                         6'b001_1_1: out <= ^priority_var;
+    74              1                        362                         6'b010_0_0: out <= (FULL_ADDER == "ON") ? (A_reg + B_reg + cin_reg) : (A_reg + B_reg);
+    75              1                        380                         6'b011_0_0: out <= A_reg * B_reg;
+    76              1                        439                         6'b100_0_0: out <= direction_reg ? {out[4:0], serial_in_reg} : {serial_in_reg, out[5:1]};
+    77              1                        383                         6'b101_0_0: out <= direction_reg ? {out[4:0], out[5]} : {out[0], out[5:1]};
+    78              1                       5451                         default   : out <= 0;         
+    79                                                               endcase
+    80                                                           end
+    81                                                       end        
+    82                                                   end 
+    83                                               
+    84              1                      11216         always @(posedge clk or posedge rst) begin
+    85                                                       if(rst) begin
+    86              1                        417                 leds <= 0;
+    87                                                       end else begin
+    88                                                           if (invalid)
+    89              1                       5688                     leds <= ~leds;
+    90                                                           else
+    91              1                       5111                     leds <= 0;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        126       124         2    98.41%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /ALSU_tb/Golden_model --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                            A[0-2]           1           1                              100.00 
+                                        A_reg[2-0]           1           1                              100.00 
+                                            B[0-2]           1           1                              100.00 
+                                        B_reg[2-0]           1           1                              100.00 
+                                          bypass_A           1           1                              100.00 
+                                      bypass_A_reg           1           1                              100.00 
+                                          bypass_B           1           1                              100.00 
+                                      bypass_B_reg           1           1                              100.00 
+                                               cin           1           1                              100.00 
+                                        cin_reg[1]           0           0                                0.00 
+                                        cin_reg[0]           1           1                              100.00 
+                                               clk           1           1                              100.00 
+                                         direction           1           1                              100.00 
+                                     direction_reg           1           1                              100.00 
+                                           invalid           1           1                              100.00 
+                                    invalid_opcode           1           1                              100.00 
+                                    invalid_red_op           1           1                              100.00 
+                                        leds[15-0]           1           1                              100.00 
+                                       opcode[0-2]           1           1                              100.00 
+                                   opcode_reg[2-0]           1           1                              100.00 
+                                          out[5-0]           1           1                              100.00 
+                                 priority_var[0-2]           1           1                              100.00 
+                                          red_op_A           1           1                              100.00 
+                                      red_op_A_reg           1           1                              100.00 
+                                          red_op_B           1           1                              100.00 
+                                      red_op_B_reg           1           1                              100.00 
+                                               rst           1           1                              100.00 
+                                         serial_in           1           1                              100.00 
+                                     serial_in_reg           1           1                              100.00 
+
+Total Node Count     =         63 
+Toggled Node Count   =         62 
+Untoggled Node Count =          1 
+
+Toggle Coverage      =      98.41% (124 of 126 bins)
+
+=================================================================================
+=== Instance: /ALSU_tb
+=== Design Unit: work.ALSU_tb
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         3         1    75.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /ALSU_tb
+NOTE: The modification timestamp for source file 'ALSU_tb.sv' has been altered since compilation.
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ALSU_tb.sv
+------------------------------------IF Branch------------------------------------
+    92                                     11006     Count coming in to IF
+    92              1                    ***0***             if (leds_exp !== leds_DUT || out_exp !== out_DUT) begin
+    96              1                      11006             end else begin
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    102                                    11006     Count coming in to IF
+    102             1                      10581             if (!bypass_A && !bypass_B) begin
+                                             425     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         2         2    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /ALSU_tb --
+NOTE: The modification timestamp for source file 'ALSU_tb.sv' has been altered since compilation.
+
+  File ALSU_tb.sv
+----------------Focused Condition View-------------------
+Line       92 Item    1  ((leds_exp !== leds_DUT) || (out_exp !== out_DUT))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+               Input Term   Covered  Reason for no coverage   Hint
+              -----------  --------  -----------------------  --------------
+  (leds_exp !== leds_DUT)         N  '_1' not hit             Hit '_1'
+    (out_exp !== out_DUT)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target                 Non-masking condition(s)      
+ ---------  ---------  --------------------       -------------------------     
+  Row   1:          1  (leds_exp !== leds_DUT)_0  ~(out_exp !== out_DUT)        
+  Row   2:    ***0***  (leds_exp !== leds_DUT)_1  -                             
+  Row   3:          1  (out_exp !== out_DUT)_0    ~(leds_exp !== leds_DUT)      
+  Row   4:    ***0***  (out_exp !== out_DUT)_1    ~(leds_exp !== leds_DUT)      
+
+----------------Focused Condition View-------------------
+Line       102 Item    1  (bypass_A ~| bypass_B)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    bypass_A         Y
+    bypass_B         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  bypass_A_0            ~bypass_B                     
+  Row   2:          1  bypass_A_1            ~bypass_B                     
+  Row   3:          1  bypass_B_0            ~bypass_A                     
+  Row   4:          1  bypass_B_1            ~bypass_A                     
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      54        51         3    94.44%
+
+================================Statement Details================================
+
+Statement Coverage for instance /ALSU_tb --
+NOTE: The modification timestamp for source file 'ALSU_tb.sv' has been altered since compilation.
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ALSU_tb.sv
+    1                                                module ALSU_tb;
+    2                                                    import pkg::*;
+    3                                                
+    4                                                    parameter INPUT_PRIORITY = "A";
+    5                                                    parameter FULL_ADDER = "ON";
+    6                                                    logic clk, cin, rst, red_op_A, red_op_B, bypass_A, bypass_B, direction, serial_in;
+    7                                                    logic signed [2:0] A, B; 
+    8                                                    logic [15:0] leds_exp, leds_DUT;
+    9                                                    logic signed [5:0] out_exp, out_DUT;
+    10                                               
+    11                                                   pkg::ALSU_cc pkg1;
+    12                                                   pkg::ALSU_cc::opcode_e opcode; 
+    13                                               
+    14                                                   integer errors, corrects;
+    15                                               
+    16                                               
+    17                                                   ALSU #(.INPUT_PRIORITY(INPUT_PRIORITY), .FULL_ADDER(FULL_ADDER)) DUT (
+    18                                                       .A(A), .B(B), .cin(cin), .serial_in(serial_in), .red_op_A(red_op_A), 
+    19                                                       .red_op_B(red_op_B), .opcode(opcode), .bypass_A(bypass_A), .bypass_B(bypass_B), 
+    20                                                       .clk(clk), .rst(rst), .direction(direction), .leds(leds_DUT), .out(out_DUT)
+    21                                                   );
+    22                                               
+    23                                                   ALSU_GM #(.INPUT_PRIORITY(INPUT_PRIORITY), .FULL_ADDER(FULL_ADDER)) Golden_model (
+    24                                                       .out(out_exp), .leds(leds_exp), .A(A), .B(B), .opcode(opcode), .clk(clk), 
+    25                                                       .rst(rst), .cin(cin), .serial_in(serial_in), .red_op_A(red_op_A), 
+    26                                                       .red_op_B(red_op_B), .bypass_A(bypass_A), .bypass_B(bypass_B), .direction(direction)
+    27                                                   );
+    28                                               
+    29                                                   initial begin
+    30              1                          1             clk = 0;
+    31              1                          1             forever #1 clk = ~clk;
+    31              2                      22021     
+    31              3                      22020     
+    32                                                   end
+    33                                               
+    34                                                   initial begin
+    35              1                          1             errors = 0; 
+    36              1                          1             corrects = 0;
+    37              1                          1             pkg1 = new();
+    38              1                          1             pkg1.cvr_gp.start();
+    39                                                       //ALSU_1
+    40              1                          1             rst = 1; 
+    41              1                          1             #10 rst = 0;
+    41              2                          1     
+    42                                               
+    43              1                          1             pkg1.opcode_seq_con.constraint_mode(0);
+    44                                                       //ALSU_2
+    45              1                      11000             repeat (15000) begin
+    46              1                      11000                 void'(pkg1.randomize());
+    47              1                      11000                 opcode = pkg1.opcode;
+    48              1                      11000                 rst = pkg1.rst;
+    49              1                      11000                 cin = pkg1.cin;
+    50              1                      11000                 red_op_A = pkg1.red_op_A;
+    51              1                      11000                 red_op_B = pkg1.red_op_B;
+    52              1                      11000                 bypass_A = pkg1.bypass_A;
+    53              1                      11000                 bypass_B = pkg1.bypass_B;
+    54              1                      11000                 direction = pkg1.direction;
+    55              1                      11000                 serial_in = pkg1.serial_in;
+    56              1                      11000                 A = pkg1.A;
+    57              1                      11000                 B = pkg1.B;
+    58              1                      11000                 sample_cvr_gp(); 
+    59              1                      11000                 check(leds_exp, leds_DUT, out_exp, out_DUT);
+    60                                                       end
+    61                                                       
+    62              1                          1             pkg1.opcode_seq_con.constraint_mode(1);
+    63              1                          1             pkg1.constraint_mode(0);
+    64              1                          1             rst = 0;
+    65              1                          1             bypass_A = 0; 
+    66              1                          1             bypass_B = 0;
+    67              1                          1             red_op_A = 0; 
+    68              1                          1             red_op_B = 0;
+    69                                               
+    70              1                          1             void'(pkg1.randomize());
+    71                                               
+    72              1                          1             for (int i = 0; i < 6; i++) begin
+    72              2                          6     
+    73              1                          6                 opcode = pkg1.opcode_valid[i]; 
+    74              1                          6                 void'(pkg1.randomize()); 
+    75              1                          6                 A = pkg1.A;
+    76              1                          6                 B = pkg1.B;
+    77              1                          6                 cin = pkg1.cin;
+    78              1                          6                 serial_in = pkg1.serial_in;
+    79              1                          6                 direction = pkg1.direction;
+    80              1                          6                 sample_cvr_gp(); 
+    81              1                          6                 check(leds_exp, leds_DUT, out_exp, out_DUT);
+    82                                                       end
+    83                                               
+    84              1                          1             $display("Test is done: errors found = %d, correct found = %d", errors, corrects);
+    85              1                          1             $stop;
+    86              1                    ***0***             pkg1.cvr_gp.stop();
+    87                                                   end
+    88                                               
+    89                                                   // Check task
+    90                                                   task check(input logic [15:0] leds_exp, leds_DUT, input logic signed [5:0] out_exp, out_DUT);
+    91              1                      11006             @(negedge clk);
+    92                                                       if (leds_exp !== leds_DUT || out_exp !== out_DUT) begin
+    93              1                    ***0***                 $display("Error: expected leds=%h, found=%h ; expected out=%0d, found=%0d", 
+    94                                                                    leds_exp, leds_DUT, out_exp, out_DUT);
+    95              1                    ***0***                 errors = errors + 1;
+    96                                                       end else begin
+    97              1                      11006                 corrects = corrects + 1;
+    98                                                       end
+    99                                                   endtask
+    100                                                  
+    101                                                  task sample_cvr_gp();
+    102                                                      if (!bypass_A && !bypass_B) begin
+    103             1                      10581                 pkg1.cvr_gp.sample();
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        254       153       101    60.23%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /ALSU_tb --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                            A[0-2]           1           1                              100.00 
+                                            B[0-2]           1           1                              100.00 
+                                          bypass_A           1           1                              100.00 
+                                          bypass_B           1           1                              100.00 
+                                               cin           1           1                              100.00 
+                                               clk           1           1                              100.00 
+                                    corrects[0-12]           1           1                              100.00 
+                                      corrects[13]           0           1                               50.00 
+                                   corrects[14-31]           0           0                                0.00 
+                                         direction           1           1                              100.00 
+                                      errors[0-31]           0           0                                0.00 
+                                    leds_DUT[0-15]           1           1                              100.00 
+                                    leds_exp[0-15]           1           1                              100.00 
+                                            opcode               ENUM type       Value       Count 
+                                                                        OR           5      100.00 
+                                                                       XOR           1      100.00 
+                                                                       ADD           7      100.00 
+                                                                      MULT           5      100.00 
+                                                                     SHIFT           6      100.00 
+                                                                    ROTATE           4      100.00 
+                                                                 INVALID_6           2      100.00 
+                                                                 INVALID_7           1      100.00 
+                                      out_DUT[0-5]           1           1                              100.00 
+                                      out_exp[0-5]           1           1                              100.00 
+                                          red_op_A           1           1                              100.00 
+                                          red_op_B           1           1                              100.00 
+                                               rst           1           1                              100.00 
+                                         serial_in           1           1                              100.00 
+
+Total Node Count     =        131 
+Toggled Node Count   =         80 
+Untoggled Node Count =         51 
+
+Toggle Coverage      =      60.23% (153 of 254 bins)
+
+=================================================================================
+=== Instance: /pkg
+=== Design Unit: work.pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses         18        na        na        na
+            Covergroup Bins        121       121         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg/ALSU_cc/cvr_gp                             100.00%        100          -    Covered              
+    covered/total bins:                                   121        121          -                      
+    missing/total bins:                                     0        121          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint A_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint B_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ALU_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ALU_Bins_bitwise                       100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cin_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint direction_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint serial_in_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint red_op_A_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint red_op_B_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint opcode_trans                           100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_add_mult_AB                           100.00%        100          -    Covered              
+        covered/total bins:                                54         54          -                      
+        missing/total bins:                                 0         54          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_add_cin                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_shift_rotate_dir                      100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_shift_serial_in                       100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_or_xor_red_op_A                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_or_xor_red_op_B                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg::ALSU_cc::cvr_gp           100.00%        100          -    Covered              
+    covered/total bins:                                   121        121          -                      
+    missing/total bins:                                     0        121          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin A_data_0                                     2061          1          -    Covered              
+        bin A_data_max                                   1659          1          -    Covered              
+        bin A_data_min                                   1932          1          -    Covered              
+        default bin A_data_default                       4929                     -    Occurred             
+    Coverpoint A_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin A_data_walkingones[1]                         235          1          -    Covered              
+        bin A_data_walkingones[2]                         243          1          -    Covered              
+        bin A_data_walkingones[4]                         420          1          -    Covered              
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin B_data_0                                     2553          1          -    Covered              
+        bin B_data_max                                   1684          1          -    Covered              
+        bin B_data_min                                   1807          1          -    Covered              
+        default bin B_data_default                       4537                     -    Occurred             
+    Coverpoint B_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin B_data_walkingones[1]                         252          1          -    Covered              
+        bin B_data_walkingones[2]                         248          1          -    Covered              
+        bin B_data_walkingones[4]                         437          1          -    Covered              
+    Coverpoint ALU_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin Bins_shift[SHIFT]                            1766          1          -    Covered              
+        bin Bins_shift[ROTATE]                           1690          1          -    Covered              
+        bin Bins_arith[ADD]                              1491          1          -    Covered              
+        bin Bins_arith[MULT]                             1470          1          -    Covered              
+        bin Bins_bitwise[OR]                             1647          1          -    Covered              
+        bin Bins_bitwise[XOR]                            1646          1          -    Covered              
+        bin Bins_invalid[INVALID_6]                       441          1          -    Covered              
+        bin Bins_invalid[INVALID_7]                       430          1          -    Covered              
+    Coverpoint ALU_Bins_bitwise                       100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin Bins_bitwise[OR]                             1647          1          -    Covered              
+        bin Bins_bitwise[XOR]                            1646          1          -    Covered              
+    Coverpoint cin_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cin_0                                        5229          1          -    Covered              
+        bin cin_1                                        5352          1          -    Covered              
+    Coverpoint direction_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin dir_0                                        5396          1          -    Covered              
+        bin dir_1                                        5185          1          -    Covered              
+    Coverpoint serial_in_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin sin_0                                        5276          1          -    Covered              
+        bin sin_1                                        5305          1          -    Covered              
+    Coverpoint red_op_A_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_A_0                                   6124          1          -    Covered              
+        bin red_op_A_1                                   4457          1          -    Covered              
+    Coverpoint red_op_B_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_B_0                                   6024          1          -    Covered              
+        bin red_op_B_1                                   4557          1          -    Covered              
+    Coverpoint opcode_trans                           100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin trans_OR_XOR                                  257          1          -    Covered              
+        bin trans_XOR_ADD                                 248          1          -    Covered              
+        bin trans_ADD_MULT                                212          1          -    Covered              
+        bin trans_MULT_SHIFT                              229          1          -    Covered              
+        bin trans_SHIFT_ROTATE                            277          1          -    Covered              
+    Cross cross_add_mult_AB                           100.00%        100          -    Covered              
+        covered/total bins:                                54         54          -                      
+        missing/total bins:                                 0         54          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <A_data_min,B_data_min,Bins_invalid[INVALID_7]> 
+                                                            8          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_bitwise[XOR]> 
+                                                           18          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_bitwise[OR]> 
+                                                           14          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_invalid[INVALID_7]> 
+                                                            7          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_bitwise[XOR]> 
+                                                           15          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_invalid[INVALID_6]> 
+                                                            3          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_bitwise[OR]> 
+                                                           13          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_invalid[INVALID_7]> 
+                                                            3          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_bitwise[XOR]> 
+                                                           56          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_invalid[INVALID_6]> 
+                                                            5          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_bitwise[OR]> 
+                                                           71          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_invalid[INVALID_7]> 
+                                                            8          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_bitwise[XOR]> 
+                                                           21          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_invalid[INVALID_6]> 
+                                                            1          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_bitwise[OR]> 
+                                                           19          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_invalid[INVALID_7]> 
+                                                            3          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_bitwise[XOR]> 
+                                                          118          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_invalid[INVALID_6]> 
+                                                           12          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_bitwise[OR]> 
+                                                          132          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_invalid[INVALID_7]> 
+                                                            6          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_bitwise[XOR]> 
+                                                           11          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_bitwise[OR]> 
+                                                           14          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_invalid[INVALID_7]> 
+                                                           10          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_bitwise[XOR]> 
+                                                           26          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_bitwise[OR]> 
+                                                           36          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_invalid[INVALID_7]> 
+                                                            6          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_bitwise[XOR]> 
+                                                           27          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_invalid[INVALID_6]> 
+                                                           12          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_bitwise[OR]> 
+                                                           17          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_invalid[INVALID_7]> 
+                                                           10          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_bitwise[XOR]> 
+                                                           37          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_bitwise[OR]> 
+                                                           33          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_arith[MULT]> 
+                                                          125          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_arith[ADD]> 
+                                                          140          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_arith[MULT]> 
+                                                          132          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_arith[ADD]> 
+                                                          122          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_arith[MULT]> 
+                                                          131          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_arith[ADD]> 
+                                                          138          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_arith[MULT]> 
+                                                          135          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_arith[ADD]> 
+                                                          123          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_arith[MULT]> 
+                                                          145          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_arith[ADD]> 
+                                                          139          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_arith[MULT]> 
+                                                          114          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_arith[ADD]> 
+                                                          141          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_arith[MULT]> 
+                                                          118          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_arith[ADD]> 
+                                                          137          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_arith[MULT]> 
+                                                          133          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_arith[ADD]> 
+                                                          132          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_arith[MULT]> 
+                                                          149          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_arith[ADD]> 
+                                                          143          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin shift_A_B                          500                     -    Occurred             
+    Cross cross_add_cin                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin cr_shift_add_cin                         2961          1          -    Covered              
+    Cross cross_shift_rotate_dir                      100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin cr_shift_rotate_dir                      3456          1          -    Covered              
+    Cross cross_shift_serial_in                       100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <Bins_invalid[INVALID_7],sin_1>           206          1          -    Covered              
+            bin <Bins_invalid[INVALID_6],sin_1>           225          1          -    Covered              
+            bin <Bins_bitwise[XOR],sin_1>                 813          1          -    Covered              
+            bin <Bins_bitwise[OR],sin_1>                  836          1          -    Covered              
+            bin <Bins_arith[MULT],sin_1>                  750          1          -    Covered              
+            bin <Bins_arith[ADD],sin_1>                   759          1          -    Covered              
+            bin <Bins_shift[ROTATE],sin_1>                829          1          -    Covered              
+            bin <Bins_shift[SHIFT],sin_1>                 887          1          -    Covered              
+            bin <Bins_invalid[INVALID_7],sin_0>           224          1          -    Covered              
+            bin <Bins_invalid[INVALID_6],sin_0>           216          1          -    Covered              
+            bin <Bins_bitwise[XOR],sin_0>                 833          1          -    Covered              
+            bin <Bins_bitwise[OR],sin_0>                  811          1          -    Covered              
+            bin <Bins_arith[MULT],sin_0>                  720          1          -    Covered              
+            bin <Bins_arith[ADD],sin_0>                   732          1          -    Covered              
+            bin <Bins_shift[ROTATE],sin_0>                861          1          -    Covered              
+            bin <Bins_shift[SHIFT],sin_0>                 879          1          -    Covered              
+    Cross cross_or_xor_red_op_A                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <B_data_0,A_data_walkingones[4],Bins_bitwise[XOR]> 
+                                                           43          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[4],Bins_bitwise[OR]> 
+                                                           38          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[2],Bins_bitwise[XOR]> 
+                                                           59          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[2],Bins_bitwise[OR]> 
+                                                           47          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[1],Bins_bitwise[XOR]> 
+                                                           47          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[1],Bins_bitwise[OR]> 
+                                                           34          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin B_min                                0                     -    ZERO                 
+            ignore_bin B_max                                0                     -    ZERO                 
+    Cross cross_or_xor_red_op_B                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <A_data_0,B_data_walkingones[4],Bins_bitwise[XOR]> 
+                                                           50          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[4],Bins_bitwise[OR]> 
+                                                           60          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[2],Bins_bitwise[XOR]> 
+                                                           45          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[2],Bins_bitwise[OR]> 
+                                                           46          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[1],Bins_bitwise[XOR]> 
+                                                           47          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[1],Bins_bitwise[OR]> 
+                                                           57          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin A_min                                0                     -    ZERO                 
+            ignore_bin A_max                                0                     -    ZERO                 
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       2         2         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File pkg_ALSU.sv
+    1                                                package pkg;
+    2                                                
+    3                                                class ALSU_cc;
+    4                                                typedef enum bit [2:0] {OR, XOR, ADD, MULT, SHIFT, ROTATE, INVALID_6, INVALID_7} opcode_e;
+    5                                                typedef enum bit [2:0] {MAXPOS=3'b011, ZERO = 3'b000, MAXNEG=3'b100} reg_e;
+    6                                                parameter VALID_OP = 6;
+    7                                                rand logic rst, cin, red_op_A, red_op_B, bypass_A, bypass_B, direction, serial_in;
+    8                                                rand logic [2:0] A, B;
+    9                                                rand opcode_e opcode;
+    10                                               rand opcode_e opcode_valid [VALID_OP];
+    11                                               rand reg_e enum_ext_A, enum_ext_B;
+    12                                               rand logic [3:0] A_rem_values, B_rem_values;
+    13              1                          1     bit [2:0] walking_ones[] = '{3'b001, 3'b010, 3'b100};
+    14                                               rand bit [2:0] walking_ones_t, walking_ones_f;
+    15                                               
+    16                                               // ALSU_1
+    17                                               constraint rst_con {
+    18                                                   rst dist {1:= 2, 0:= 98};
+    19                                               }
+    20                                               
+    21                                               constraint A_B_con {
+    22                                                   A_rem_values != MAXPOS || 0 || MAXNEG;
+    23                                                   B_rem_values != MAXPOS || 0 || MAXNEG;
+    24                                                   walking_ones_t inside {walking_ones};
+    25                                                   !(walking_ones_f inside {walking_ones});
+    26                                               
+    27                                                   if (opcode == OR || opcode == XOR) {
+    28                                                   // ALSU_5, ALSU_7
+    29                                                   if (red_op_A == 1) {
+    30                                                   B == 0;
+    31                                                   A dist {walking_ones_t:= 80, walking_ones_f:= 20};
+    32                                                   } else if (red_op_B == 1) {
+    33                                                   A == 0;
+    34                                                   B dist {walking_ones_t:= 80, walking_ones_f:= 20};
+    35                                                   }
+    36                                                   } 
+    37                                                   else {
+    38                                                   if (opcode == ADD || opcode == MULT) {
+    39                                                   A dist {enum_ext_A:= 80, A_rem_values:= 20};
+    40                                                   B dist {enum_ext_B:= 80, B_rem_values:= 20};
+    41                                                   }
+    42                                                   }
+    43                                                   
+    44                                               }
+    45                                               
+    46                                               // ALSU_10
+    47                                               constraint opcode_con {
+    48                                                   opcode dist {[OR:ROTATE]:= 80, [INVALID_6:INVALID_7]:= 20};
+    49                                               }
+    50                                               
+    51                                               // ALSU_11
+    52                                               constraint bypass_con {
+    53                                                   bypass_A dist {1:= 2, 0:= 98};
+    54                                                   bypass_B dist {1:= 2, 0:= 98};
+    55                                               }
+    56                                               
+    57                                               // ALSU_12
+    58                                               constraint opcode_seq_con {
+    59                                                   foreach (opcode_valid[i])
+    60                                                   foreach (opcode_valid[j]) {
+    61                                                   if (i != j) {
+    62                                                   opcode_valid[i] != opcode_valid[j];
+    63                                                   opcode_valid[i] inside {[OR:ROTATE]};
+    64                                                   }
+    65                                                   }
+    66                                               }
+    67                                               
+    68                                               covergroup cvr_gp;
+    69                                                   A_cp : coverpoint A {
+    70                                                       bins A_data_0      = { ZERO };
+    71                                                       bins A_data_max    = { MAXPOS };
+    72                                                       bins A_data_min    = { MAXNEG };
+    73                                                       bins A_data_default= default;
+    74                                                   }
+    75                                                   A_data_walkingones_cp : coverpoint A {
+    76                                                       bins A_data_walkingones[] = { 3'b001, 3'b010, 3'b100 } iff (red_op_A && !red_op_B);
+    77                                                   }
+    78                                                   B_cp : coverpoint B {
+    79                                                       bins B_data_0       = { ZERO };
+    80                                                       bins B_data_max     = { MAXPOS };
+    81                                                       bins B_data_min     = { MAXNEG };
+    82                                                       bins B_data_default = default;
+    83                                                   }
+    84                                                   B_data_walkingones_cp : coverpoint B {
+    85                                                       bins B_data_walkingones[] = { 3'b001, 3'b010, 3'b100 } iff (red_op_B && !red_op_A);
+    86                                                   }
+    87                                                   ALU_cp : coverpoint opcode {
+    88                                                       bins Bins_shift[]   = { SHIFT, ROTATE };
+    89                                                       bins Bins_arith[]   = { ADD, MULT };
+    90                                                       bins Bins_bitwise[] = { OR, XOR };
+    91                                                       bins Bins_invalid[] = { INVALID_6, INVALID_7 };
+    92                                                   }
+    93                                                   ALU_Bins_bitwise : coverpoint opcode {
+    94                                                       bins Bins_bitwise[] = { OR, XOR };
+    95                                                   }
+    96                                                   cin_cp : coverpoint cin {
+    97                                                       bins cin_0 = { 0 };
+    98                                                       bins cin_1 = { 1 };
+    99                                                   }
+    100                                                  direction_cp : coverpoint direction {
+    101                                                      bins dir_0 = { 0 };
+    102                                                      bins dir_1 = { 1 };
+    103                                                  }
+    104                                                  serial_in_cp : coverpoint serial_in {
+    105                                                      bins sin_0 = { 0 };
+    106                                                      bins sin_1 = { 1 };
+    107                                                  }
+    108                                                  red_op_A_cp : coverpoint red_op_A {
+    109                                                      bins red_op_A_0 = { 0 };
+    110                                                      bins red_op_A_1 = { 1 };
+    111                                                  }
+    112                                                  red_op_B_cp : coverpoint red_op_B {
+    113                                                      bins red_op_B_0 = { 0 };
+    114                                                      bins red_op_B_1 = { 1 };
+    115                                                  }
+    116                                                  opcode_trans: coverpoint opcode {
+    117                                                      bins trans_OR_XOR = (OR => XOR);
+    118                                                      bins trans_XOR_ADD = (XOR => ADD);
+    119                                                      bins trans_ADD_MULT = (ADD => MULT);
+    120                                                      bins trans_MULT_SHIFT = (MULT => SHIFT);
+    121                                                      bins trans_SHIFT_ROTATE = (SHIFT => ROTATE);
+    122                                                  }
+    123                                                  cross_add_mult_AB: cross A_cp, B_cp, ALU_cp {
+    124                                                      ignore_bins shift_A_B = binsof (ALU_cp.Bins_shift);
+    125                                                  }
+    126                                                  cross_add_cin: cross ALU_cp, cin_cp {
+    127                                                      option.cross_auto_bin_max = 0;
+    128                                                      bins cr_shift_add_cin = binsof(ALU_cp.Bins_arith);
+    129                                                  }
+    130                                                  cross_shift_rotate_dir: cross ALU_cp, direction_cp {
+    131                                                      option.cross_auto_bin_max = 0;
+    132                                                      bins cr_shift_rotate_dir = binsof(ALU_cp.Bins_shift);
+    133                                                  }
+    134                                              
+    135                                                  cross_shift_serial_in: cross ALU_cp, serial_in_cp;
+    136                                                  
+    137                                                  cross_or_xor_red_op_A: cross B_cp, A_data_walkingones_cp, ALU_Bins_bitwise iff (red_op_A){
+    138                                                      ignore_bins B_max = binsof(B_cp.B_data_max);
+    139                                                      ignore_bins B_min = binsof(B_cp.B_data_min);
+    140                                                  }
+    141                                                  cross_or_xor_red_op_B: cross A_cp, B_data_walkingones_cp, ALU_Bins_bitwise iff (red_op_B) {
+    142                                                      ignore_bins A_max = binsof(A_cp.A_data_max);
+    143                                                      ignore_bins A_min = binsof(A_cp.A_data_min);
+    144                                                  }
+    145                                              endgroup
+    146                                              
+    147                                              function new();
+    148             1                          1         cvr_gp = new();
+
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /pkg/ALSU_cc/cvr_gp                             100.00%        100          -    Covered              
+    covered/total bins:                                   121        121          -                      
+    missing/total bins:                                     0        121          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint A_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint B_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ALU_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint ALU_Bins_bitwise                       100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint cin_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint direction_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint serial_in_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint red_op_A_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint red_op_B_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint opcode_trans                           100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_add_mult_AB                           100.00%        100          -    Covered              
+        covered/total bins:                                54         54          -                      
+        missing/total bins:                                 0         54          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_add_cin                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_shift_rotate_dir                      100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_shift_serial_in                       100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_or_xor_red_op_A                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross cross_or_xor_red_op_B                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/pkg::ALSU_cc::cvr_gp           100.00%        100          -    Covered              
+    covered/total bins:                                   121        121          -                      
+    missing/total bins:                                     0        121          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint A_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin A_data_0                                     2061          1          -    Covered              
+        bin A_data_max                                   1659          1          -    Covered              
+        bin A_data_min                                   1932          1          -    Covered              
+        default bin A_data_default                       4929                     -    Occurred             
+    Coverpoint A_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin A_data_walkingones[1]                         235          1          -    Covered              
+        bin A_data_walkingones[2]                         243          1          -    Covered              
+        bin A_data_walkingones[4]                         420          1          -    Covered              
+    Coverpoint B_cp                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin B_data_0                                     2553          1          -    Covered              
+        bin B_data_max                                   1684          1          -    Covered              
+        bin B_data_min                                   1807          1          -    Covered              
+        default bin B_data_default                       4537                     -    Occurred             
+    Coverpoint B_data_walkingones_cp                  100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin B_data_walkingones[1]                         252          1          -    Covered              
+        bin B_data_walkingones[2]                         248          1          -    Covered              
+        bin B_data_walkingones[4]                         437          1          -    Covered              
+    Coverpoint ALU_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 8          8          -                      
+        missing/total bins:                                 0          8          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin Bins_shift[SHIFT]                            1766          1          -    Covered              
+        bin Bins_shift[ROTATE]                           1690          1          -    Covered              
+        bin Bins_arith[ADD]                              1491          1          -    Covered              
+        bin Bins_arith[MULT]                             1470          1          -    Covered              
+        bin Bins_bitwise[OR]                             1647          1          -    Covered              
+        bin Bins_bitwise[XOR]                            1646          1          -    Covered              
+        bin Bins_invalid[INVALID_6]                       441          1          -    Covered              
+        bin Bins_invalid[INVALID_7]                       430          1          -    Covered              
+    Coverpoint ALU_Bins_bitwise                       100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin Bins_bitwise[OR]                             1647          1          -    Covered              
+        bin Bins_bitwise[XOR]                            1646          1          -    Covered              
+    Coverpoint cin_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin cin_0                                        5229          1          -    Covered              
+        bin cin_1                                        5352          1          -    Covered              
+    Coverpoint direction_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin dir_0                                        5396          1          -    Covered              
+        bin dir_1                                        5185          1          -    Covered              
+    Coverpoint serial_in_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin sin_0                                        5276          1          -    Covered              
+        bin sin_1                                        5305          1          -    Covered              
+    Coverpoint red_op_A_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_A_0                                   6124          1          -    Covered              
+        bin red_op_A_1                                   4457          1          -    Covered              
+    Coverpoint red_op_B_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin red_op_B_0                                   6024          1          -    Covered              
+        bin red_op_B_1                                   4557          1          -    Covered              
+    Coverpoint opcode_trans                           100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin trans_OR_XOR                                  257          1          -    Covered              
+        bin trans_XOR_ADD                                 248          1          -    Covered              
+        bin trans_ADD_MULT                                212          1          -    Covered              
+        bin trans_MULT_SHIFT                              229          1          -    Covered              
+        bin trans_SHIFT_ROTATE                            277          1          -    Covered              
+    Cross cross_add_mult_AB                           100.00%        100          -    Covered              
+        covered/total bins:                                54         54          -                      
+        missing/total bins:                                 0         54          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <A_data_min,B_data_min,Bins_invalid[INVALID_7]> 
+                                                            8          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_bitwise[XOR]> 
+                                                           18          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_bitwise[OR]> 
+                                                           14          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_invalid[INVALID_7]> 
+                                                            7          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_bitwise[XOR]> 
+                                                           15          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_invalid[INVALID_6]> 
+                                                            3          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_bitwise[OR]> 
+                                                           13          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_invalid[INVALID_7]> 
+                                                            3          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_bitwise[XOR]> 
+                                                           56          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_invalid[INVALID_6]> 
+                                                            5          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_bitwise[OR]> 
+                                                           71          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_invalid[INVALID_7]> 
+                                                            8          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_bitwise[XOR]> 
+                                                           21          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_invalid[INVALID_6]> 
+                                                            1          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_bitwise[OR]> 
+                                                           19          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_invalid[INVALID_7]> 
+                                                            3          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_bitwise[XOR]> 
+                                                          118          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_invalid[INVALID_6]> 
+                                                           12          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_bitwise[OR]> 
+                                                          132          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_invalid[INVALID_7]> 
+                                                            6          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_bitwise[XOR]> 
+                                                           11          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_bitwise[OR]> 
+                                                           14          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_invalid[INVALID_7]> 
+                                                           10          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_bitwise[XOR]> 
+                                                           26          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_bitwise[OR]> 
+                                                           36          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_invalid[INVALID_7]> 
+                                                            6          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_bitwise[XOR]> 
+                                                           27          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_invalid[INVALID_6]> 
+                                                           12          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_bitwise[OR]> 
+                                                           17          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_invalid[INVALID_7]> 
+                                                           10          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_bitwise[XOR]> 
+                                                           37          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_invalid[INVALID_6]> 
+                                                            6          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_bitwise[OR]> 
+                                                           33          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_arith[MULT]> 
+                                                          125          1          -    Covered              
+            bin <A_data_min,B_data_min,Bins_arith[ADD]> 
+                                                          140          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_arith[MULT]> 
+                                                          132          1          -    Covered              
+            bin <A_data_max,B_data_min,Bins_arith[ADD]> 
+                                                          122          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_arith[MULT]> 
+                                                          131          1          -    Covered              
+            bin <A_data_0,B_data_min,Bins_arith[ADD]> 
+                                                          138          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_arith[MULT]> 
+                                                          135          1          -    Covered              
+            bin <A_data_min,B_data_max,Bins_arith[ADD]> 
+                                                          123          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_arith[MULT]> 
+                                                          145          1          -    Covered              
+            bin <A_data_min,B_data_0,Bins_arith[ADD]> 
+                                                          139          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_arith[MULT]> 
+                                                          114          1          -    Covered              
+            bin <A_data_max,B_data_max,Bins_arith[ADD]> 
+                                                          141          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_arith[MULT]> 
+                                                          118          1          -    Covered              
+            bin <A_data_max,B_data_0,Bins_arith[ADD]> 
+                                                          137          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_arith[MULT]> 
+                                                          133          1          -    Covered              
+            bin <A_data_0,B_data_max,Bins_arith[ADD]> 
+                                                          132          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_arith[MULT]> 
+                                                          149          1          -    Covered              
+            bin <A_data_0,B_data_0,Bins_arith[ADD]> 
+                                                          143          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin shift_A_B                          500                     -    Occurred             
+    Cross cross_add_cin                               100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin cr_shift_add_cin                         2961          1          -    Covered              
+    Cross cross_shift_rotate_dir                      100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin cr_shift_rotate_dir                      3456          1          -    Covered              
+    Cross cross_shift_serial_in                       100.00%        100          -    Covered              
+        covered/total bins:                                16         16          -                      
+        missing/total bins:                                 0         16          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <Bins_invalid[INVALID_7],sin_1>           206          1          -    Covered              
+            bin <Bins_invalid[INVALID_6],sin_1>           225          1          -    Covered              
+            bin <Bins_bitwise[XOR],sin_1>                 813          1          -    Covered              
+            bin <Bins_bitwise[OR],sin_1>                  836          1          -    Covered              
+            bin <Bins_arith[MULT],sin_1>                  750          1          -    Covered              
+            bin <Bins_arith[ADD],sin_1>                   759          1          -    Covered              
+            bin <Bins_shift[ROTATE],sin_1>                829          1          -    Covered              
+            bin <Bins_shift[SHIFT],sin_1>                 887          1          -    Covered              
+            bin <Bins_invalid[INVALID_7],sin_0>           224          1          -    Covered              
+            bin <Bins_invalid[INVALID_6],sin_0>           216          1          -    Covered              
+            bin <Bins_bitwise[XOR],sin_0>                 833          1          -    Covered              
+            bin <Bins_bitwise[OR],sin_0>                  811          1          -    Covered              
+            bin <Bins_arith[MULT],sin_0>                  720          1          -    Covered              
+            bin <Bins_arith[ADD],sin_0>                   732          1          -    Covered              
+            bin <Bins_shift[ROTATE],sin_0>                861          1          -    Covered              
+            bin <Bins_shift[SHIFT],sin_0>                 879          1          -    Covered              
+    Cross cross_or_xor_red_op_A                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <B_data_0,A_data_walkingones[4],Bins_bitwise[XOR]> 
+                                                           43          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[4],Bins_bitwise[OR]> 
+                                                           38          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[2],Bins_bitwise[XOR]> 
+                                                           59          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[2],Bins_bitwise[OR]> 
+                                                           47          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[1],Bins_bitwise[XOR]> 
+                                                           47          1          -    Covered              
+            bin <B_data_0,A_data_walkingones[1],Bins_bitwise[OR]> 
+                                                           34          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin B_min                                0                     -    ZERO                 
+            ignore_bin B_max                                0                     -    ZERO                 
+    Cross cross_or_xor_red_op_B                       100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <A_data_0,B_data_walkingones[4],Bins_bitwise[XOR]> 
+                                                           50          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[4],Bins_bitwise[OR]> 
+                                                           60          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[2],Bins_bitwise[XOR]> 
+                                                           45          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[2],Bins_bitwise[OR]> 
+                                                           46          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[1],Bins_bitwise[XOR]> 
+                                                           47          1          -    Covered              
+            bin <A_data_0,B_data_walkingones[1],Bins_bitwise[OR]> 
+                                                           57          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin A_min                                0                     -    ZERO                 
+            ignore_bin A_max                                0                     -    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 92.92%
+

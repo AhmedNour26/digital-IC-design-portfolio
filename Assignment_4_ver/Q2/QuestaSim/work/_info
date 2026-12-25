@@ -1,0 +1,226 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_4/Q2/QuestaSim
+T_opt
+!s110 1758824470
+VE_>[1ICTWlo]KaE7@Q8o81
+04 10 4 work counter_tb fast 0
+=17-e88088df5efe-68d58816-2b1-48fc
+Z2 !s124 OEM100
+Z3 o-quiet -auto_acc_if_foreign -work work +acc
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1758827398
+V[H4Z2oc8d=k40mPI8cceQ1
+04 11 4 work counter_top fast 0
+=1-e88088df5efe-68d59385-36a-3b3c
+R2
+R3
+R4
+n@_opt1
+R5
+vcounter
+Z6 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z7 !s110 1758827390
+!i10b 1
+!s100 bSaRdmKNFR1d9P92j[]gh0
+IF7cQKn2GP9ZWM:b@?IzV>3
+S1
+R1
+w1758824207
+8counter.sv
+Fcounter.sv
+!i122 70
+L0 8 18
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z10 !s108 1758827390.000000
+Z11 !s107 counter_assert.sva|counter_top.sv|counter.sv|counter_tb.sv|counter_pkg.sv|counter_int.sv|
+Z12 !s90 -reportprogress|300|-sv|counter_int.sv|counter_pkg.sv|counter_tb.sv|counter.sv|counter_top.sv|+cover|-covercells|counter_assert.sva|
+!i113 0
+Z13 !s102 +cover -covercells
+Z14 o-sv +cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+Ycounter_int
+R6
+R7
+!i10b 1
+!s100 HKG0Z<IFzLY5B722[67ie1
+Ic5n8gM:V?kXg8DNd]?b0o0
+S1
+R1
+w1758823836
+8counter_int.sv
+Fcounter_int.sv
+!i122 70
+Z15 L0 1 0
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R4
+Xcounter_pkg
+R6
+R7
+!i10b 1
+!s100 EkcbeVbnmWoX1c9ZQ5nPS3
+INbLWKG^mWT1H4zK^6R6?]1
+S1
+R1
+w1758826833
+8counter_pkg.sv
+Fcounter_pkg.sv
+!i122 70
+R15
+VNbLWKG^mWT1H4zK^6R6?]1
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R4
+vcounter_sva
+R6
+R7
+!i10b 1
+!s100 :2e1VoEi0I^z03Em5VMKe3
+IZ]bd8`>g7BzG>G<9X`=nl0
+S1
+R1
+w1758827388
+8counter_assert.sva
+Fcounter_assert.sva
+!i122 70
+L0 1 52
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R4
+vcounter_tb
+R6
+Z16 DXx4 work 11 counter_pkg 0 22 NbLWKG^mWT1H4zK^6R6?]1
+DXx4 work 18 counter_tb_sv_unit 0 22 A0::j@UkK3QWIWkenA`A03
+R7
+R8
+r1
+!s85 0
+!i10b 1
+!s100 8TT^NboQ=1P0^D6d:HCI>0
+I6c3CW>P=b2NFH8gjX97YI2
+!s105 counter_tb_sv_unit
+S1
+R1
+Z17 w1758826813
+Z18 8counter_tb.sv
+Z19 Fcounter_tb.sv
+!i122 70
+L0 3 81
+R9
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R4
+Xcounter_tb_sv_unit
+R6
+R16
+R7
+VA0::j@UkK3QWIWkenA`A03
+r1
+!s85 0
+!i10b 1
+!s100 PN?;`fFgUG_SoBY??iPU@2
+IA0::j@UkK3QWIWkenA`A03
+!i103 1
+S1
+R1
+R17
+R18
+R19
+!i122 70
+R15
+R9
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R4
+vcounter_top
+R6
+R7
+!i10b 1
+!s100 K7mWkD=JZAhMRASEen1IY0
+IlT<FoKAG@bhk:9_D[BRjF2
+S1
+R1
+w1758824796
+8counter_top.sv
+Fcounter_top.sv
+!i122 70
+L0 1 19
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R4

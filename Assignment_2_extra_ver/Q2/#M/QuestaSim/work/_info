@@ -1,0 +1,88 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_1/Q3/QuestaSim
+T_opt
+!s110 1756291036
+V21LVcioFY>`W`z5nEiX^80
+Z2 04 6 4 work ALU_tb fast 0
+=1-e88088df5efe-68aedfdc-2ca-5774
+Z3 !s124 OEM100
+Z4 o-quiet -auto_acc_if_foreign -work work +acc
+Z5 tCvgOpt 0
+n@_opt
+Z6 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1756291518
+VkB3nh^od]VJ1@Dlzncn>@0
+R2
+=1-e88088df5efe-68aee1be-1f0-c94
+R3
+R4
+R5
+n@_opt1
+R6
+R1
+vALU_4_bit
+Z7 !s110 1756295588
+!i10b 1
+!s100 F`Y[W>e:FM630FfaX]=9[1
+IXVfO`RA`T82@IZmbEWJ@41
+R1
+w1756135695
+8ALU.v
+FALU.v
+!i122 17
+L0 1 38
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z10 !s108 1756295588.000000
+!s107 ALU_tb.sv|ALU.v|
+Z11 !s90 -reportprogress|300|ALU.v|ALU_tb.sv|+cover|-covercells|
+!i113 0
+Z12 !s102 +cover -covercells
+Z13 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R5
+n@a@l@u_4_bit
+vALU_tb
+DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R7
+!i10b 1
+!s100 IEHUnXJJT4_F@D450Q2jm3
+Ibm^?<@`@9L_jU8dKe085W3
+S1
+R1
+w1756291338
+8ALU_tb.sv
+FALU_tb.sv
+!i122 17
+L0 1 139
+R8
+R9
+r1
+!s85 0
+31
+R10
+Z14 !s107 ALU_tb.sv|ALU.v|
+R11
+!i113 0
+R12
+R13
+R5
+n@a@l@u_tb

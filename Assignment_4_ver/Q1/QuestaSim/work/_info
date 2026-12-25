@@ -1,0 +1,216 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_3/Q3/QuestaSim
+T_opt
+!s110 1757612731
+V4Qh7OkiJ==0:68EkQLzl02
+Z2 04 7 4 work ALSU_tb fast 0
+=1-ac198e6a4ffa-68c30abb-128-2b3c
+Z3 !s124 OEM100
+Z4 o-quiet -auto_acc_if_foreign -work work +acc
+Z5 tCvgOpt 0
+n@_opt
+Z6 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1758797794
+VR5OUPCOiN>?ZV1A_nJTR]1
+R2
+=1-e88088df5efe-68d51fe2-1a5-418c
+R3
+R4
+R5
+n@_opt1
+R6
+R1
+T_opt2
+!s110 1758808493
+VlZoBQ=FZ]7zBk:ET`:o?Z1
+R2
+=1-e88088df5efe-68d549ad-ab-7994
+R3
+R4
+R5
+n@_opt2
+R6
+vALSU
+Z7 !s110 1758808484
+!i10b 1
+!s100 ZLDLkGHjaV5<le7[PheHB2
+IGHJ:@cZKmB74CR0e6jJ>12
+Z8 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_4/Q1/QuestaSim
+w1756993291
+8ALSU.v
+FALSU.v
+!i122 106
+L0 1 117
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z11 !s108 1758808484.000000
+Z12 !s107 ALSU_tb.sv|pkg_ALSU.sv|ALSU.v|ALSU_GM.v|
+Z13 !s90 -reportprogress|300|ALSU_GM.v|ALSU.v|pkg_ALSU.sv|ALSU_tb.sv|+cover|-covercells|
+!i113 0
+Z14 !s102 +cover -covercells
+Z15 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R5
+n@a@l@s@u
+vALSU_GM
+R7
+!i10b 1
+!s100 Y`43mj8eo:5z0J<GDfPVk1
+I<LRd6<_W0Do^h`S4JHBjH3
+R8
+w1758781726
+8ALSU_GM.v
+FALSU_GM.v
+!i122 106
+L0 1 94
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R5
+n@a@l@s@u_@g@m
+vALSU_tb
+Z16 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+DXx4 work 3 pkg 0 22 mig]h8dBBN2OM406mI6_F3
+R7
+!i10b 1
+!s100 hV01FP0TK56V[fenglI=`2
+IHejf5bA1KK_mHJTo<SP9i0
+S1
+R8
+w1758808470
+Z17 8ALSU_tb.sv
+Z18 FALSU_tb.sv
+!i122 106
+L0 1 107
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R5
+n@a@l@s@u_tb
+XALSU_tb_sv_unit
+R16
+DXx4 work 3 pkg 0 22 b99z4FKk=FieOjgC3_NFj0
+!s110 1758220977
+V@N0VACzTAYRCkWhT1T=Eb2
+r1
+!s85 0
+!i10b 1
+!s100 `K^n=SmN67JC8aaRYO=eI3
+I@N0VACzTAYRCkWhT1T=Eb2
+!i103 1
+S1
+R8
+w1758220974
+R17
+R18
+!i122 52
+Z19 L0 1 0
+R10
+31
+!s108 1758220977.000000
+R12
+R13
+!i113 0
+R14
+R15
+R5
+n@a@l@s@u_tb_sv_unit
+Xpkg
+R16
+R7
+!i10b 1
+!s100 W4;@Uh881kbFCWV?_@onQ3
+Imig]h8dBBN2OM406mI6_F3
+S1
+R8
+w1758797779
+8pkg_ALSU.sv
+Fpkg_ALSU.sv
+!i122 106
+R19
+Vmig]h8dBBN2OM406mI6_F3
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R5

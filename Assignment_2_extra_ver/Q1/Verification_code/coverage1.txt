@@ -1,0 +1,61 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /q1
+=== Design Unit: work.q1
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       9         9         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /q1 --
+NOTE: The modification timestamp for source file 'q1.sv' has been altered since compilation.
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File q1.sv
+    1                                                module q1;
+    2                                                    typedef bit [11:0] C_t;
+    3                                                
+    4                                                    C_t my_array [4]; 
+    5                                                    integer i;
+    6                                                
+    7                                                    initial begin
+    8               1                          1             my_array[0] = 12'h012;
+    9               1                          1             my_array[1] = 12'h345;
+    10              1                          1             my_array[2] = 12'h678;
+    11              1                          1             my_array[3] = 12'h9AB;
+    12                                               
+    13              1                          1             for (i = 0; i<=3; i=i+1) begin
+    13              2                          4     
+    14              1                          4                 $display("for_loop: bits [5:4] in %d integer = %h", i+1, my_array [i] [5:4]);
+    15                                                       end
+    16                                               
+    17              1                          5             foreach (my_array[i]) begin
+    18              1                          4                 $display("foreach : bits [5:4] in %d integer = %h", i+1, my_array [i] [5:4]);
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         64         0        64     0.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /q1 --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                           i[31-0]           0           0        0.00 
+
+Total Node Count     =         32 
+Toggled Node Count   =          0 
+Untoggled Node Count =         32 
+
+Toggle Coverage      =       0.00% (0 of 64 bins)
+
+
+Total Coverage By Instance (filtered view): 50.00%
+

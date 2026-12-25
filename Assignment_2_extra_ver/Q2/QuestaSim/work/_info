@@ -1,0 +1,105 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_2_extra/Q2/QuestaSim
+T_opt
+!s110 1756975601
+VEle]8X0jWYfZ`@[5H<L292
+04 6 4 work ALU_tb fast 0
+=1-e88088df5efe-68b951f1-18c-8028
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+R1
+vALU_4_bit
+Z3 !s110 1756998122
+!i10b 1
+!s100 F`Y[W>e:FM630FfaX]=9[1
+IXVfO`RA`T82@IZmbEWJ@41
+R1
+w1756970879
+8ALU.v
+FALU.v
+!i122 29
+L0 1 38
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1756998122.000000
+!s107 pkg.sv|ALU_tb.sv|ALU.v|
+Z7 !s90 -reportprogress|300|ALU.v|ALU_tb.sv|pkg.sv|+cover|-covercells|
+!i113 0
+Z8 !s102 +cover -covercells
+Z9 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@a@l@u_4_bit
+vALU_tb
+Z10 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+DXx4 work 3 pkg 0 22 H`hXSMnR4WeMj50nUSR8W3
+R3
+!i10b 1
+!s100 W?XK?j[<jj]fe9<J<4m]=0
+Iek;MjK9ez^0HLQ_``e6S02
+S1
+R1
+w1756975579
+8ALU_tb.sv
+FALU_tb.sv
+!i122 29
+L0 1 129
+R4
+R5
+r1
+!s85 0
+31
+R6
+Z11 !s107 pkg.sv|ALU_tb.sv|ALU.v|
+R7
+!i113 0
+R8
+R9
+R2
+n@a@l@u_tb
+Xpkg
+R10
+R3
+!i10b 1
+!s100 k4iSlz_[Xd;k[;Rab:?K30
+IH`hXSMnR4WeMj50nUSR8W3
+S1
+R1
+w1756975143
+8pkg.sv
+Fpkg.sv
+!i122 29
+L0 1 0
+VH`hXSMnR4WeMj50nUSR8W3
+R5
+r1
+!s85 0
+31
+R6
+R11
+R7
+!i113 0
+R8
+R9
+R2

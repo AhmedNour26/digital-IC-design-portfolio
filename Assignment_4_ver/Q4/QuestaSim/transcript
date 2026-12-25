@@ -1,0 +1,930 @@
+# 
+# 
+# 
+# 
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:54:05 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# ** Error: config_tb.sv(48): (vlog-2730) Undefined variable: 'my_reg'.
+# ** Error: config_tb.sv(57): (vlog-2730) Undefined variable: 'my_reg'.
+# ** Error: config_tb.sv(69): (vlog-2730) Undefined variable: 'my_reg'.
+# ** Error: config_tb.sv(99): (vlog-2730) Undefined variable: 'my_reg'.
+# End time: 22:54:05 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 4, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog config_reg_buggy_questa.svp config_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:54:21 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# ** Error: config_tb.sv(100): Number of actuals and formals does not match in task call.
+# ** Error (suppressible): config_tb.sv(100): (vlog-7041) String assignment:  Arg. 'te' of 'check':  Assigning a string to a packed type requires a cast.
+# ** Error: config_tb.sv(58): Number of actuals and formals does not match in task call.
+# ** Error (suppressible): config_tb.sv(58): (vlog-7041) String assignment:  Arg. 'te' of 'check':  Assigning a string to a packed type requires a cast.
+# ** Error: config_tb.sv(75): Number of actuals and formals does not match in task call.
+# ** Error (suppressible): config_tb.sv(75): (vlog-7041) String assignment:  Arg. 'te' of 'check':  Assigning a string to a packed type requires a cast.
+# End time: 22:54:21 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 6, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog config_reg_buggy_questa.svp config_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:54:48 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# ** Error: config_tb.sv(100): Number of actuals and formals does not match in task call.
+# ** Error (suppressible): config_tb.sv(100): (vlog-7041) String assignment:  Arg. 'te' of 'check':  Assigning a string to a packed type requires a cast.
+# End time: 22:54:48 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog config_reg_buggy_questa.svp config_tb.sv +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:55:02 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# 
+# Top level modules:
+# 	config_tb
+# End time: 22:55:02 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.config_tb -coverage 
+# Start time: 22:55:02 on Sep 25,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error (suppressible): config_tb.sv(80): (vopt-7063) Failed to find 'correct' in hierarchical name 'correct'.
+#         Region: config_tb
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 3
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:55:18 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# 
+# Top level modules:
+# 	config_tb
+# End time: 22:55:18 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.config_tb -coverage 
+# Start time: 22:55:02 on Sep 25,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.config_tb(fast)
+# Loading work.config_reg(fast)
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 3 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 32768
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 4 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 65535
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 6 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 8 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 10 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 12 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 43980
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 14 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 16 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 65535 but found 32767
+# erorr as expected 65535 but found 65534
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 53 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 32767
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 54 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 65535
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 56 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 58 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 60 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 65535
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 62 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     0 but found 43980
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 64 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 66 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found     0
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# erorr as expected     1 but found 32769
+# erorr as expected     2 but found   512
+# erorr as expected     4 but found     8
+# erorr as expected    32 but found 16384
+# erorr as expected    64 but found    32
+# erorr as expected   256 but found 33024
+# erorr as expected   512 but found     2
+# erorr as expected  1024 but found  2048
+# erorr as expected  8192 but found    64
+# erorr as expected 16384 but found  8192
+# erorr as expected 32768 but found     0
+# test done and found error = 97 and correct = 55
+# ** Note: $stop    : config_tb.sv(81)
+#    Time: 580 ns  Iteration: 1  Instance: /config_tb
+# Break in Module config_tb at config_tb.sv line 81
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 22:55:30 on Sep 25,2025
+# vcover report config_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "config_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'config_tb.ucdb'.
+# End time: 22:55:30 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:56:48 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# 
+# Top level modules:
+# 	config_tb
+# End time: 22:56:49 on Sep 25,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 22:56:53 on Sep 25,2025, Elapsed time: 0:01:51
+# Errors: 1, Warnings: 16
+# vsim -voptargs="+acc" work.config_tb -coverage 
+# Start time: 22:56:53 on Sep 25,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.config_tb(fast)
+# Loading work.config_reg(fast)
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 3 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found 8000
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 4 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 6 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 8 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 10 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 12 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found abcc
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 14 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 16 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected ffff but found 7fff
+# erorr as expected ffff but found fffe
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 53 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found 7fff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 54 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 56 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 58 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 60 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 62 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0000 but found abcc
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 64 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 66 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 0000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# erorr as expected 0001 but found 8001
+# erorr as expected 0002 but found 0200
+# erorr as expected 0004 but found 0008
+# erorr as expected 0020 but found 4000
+# erorr as expected 0040 but found 0020
+# erorr as expected 0100 but found 8100
+# erorr as expected 0200 but found 0002
+# erorr as expected 0400 but found 0800
+# erorr as expected 2000 but found 0040
+# erorr as expected 4000 but found 2000
+# erorr as expected 8000 but found 0000
+# test done and found error =          97 and correct =          55
+# ** Note: $stop    : config_tb.sv(81)
+#    Time: 580 ns  Iteration: 1  Instance: /config_tb
+# Break in Module config_tb at config_tb.sv line 81
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 22:57:07 on Sep 25,2025
+# vcover report config_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 22:57:07 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:59:41 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# 
+# Top level modules:
+# 	config_tb
+# End time: 22:59:42 on Sep 25,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 22:59:48 on Sep 25,2025, Elapsed time: 0:02:55
+# Errors: 0, Warnings: 16
+# vsim -voptargs="+acc" work.config_tb -coverage 
+# Start time: 22:59:48 on Sep 25,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.config_tb(fast)
+# Loading work.config_reg(fast)
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 3 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: adc0_reg ,erorr as expected 0000 but found 8000
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 4 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: adc1_reg ,erorr as expected 0000 but found ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 6 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 8 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 10 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 12 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: digital_test ,erorr as expected 0000 but found abcc
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 14 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 16 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: adc0_reg ,erorr as expected ffff but found 7fff
+# reg_state: temp_sensor1_reg ,erorr as expected ffff but found fffe
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 53 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: adc0_reg ,erorr as expected 0000 but found 7fff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 54 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: adc1_reg ,erorr as expected 0000 but found ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 56 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 58 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 60 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: analog_test ,erorr as expected 0000 but found ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 62 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: digital_test ,erorr as expected 0000 but found abcc
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 64 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 66 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 100
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 0000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# reg_state: adc0_reg ,erorr as expected 0001 but found 8001
+# reg_state: adc1_reg ,erorr as expected 0002 but found 0200
+# reg_state: temp_sensor0_reg ,erorr as expected 0004 but found 0008
+# reg_state: digital_test ,erorr as expected 0020 but found 4000
+# reg_state: amp_gain ,erorr as expected 0040 but found 0020
+# reg_state: adc0_reg ,erorr as expected 0100 but found 8100
+# reg_state: adc1_reg ,erorr as expected 0200 but found 0002
+# reg_state: temp_sensor0_reg ,erorr as expected 0400 but found 0800
+# reg_state: digital_test ,erorr as expected 2000 but found 0040
+# reg_state: amp_gain ,erorr as expected 4000 but found 2000
+# reg_state: digital_config ,erorr as expected 8000 but found 0000
+# test done and found error =          97 and correct =          55
+# ** Note: $stop    : config_tb.sv(81)
+#    Time: 580 ns  Iteration: 1  Instance: /config_tb
+# Break in Module config_tb at config_tb.sv line 81
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 22:59:57 on Sep 25,2025
+# vcover report config_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 22:59:57 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:03:12 on Sep 25,2025
+# vlog -reportprogress 300 config_reg_buggy_questa.svp config_tb.sv "+cover" -covercells 
+# -- Compiling module config_reg
+# -- Compiling module config_tb
+# 
+# Top level modules:
+# 	config_tb
+# End time: 23:03:12 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 23:03:16 on Sep 25,2025, Elapsed time: 0:03:28
+# Errors: 0, Warnings: 16
+# vsim -voptargs="+acc" work.config_tb -coverage 
+# Start time: 23:03:16 on Sep 25,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.config_tb(fast)
+# Loading work.config_reg(fast)
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 3 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# adc0_reg: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read 8000
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 4 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# adc1_reg: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 6 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 8 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 10 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 12 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# digital_test: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read abcc
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 14 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 16 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# adc0_reg: 
+# ii. Expected Behavior: Read ffff
+# iii. Observed Behavior: Read 7fff
+# temp_sensor1_reg: 
+# ii. Expected Behavior: Read ffff
+# iii. Observed Behavior: Read fffe
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 53 ns  Iteration: 0  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# adc0_reg: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read 7fff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 54 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# adc1_reg: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 56 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 58 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 60 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# analog_test: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read ffff
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 62 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# digital_test: 
+# ii. Expected Behavior: Read 0000
+# iii. Observed Behavior: Read abcc
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 64 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 66 ns  Iteration: 1  Process: /config_tb/#INITIAL#31 File: config_tb.sv Line: 102
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 0000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# adc0_reg: 
+# ii. Expected Behavior: Read 0001
+# iii. Observed Behavior: Read 8001
+# adc1_reg: 
+# ii. Expected Behavior: Read 0002
+# iii. Observed Behavior: Read 0200
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0004
+# iii. Observed Behavior: Read 0008
+# digital_test: 
+# ii. Expected Behavior: Read 0020
+# iii. Observed Behavior: Read 4000
+# amp_gain: 
+# ii. Expected Behavior: Read 0040
+# iii. Observed Behavior: Read 0020
+# adc0_reg: 
+# ii. Expected Behavior: Read 0100
+# iii. Observed Behavior: Read 8100
+# adc1_reg: 
+# ii. Expected Behavior: Read 0200
+# iii. Observed Behavior: Read 0002
+# temp_sensor0_reg: 
+# ii. Expected Behavior: Read 0400
+# iii. Observed Behavior: Read 0800
+# digital_test: 
+# ii. Expected Behavior: Read 2000
+# iii. Observed Behavior: Read 0040
+# amp_gain: 
+# ii. Expected Behavior: Read 4000
+# iii. Observed Behavior: Read 2000
+# digital_config: 
+# ii. Expected Behavior: Read 8000
+# iii. Observed Behavior: Read 0000
+# test done and found error =          97 and correct =          55
+# ** Note: $stop    : config_tb.sv(81)
+#    Time: 580 ns  Iteration: 1  Instance: /config_tb
+# Break in Module config_tb at config_tb.sv line 81
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 23:03:26 on Sep 25,2025
+# vcover report config_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 23:03:26 on Sep 25,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

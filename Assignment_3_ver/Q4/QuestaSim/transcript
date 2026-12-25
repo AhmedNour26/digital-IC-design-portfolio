@@ -1,0 +1,57 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:47:30 on Sep 11,2025
+# vlog -reportprogress 300 my_mem.sv my_mem_tb.sv "+cover" -covercells 
+# -- Compiling module my_mem
+# -- Compiling module my_mem_tb
+# 
+# Top level modules:
+# 	my_mem_tb
+# End time: 22:47:30 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.my_mem_tb -coverage 
+# Start time: 22:47:30 on Sep 11,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.my_mem_tb(fast)
+# Loading work.my_mem(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (9) does not match connection size (8) for port 'data_out'. The port definition is at: my_mem.sv(7).
+#    Time: 0 ns  Iteration: 0  Instance: /my_mem_tb/DUT File: my_mem_tb.sv Line: 16
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 1995 ns  Iteration: 1  Process: /my_mem_tb/DUT/#ALWAYS#12 File: my_mem.sv Line: 17
+# ** Warning: (vsim-3829) Non-existent associative array entry. Returning default value.
+#    Time: 2 us  Iteration: 1  Process: /my_mem_tb/#INITIAL#30 File: my_mem_tb.sv Line: 74
+# test done foundt Correct:         100,and Errors:           0
+# Data read queue contents:
+# 7c 1c a7 c4 59 fb a2 a5 96 17 83 14 5c b2 ff ac e4 85 9b ad 18 c0 8c 88 35 f 2d d7 c1 98 82 c1 53 8f 5e ab 7a 81 81 f8 2f 97 43 4d 75 d6 1 89 bf f d4 a3 59 4e ba db 13 71 82 29 5e 57 a8 74 4a 59 a1 1c 48 6a ce 33 fe bb 8a 3b 8 21 7e 93 88 6 d6 45 e9 ff bd 20 d9 2d 4f ac 0 74 38 80 5 e0 fd 0 ** Note: $stop    : my_mem_tb.sv(55)
+#    Time: 2 us  Iteration: 1  Instance: /my_mem_tb
+# Break in Module my_mem_tb at my_mem_tb.sv line 55
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 22:47:42 on Sep 11,2025
+# vcover report my_mem_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 22:47:42 on Sep 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit sim
+# unknown switch: sim
+
+quit -sim 
+# Saving coverage database on exit...
+# End time: 22:57:39 on Sep 11,2025, Elapsed time: 0:10:09
+# Errors: 0, Warnings: 3
+quit 

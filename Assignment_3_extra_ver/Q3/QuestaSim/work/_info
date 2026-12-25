@@ -1,0 +1,125 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_3_extra/Q3/QuestaSim
+T_opt
+!s110 1758227160
+V4kF;SkV01WU[oY9gImTI<0
+04 10 4 work FSM_010_tb fast 0
+=1-ac198e6a4ffa-68cc6ad8-259-4b54
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+R1
+vFSM_010
+Z3 !s110 1758227586
+!i10b 1
+!s100 Q5bZ28b_YDP649Q^1J<QB1
+IWSj9=;aflZWcXTM3JQ=]C1
+R1
+w1758226881
+8FSM_010.v
+FFSM_010.v
+!i122 6
+L0 8 60
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1758227586.000000
+!s107 FSM_010_tb.sv|pkg.sv|FSM_010.v|FSM_GM.v|
+Z7 !s90 -reportprogress|300|FSM_GM.v|FSM_010.v|pkg.sv|FSM_010_tb.sv|+cover|-covercells|
+!i113 0
+Z8 !s102 +cover -covercells
+Z9 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@f@s@m_010
+vFSM_010_GM
+R3
+!i10b 1
+!s100 1ebHV<EhSmWVQ@BGP?;RU0
+ISn;cN]9^T8_RM;PGH^R9V3
+R1
+w1758226884
+8FSM_GM.v
+FFSM_GM.v
+!i122 6
+L0 1 72
+R4
+R5
+r1
+!s85 0
+31
+R6
+Z10 !s107 FSM_010_tb.sv|pkg.sv|FSM_010.v|FSM_GM.v|
+R7
+!i113 0
+R8
+R9
+R2
+n@f@s@m_010_@g@m
+vFSM_010_tb
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+DXx4 work 7 FSM_pkg 0 22 >Z@XF]foBWTb89A^0GRLd2
+R3
+!i10b 1
+!s100 nNadHV^bULknHenJDe3To0
+IGhkBfMLB6?l9WKQRYh1HM0
+S1
+R1
+w1758227144
+8FSM_010_tb.sv
+FFSM_010_tb.sv
+!i122 6
+L0 1 67
+R4
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 0
+R8
+R9
+R2
+n@f@s@m_010_tb
+XFSM_pkg
+R11
+R3
+!i10b 1
+!s100 ^9nQd2H@ZQ7a8ZIm:W9hb0
+I>Z@XF]foBWTb89A^0GRLd2
+S1
+R1
+w1758227043
+8pkg.sv
+Fpkg.sv
+!i122 6
+L0 1 0
+V>Z@XF]foBWTb89A^0GRLd2
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 0
+R8
+R9
+R2
+n@f@s@m_pkg

@@ -1,0 +1,137 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/other/Courses/Kareem_waseem_Digital_Verification/assignment/Assignment_2/Q3/QuestaSim
+T_opt
+!s110 1756993359
+Vi3_:6RIWFVl^BEhnE9cON2
+04 7 4 work ALSU_tb fast 0
+=1-e88088df5efe-68b9974f-1c5-8320
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+R1
+vALSU
+Z3 !s110 1756993733
+!i10b 1
+!s100 ZLDLkGHjaV5<le7[PheHB2
+IGHJ:@cZKmB74CR0e6jJ>12
+R1
+w1756993291
+8ALSU.v
+FALSU.v
+!i122 25
+L0 1 117
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z6 !s108 1756993733.000000
+!s107 ALSU_tb.sv|pkg_ALSU.sv|ALSU.v|ALSU_GM.v|
+Z7 !s90 -reportprogress|300|ALSU_GM.v|ALSU.v|pkg_ALSU.sv|ALSU_tb.sv|+cover|-covercells|
+!i113 0
+Z8 !s102 +cover -covercells
+Z9 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@a@l@s@u
+vALSU_GM
+R3
+!i10b 1
+!s100 <0CY?gBY_:mW29AgT;CDF3
+I75QF;BlAdK:UZ=1F9lO]73
+R1
+w1756993251
+8ALSU_GM.v
+FALSU_GM.v
+!i122 25
+L0 1 95
+R4
+R5
+r1
+!s85 0
+31
+R6
+Z10 !s107 ALSU_tb.sv|pkg_ALSU.sv|ALSU.v|ALSU_GM.v|
+R7
+!i113 0
+R8
+R9
+R2
+n@a@l@s@u_@g@m
+vALSU_tb
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+DXx4 work 3 pkg 0 22 :X0b?iajcPDNQXYOdM5D>2
+R3
+!i10b 1
+!s100 gmjo837gkk40VI8heP=5`1
+IkJPG;V?mli5j6UK`ARGOU1
+S1
+R1
+w1756992659
+8ALSU_tb.sv
+FALSU_tb.sv
+!i122 25
+L0 1 67
+R4
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 0
+R8
+R9
+R2
+n@a@l@s@u_tb
+Xpkg
+R11
+R3
+!i10b 1
+!s100 RYWCDGIi_A@I9QUYGb=@f2
+I:X0b?iajcPDNQXYOdM5D>2
+S1
+R1
+w1756989440
+8pkg_ALSU.sv
+Fpkg_ALSU.sv
+!i122 25
+L0 1 0
+V:X0b?iajcPDNQXYOdM5D>2
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 0
+R8
+R9
+R2

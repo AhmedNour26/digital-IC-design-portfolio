@@ -1,0 +1,1476 @@
+# 
+# 
+# 
+# 
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:39:50 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: (vlog-13069) pkg.sv(2): near "=": syntax error, unexpected '='.
+# ** Error: pkg.sv(2): (vlog-13205) Syntax error found in the scope following 'MAXNEG'. Is there a missing '::'?
+# End time: 22:39:50 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:40:22 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: pkg.sv(2): (vlog-2730) Undefined variable: 'sb'.
+# ** Error: (vlog-13069) pkg.sv(2): near "'1": syntax error, unexpected UNSIZED_BIT, expecting ';' or ','.
+# End time: 22:40:22 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:41:32 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: pkg.sv(6): (vlog-2730) Undefined variable: 'sb'.
+# ** Error: pkg.sv(6): Enum literal name 'MAXNEG' already exists.
+# ** Error: (vlog-13069) pkg.sv(6): near "'1": syntax error, unexpected UNSIZED_BIT, expecting ',' or '}'.
+# ** Error: pkg.sv(20): (vlog-2730) Undefined variable: 'A_trans'.
+# ** Warning: pkg.sv(20): (vlog-2175) An object or type with name 'A_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# ** Error: pkg.sv(34): (vlog-2730) Undefined variable: 'B_trans'.
+# ** Warning: pkg.sv(34): (vlog-2175) An object or type with name 'B_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# End time: 22:41:32 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 6, Warnings: 2
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:41:55 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: pkg.sv(6): Enum literal name 'MAXNEG' already exists.
+# ** Error: pkg.sv(6): Enum literal name 'ZERO' already exists.
+# ** Error: pkg.sv(6): Enum literal name 'MAXPOS' already exists.
+# ** Error: pkg.sv(20): (vlog-2730) Undefined variable: 'A_trans'.
+# ** Warning: pkg.sv(20): (vlog-2175) An object or type with name 'A_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# ** Error: pkg.sv(34): (vlog-2730) Undefined variable: 'B_trans'.
+# ** Warning: pkg.sv(34): (vlog-2175) An object or type with name 'B_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# End time: 22:41:55 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 6, Warnings: 2
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:42:18 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: pkg.sv(6): Enum literal name 'MAXNEG' already exists.
+# ** Error: pkg.sv(6): Enum literal name 'ZERO' already exists.
+# ** Error: pkg.sv(6): Enum literal name 'MAXPOS' already exists.
+# ** Error: pkg.sv(20): (vlog-2730) Undefined variable: 'A_trans'.
+# ** Warning: pkg.sv(20): (vlog-2175) An object or type with name 'A_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# ** Error: pkg.sv(34): (vlog-2730) Undefined variable: 'B_trans'.
+# ** Warning: pkg.sv(34): (vlog-2175) An object or type with name 'B_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# End time: 22:42:18 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 6, Warnings: 2
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:43:56 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: pkg.sv(16): (vlog-2730) Undefined variable: 'A_trans'.
+# ** Warning: pkg.sv(16): (vlog-2175) An object or type with name 'A_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# ** Error: pkg.sv(30): (vlog-2730) Undefined variable: 'B_trans'.
+# ** Warning: pkg.sv(30): (vlog-2175) An object or type with name 'B_trans' already exists in Covergroup scope. Anonymous Coverpoint with generated name '#coverpoint__0#' will be created.
+# End time: 22:43:56 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 2
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:44:17 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# ** Error: pkg.sv(16): (vlog-2140) The coverpoint or cross identifier 'A' has already been declared.
+# ** Error: (vlog-13024) pkg.sv(17): near ";": syntax error, unexpected 'bins' declaration.
+# End time: 22:44:17 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:45:16 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# ** Error: adder_tb.sv(1): (vlog-13006) Could not find the package (adder_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+# End time: 22:45:16 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:45:42 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(39): Could not find field/method name (cvr_gp) in 'pkg1' of 'pkg1.cvr_gp.start'.
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(44): Could not find field/method name (rst) in 'pkg1' of 'pkg1.rst'.
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(52): Could not find field/method name (cvr_gp) in 'pkg1' of 'pkg1.cvr_gp.stop'.
+# -- Compiling package adder_pkg
+# ** Warning: pkg.sv(2): (vlog-2999) Enum literal 'MAXNEG' width (4) must match enum's width(32).
+# ** Warning: pkg.sv(2): (vlog-2999) Enum literal 'MAXPOS' width (4) must match enum's width(32).
+# End time: 22:45:42 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 2
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:48:51 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(39): Could not find field/method name (cvr_gp) in 'pkg1' of 'pkg1.cvr_gp.start'.
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(44): Could not find field/method name (rst) in 'pkg1' of 'pkg1.rst'.
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(52): Could not find field/method name (cvr_gp) in 'pkg1' of 'pkg1.cvr_gp.stop'.
+# -- Compiling package adder_pkg
+# ** Warning: pkg.sv(2): (vlog-2999) Enum literal 'MAXNEG_VAL' width (4) must match enum's width(32).
+# ** Warning: pkg.sv(2): (vlog-2999) Enum literal 'MAXPOS_VAL' width (4) must match enum's width(32).
+# End time: 22:48:51 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 2
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:49:12 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(39): Could not find field/method name (cvr_gp) in 'pkg1' of 'pkg1.cvr_gp.start'.
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(44): Could not find field/method name (rst) in 'pkg1' of 'pkg1.rst'.
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(52): Could not find field/method name (cvr_gp) in 'pkg1' of 'pkg1.cvr_gp.stop'.
+# -- Compiling package adder_pkg
+# End time: 22:49:12 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:50:08 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# ** Error (suppressible): (vlog-13276) adder_tb.sv(45): Could not find field/method name (rst) in 'pkg1' of 'pkg1.rst'.
+# -- Compiling package adder_pkg
+# End time: 22:50:08 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog *v +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:50:28 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# -- Compiling package adder_pkg
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 22:50:28 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 22:50:28 on Sep 18,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error (suppressible): adder_tb.sv(13): (vopt-2912) Port 'rst' not found in module 'adder' (2nd connection).
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 3
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:50:46 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# -- Compiling package adder_pkg
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 22:50:46 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 22:50:28 on Sep 18,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.adder_pkg(fast)
+# Loading work.adder_tb(fast)
+# Loading work.adder(fast)
+# ** Error (suppressible): (vsim-3839) Variable '/adder_tb/C_DUT', driven via a port connection, is multiply driven. See adder_tb.sv(13).
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb File: adder_tb.sv Line: 50
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 3
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:52:14 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# -- Compiling package adder_pkg
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 22:52:14 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 22:50:28 on Sep 18,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.adder_pkg(fast)
+# Loading work.adder_tb(fast)
+# Loading work.adder(fast)
+# ** Error (suppressible): (vsim-3839) Variable '/adder_tb/C_DUT', driven via a port connection, is multiply driven. See adder_tb.sv(13).
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb File: adder_tb.sv Line: 50
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./run.do PAUSED at line 3
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:53:05 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# -- Compiling package adder_pkg
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 22:53:05 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 22:50:28 on Sep 18,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.adder_pkg(fast)
+# Loading work.adder_tb(fast)
+# Loading work.adder(fast)
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_min' of Coverpoint 'A'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 17
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'data_min' in Coverpoint 'A' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_maxmin' of Coverpoint 'A_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 22
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #2 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_A .A_trans.data_maxmin'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 22
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_maxmin' in Coverpoint 'A_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_minmax' of Coverpoint 'A_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 23
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #1 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_A .A_trans.data_minmax'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 23
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_minmax' in Coverpoint 'A_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_min' of Coverpoint 'B'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 31
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'data_min' in Coverpoint 'B' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_maxmin' of Coverpoint 'B_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 36
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #2 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_B .B_trans.data_maxmin'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 36
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_maxmin' in Coverpoint 'B_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_minmax' of Coverpoint 'B_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 37
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #1 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_B .B_trans.data_minmax'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 37
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_minmax' in Coverpoint 'B_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# Error: expected output =1f, found=00 
+# Error: expected output =06, found=1f 
+# Error: expected output =05, found=06 
+# Error: expected output =07, found=05 
+# Error: expected output =04, found=07 
+# Error: expected output =1c, found=04 
+# Error: expected output =15, found=1c 
+# Error: expected output =18, found=15 
+# Error: expected output =1b, found=18 
+# Error: expected output =17, found=1b 
+# Error: expected output =19, found=17 
+# Error: expected output =10, found=19 
+# Error: expected output =08, found=10 
+# Error: expected output =0e, found=08 
+# Error: expected output =16, found=0e 
+# Error: expected output =18, found=16 
+# Error: expected output =07, found=18 
+# Error: expected output =04, found=07 
+# Error: expected output =19, found=04 
+# Error: expected output =0e, found=19 
+# Error: expected output =05, found=0e 
+# Error: expected output =10, found=05 
+# Error: expected output =06, found=10 
+# Error: expected output =1a, found=06 
+# Error: expected output =1e, found=1a 
+# Error: expected output =10, found=1e 
+# Error: expected output =1f, found=10 
+# Error: expected output =04, found=1f 
+# Error: expected output =07, found=04 
+# Error: expected output =10, found=07 
+# Error: expected output =1a, found=10 
+# Error: expected output =1f, found=1a 
+# Error: expected output =0c, found=1f 
+# Error: expected output =1d, found=0c 
+# Error: expected output =07, found=1d 
+# Error: expected output =14, found=07 
+# Error: expected output =17, found=14 
+# Error: expected output =06, found=17 
+# Error: expected output =11, found=06 
+# Error: expected output =03, found=11 
+# Error: expected output =18, found=03 
+# Error: expected output =1f, found=18 
+# Error: expected output =02, found=1f 
+# Error: expected output =14, found=02 
+# Error: expected output =01, found=14 
+# Error: expected output =0e, found=01 
+# Error: expected output =07, found=0e 
+# Error: expected output =10, found=07 
+# Error: expected output =1d, found=10 
+# Error: expected output =1f, found=1d 
+# Error: expected output =18, found=1f 
+# Error: expected output =06, found=18 
+# Error: expected output =10, found=06 
+# Error: expected output =1f, found=10 
+# Error: expected output =07, found=1f 
+# Error: expected output =1f, found=07 
+# Error: expected output =1a, found=1f 
+# Error: expected output =1d, found=1a 
+# Error: expected output =00, found=1d 
+# Error: expected output =10, found=00 
+# Error: expected output =18, found=10 
+# Error: expected output =11, found=18 
+# Error: expected output =07, found=11 
+# Error: expected output =01, found=07 
+# Error: expected output =0e, found=01 
+# Error: expected output =1f, found=0e 
+# Error: expected output =10, found=1f 
+# Error: expected output =03, found=10 
+# Error: expected output =14, found=03 
+# Error: expected output =06, found=14 
+# Error: expected output =02, found=06 
+# Error: expected output =17, found=02 
+# Error: expected output =0d, found=17 
+# Error: expected output =05, found=0d 
+# Error: expected output =00, found=05 
+# Error: expected output =05, found=00 
+# Error: expected output =02, found=05 
+# Error: expected output =0e, found=02 
+# Error: expected output =04, found=0e 
+# Error: expected output =02, found=04 
+# Error: expected output =08, found=02 
+# Error: expected output =1d, found=08 
+# Error: expected output =18, found=1d 
+# Error: expected output =10, found=18 
+# Error: expected output =07, found=10 
+# Error: expected output =15, found=07 
+# Error: expected output =07, found=15 
+# Error: expected output =1b, found=07 
+# Error: expected output =1f, found=1b 
+# Error: expected output =00, found=1f 
+# Error: expected output =12, found=00 
+# Error: expected output =06, found=12 
+# Error: expected output =00, found=06 
+# Error: expected output =0a, found=00 
+# Error: expected output =10, found=0a 
+# Error: expected output =13, found=10 
+# Error: expected output =00, found=13 
+# Error: expected output =02, found=00 
+# Error: expected output =05, found=02 
+# Error: expected output =0e, found=05 
+# Error: expected output =10, found=0e 
+# Error: expected output =1f, found=10 
+# Error: expected output =1a, found=1f 
+# Error: expected output =00, found=1a 
+# Error: expected output =02, found=00 
+# Error: expected output =0d, found=02 
+# Error: expected output =1f, found=0d 
+# Error: expected output =19, found=1f 
+# Error: expected output =01, found=19 
+# Error: expected output =07, found=01 
+# Error: expected output =1e, found=07 
+# Error: expected output =0b, found=1e 
+# Error: expected output =1b, found=0b 
+# Error: expected output =1f, found=1b 
+# Error: expected output =05, found=1f 
+# Error: expected output =00, found=05 
+# Error: expected output =1f, found=00 
+# Error: expected output =07, found=1f 
+# Error: expected output =0d, found=07 
+# Error: expected output =11, found=0d 
+# Error: expected output =02, found=11 
+# Error: expected output =1f, found=02 
+# Error: expected output =0e, found=1f 
+# Error: expected output =07, found=0e 
+# Error: expected output =18, found=07 
+# Error: expected output =07, found=18 
+# Error: expected output =05, found=07 
+# Error: expected output =1f, found=05 
+# Error: expected output =0d, found=1f 
+# Error: expected output =1f, found=0d 
+# Error: expected output =0b, found=1f 
+# Error: expected output =09, found=0b 
+# Error: expected output =0e, found=09 
+# Error: expected output =10, found=0e 
+# Error: expected output =02, found=10 
+# Error: expected output =1e, found=02 
+# Error: expected output =00, found=1e 
+# Error: expected output =18, found=00 
+# Error: expected output =14, found=18 
+# Error: expected output =19, found=14 
+# Error: expected output =03, found=19 
+# Error: expected output =01, found=03 
+# Error: expected output =00, found=01 
+# Error: expected output =10, found=00 
+# Error: expected output =0e, found=10 
+# Error: expected output =07, found=0e 
+# Error: expected output =0c, found=07 
+# Error: expected output =07, found=0c 
+# Error: expected output =1e, found=07 
+# Error: expected output =02, found=1e 
+# Error: expected output =1f, found=02 
+# Error: expected output =09, found=1f 
+# Error: expected output =0a, found=09 
+# Error: expected output =00, found=0a 
+# Error: expected output =10, found=00 
+# Error: expected output =00, found=10 
+# Error: expected output =17, found=00 
+# Error: expected output =06, found=17 
+# Error: expected output =05, found=06 
+# Error: expected output =10, found=05 
+# Error: expected output =1f, found=10 
+# Error: expected output =09, found=1f 
+# Error: expected output =1c, found=09 
+# Error: expected output =04, found=1c 
+# Error: expected output =1f, found=04 
+# Error: expected output =1a, found=1f 
+# Error: expected output =04, found=1a 
+# Error: expected output =1f, found=04 
+# Error: expected output =0c, found=1f 
+# Error: expected output =1f, found=0c 
+# Error: expected output =0d, found=1f 
+# Error: expected output =1f, found=0d 
+# Error: expected output =04, found=1f 
+# Error: expected output =00, found=04 
+# Error: expected output =02, found=00 
+# Error: expected output =16, found=02 
+# Error: expected output =00, found=16 
+# Error: expected output =18, found=00 
+# Error: expected output =1b, found=18 
+# Error: expected output =1a, found=1b 
+# Error: expected output =00, found=1a 
+# Error: expected output =0e, found=00 
+# Error: expected output =00, found=0e 
+# Error: expected output =10, found=00 
+# Error: expected output =1f, found=10 
+# Error: expected output =07, found=1f 
+# Error: expected output =18, found=07 
+# Error: expected output =00, found=18 
+# Error: expected output =1f, found=00 
+# Error: expected output =00, found=1f 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =02, found=18 
+# Error: expected output =1f, found=02 
+# Error: expected output =18, found=1f 
+# Error: expected output =16, found=18 
+# Error: expected output =10, found=16 
+# Error: expected output =1f, found=10 
+# Error: expected output =1c, found=1f 
+# Error: expected output =00, found=1c 
+# Error: expected output =1c, found=00 
+# Error: expected output =10, found=1c 
+# Error: expected output =19, found=10 
+# Error: expected output =0e, found=19 
+# Error: expected output =03, found=0e 
+# Error: expected output =07, found=03 
+# Error: expected output =1f, found=07 
+# Error: expected output =05, found=1f 
+# Error: expected output =18, found=05 
+# Error: expected output =00, found=18 
+# Error: expected output =1c, found=00 
+# Error: expected output =1d, found=1c 
+# Error: expected output =1e, found=1d 
+# Error: expected output =0e, found=1e 
+# Error: expected output =18, found=0e 
+# Error: expected output =1f, found=18 
+# Error: expected output =0c, found=1f 
+# Error: expected output =07, found=0c 
+# Error: expected output =15, found=07 
+# Error: expected output =18, found=15 
+# Error: expected output =1f, found=18 
+# Error: expected output =04, found=1f 
+# Error: expected output =17, found=04 
+# Error: expected output =1f, found=17 
+# Error: expected output =1b, found=1f 
+# Error: expected output =07, found=1b 
+# Error: expected output =00, found=07 
+# Error: expected output =13, found=00 
+# Error: expected output =17, found=13 
+# Error: expected output =1f, found=17 
+# Error: expected output =00, found=1f 
+# Error: expected output =10, found=00 
+# Error: expected output =0d, found=10 
+# Error: expected output =05, found=0d 
+# Error: expected output =1f, found=05 
+# Error: expected output =18, found=1f 
+# Error: expected output =1f, found=18 
+# Error: expected output =18, found=1f 
+# Error: expected output =10, found=18 
+# Error: expected output =19, found=10 
+# Error: expected output =14, found=19 
+# Error: expected output =18, found=14 
+# Error: expected output =0d, found=18 
+# Error: expected output =03, found=0d 
+# Error: expected output =02, found=03 
+# Error: expected output =18, found=02 
+# Error: expected output =03, found=18 
+# Error: expected output =07, found=03 
+# Error: expected output =18, found=07 
+# Error: expected output =1b, found=18 
+# Error: expected output =18, found=1b 
+# Error: expected output =0e, found=18 
+# Error: expected output =03, found=0e 
+# Error: expected output =14, found=03 
+# Error: expected output =10, found=14 
+# Error: expected output =18, found=10 
+# Error: expected output =14, found=18 
+# Error: expected output =07, found=14 
+# Error: expected output =04, found=07 
+# Error: expected output =19, found=04 
+# Error: expected output =07, found=19 
+# Error: expected output =0e, found=07 
+# Error: expected output =07, found=0e 
+# Error: expected output =0e, found=07 
+# Error: expected output =07, found=0e 
+# Error: expected output =1f, found=07 
+# Error: expected output =07, found=1f 
+# Error: expected output =12, found=07 
+# Error: expected output =15, found=12 
+# Error: expected output =18, found=15 
+# Error: expected output =1a, found=18 
+# Error: expected output =07, found=1a 
+# Error: expected output =13, found=07 
+# Error: expected output =19, found=13 
+# Error: expected output =0c, found=19 
+# Error: expected output =18, found=0c 
+# Error: expected output =1b, found=18 
+# Error: expected output =02, found=1b 
+# Error: expected output =06, found=02 
+# Error: expected output =08, found=06 
+# Error: expected output =10, found=08 
+# Error: expected output =00, found=10 
+# Error: expected output =16, found=00 
+# Error: expected output =08, found=16 
+# Error: expected output =1d, found=08 
+# Error: expected output =18, found=1d 
+# Error: expected output =06, found=18 
+# Error: expected output =18, found=06 
+# Error: expected output =1e, found=18 
+# Error: expected output =1f, found=1e 
+# Error: expected output =0b, found=1f 
+# Error: expected output =00, found=0b 
+# Error: expected output =10, found=00 
+# Error: expected output =06, found=10 
+# Error: expected output =07, found=06 
+# Error: expected output =1f, found=07 
+# Error: expected output =0e, found=1f 
+# Error: expected output =07, found=0e 
+# Error: expected output =1f, found=07 
+# Error: expected output =03, found=1f 
+# Error: expected output =0e, found=03 
+# Error: expected output =1f, found=0e 
+# Error: expected output =1c, found=1f 
+# Error: expected output =1b, found=1c 
+# Error: expected output =0e, found=1b 
+# Error: expected output =00, found=0e 
+# Error: expected output =1a, found=00 
+# Error: expected output =08, found=1a 
+# Error: expected output =02, found=08 
+# Error: expected output =0d, found=02 
+# Error: expected output =02, found=0d 
+# Error: expected output =1a, found=02 
+# Error: expected output =07, found=1a 
+# Error: expected output =18, found=07 
+# Error: expected output =11, found=18 
+# Error: expected output =10, found=11 
+# Error: expected output =0e, found=10 
+# Error: expected output =13, found=0e 
+# Error: expected output =18, found=13 
+# Error: expected output =0b, found=18 
+# Error: expected output =16, found=0b 
+# Error: expected output =00, found=16 
+# Error: expected output =09, found=00 
+# Error: expected output =1f, found=09 
+# Error: expected output =18, found=1f 
+# Error: expected output =00, found=18 
+# Error: expected output =0a, found=00 
+# Error: expected output =10, found=0a 
+# Error: expected output =1a, found=10 
+# Error: expected output =09, found=1a 
+# Error: expected output =1f, found=09 
+# Error: expected output =0e, found=1f 
+# Error: expected output =03, found=0e 
+# Error: expected output =05, found=03 
+# Error: expected output =1f, found=05 
+# Error: expected output =07, found=1f 
+# Error: expected output =1f, found=07 
+# Error: expected output =1e, found=1f 
+# Error: expected output =10, found=1e 
+# Error: expected output =1f, found=10 
+# Error: expected output =10, found=1f 
+# Error: expected output =0a, found=10 
+# Error: expected output =18, found=0a 
+# Error: expected output =1f, found=18 
+# Error: expected output =1c, found=1f 
+# Error: expected output =01, found=1c 
+# Error: expected output =1f, found=01 
+# Error: expected output =1d, found=1f 
+# Error: expected output =01, found=1d 
+# Error: expected output =18, found=01 
+# Error: expected output =09, found=18 
+# Error: expected output =15, found=09 
+# Error: expected output =10, found=15 
+# Error: expected output =1f, found=10 
+# Error: expected output =1b, found=1f 
+# Error: expected output =1f, found=1b 
+# Error: expected output =09, found=1f 
+# Error: expected output =00, found=09 
+# Error: expected output =10, found=00 
+# Error: expected output =0e, found=10 
+# Error: expected output =18, found=0e 
+# Error: expected output =07, found=18 
+# Error: expected output =10, found=07 
+# Error: expected output =1f, found=10 
+# Error: expected output =0e, found=1f 
+# Error: expected output =18, found=0e 
+# Error: expected output =16, found=18 
+# Error: expected output =04, found=16 
+# Error: expected output =07, found=04 
+# Error: expected output =0e, found=07 
+# Error: expected output =13, found=0e 
+# Error: expected output =0a, found=13 
+# Error: expected output =04, found=0a 
+# Error: expected output =07, found=04 
+# Error: expected output =05, found=07 
+# Error: expected output =06, found=05 
+# Error: expected output =18, found=06 
+# Error: expected output =1f, found=18 
+# Error: expected output =07, found=1f 
+# Error: expected output =01, found=07 
+# Error: expected output =12, found=01 
+# Error: expected output =15, found=12 
+# Error: expected output =07, found=15 
+# Error: expected output =18, found=07 
+# Error: expected output =01, found=18 
+# Error: expected output =10, found=01 
+# Error: expected output =1d, found=10 
+# Error: expected output =07, found=1d 
+# Error: expected output =1d, found=07 
+# Error: expected output =1f, found=1d 
+# Error: expected output =01, found=1f 
+# Error: expected output =1f, found=01 
+# Error: expected output =1b, found=1f 
+# Error: expected output =02, found=1b 
+# Error: expected output =19, found=02 
+# Error: expected output =03, found=19 
+# Error: expected output =05, found=03 
+# Error: expected output =1f, found=05 
+# Error: expected output =18, found=1f 
+# Error: expected output =01, found=18 
+# Error: expected output =07, found=01 
+# Error: expected output =0a, found=07 
+# Error: expected output =1c, found=0a 
+# Error: expected output =02, found=1c 
+# Error: expected output =18, found=02 
+# Error: expected output =00, found=18 
+# Error: expected output =18, found=00 
+# Error: expected output =00, found=18 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =03, found=18 
+# Error: expected output =02, found=03 
+# Error: expected output =08, found=02 
+# Error: expected output =10, found=08 
+# Error: expected output =18, found=10 
+# Error: expected output =01, found=18 
+# Error: expected output =0d, found=01 
+# Error: expected output =1a, found=0d 
+# Error: expected output =06, found=1a 
+# Error: expected output =19, found=06 
+# Error: expected output =18, found=19 
+# Error: expected output =00, found=18 
+# Error: expected output =1e, found=00 
+# Error: expected output =04, found=1e 
+# Error: expected output =08, found=04 
+# Error: expected output =0a, found=08 
+# Error: expected output =11, found=0a 
+# Error: expected output =0c, found=11 
+# Error: expected output =07, found=0c 
+# Error: expected output =0e, found=07 
+# Error: expected output =1f, found=0e 
+# Error: expected output =1c, found=1f 
+# Error: expected output =16, found=1c 
+# Error: expected output =1f, found=16 
+# Error: expected output =00, found=1f 
+# Error: expected output =0e, found=00 
+# Error: expected output =1f, found=0e 
+# Error: expected output =15, found=1f 
+# Error: expected output =13, found=15 
+# Error: expected output =1a, found=13 
+# Error: expected output =13, found=1a 
+# Error: expected output =06, found=13 
+# Error: expected output =17, found=06 
+# Error: expected output =19, found=17 
+# Error: expected output =09, found=19 
+# Error: expected output =10, found=09 
+# Error: expected output =1e, found=10 
+# Error: expected output =02, found=1e 
+# Error: expected output =00, found=02 
+# Error: expected output =02, found=00 
+# Error: expected output =00, found=02 
+# Error: expected output =1f, found=00 
+# Error: expected output =0c, found=1f 
+# Error: expected output =00, found=0c 
+# Error: expected output =07, found=00 
+# Error: expected output =0e, found=07 
+# Error: expected output =0c, found=0e 
+# Error: expected output =1c, found=0c 
+# Error: expected output =18, found=1c 
+# Error: expected output =07, found=18 
+# Error: expected output =1f, found=07 
+# Error: expected output =11, found=1f 
+# Error: expected output =1d, found=11 
+# Error: expected output =1b, found=1d 
+# Error: expected output =00, found=1b 
+# Error: expected output =1c, found=00 
+# Error: expected output =02, found=1c 
+# Error: expected output =00, found=02 
+# Error: expected output =07, found=00 
+# Error: expected output =0e, found=07 
+# Error: expected output =1b, found=0e 
+# Error: expected output =1a, found=1b 
+# Error: expected output =00, found=1a 
+# Error: expected output =14, found=00 
+# Error: expected output =1e, found=14 
+# Error: expected output =16, found=1e 
+# Error: expected output =11, found=16 
+# Error: expected output =1f, found=11 
+# Error: expected output =17, found=1f 
+# Error: expected output =07, found=17 
+# Error: expected output =00, found=07 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =05, found=18 
+# Error: expected output =07, found=05 
+# Error: expected output =14, found=07 
+# Error: expected output =05, found=14 
+# Error: expected output =04, found=05 
+# Error: expected output =07, found=04 
+# Error: expected output =09, found=07 
+# Error: expected output =18, found=09 
+# Error: expected output =07, found=18 
+# Error: expected output =00, found=07 
+# Error: expected output =04, found=00 
+# Error: expected output =1f, found=04 
+# Error: expected output =03, found=1f 
+# Error: expected output =07, found=03 
+# Error: expected output =01, found=07 
+# Error: expected output =10, found=01 
+# Error: expected output =1e, found=10 
+# Error: expected output =06, found=1e 
+# Error: expected output =1c, found=06 
+# Error: expected output =00, found=1c 
+# Error: expected output =1c, found=00 
+# Error: expected output =1f, found=1c 
+# Error: expected output =18, found=1f 
+# Error: expected output =11, found=18 
+# Error: expected output =00, found=11 
+# Error: expected output =1f, found=00 
+# Error: expected output =00, found=1f 
+# Error: expected output =18, found=00 
+# Error: expected output =01, found=18 
+# Error: expected output =1f, found=01 
+# Error: expected output =00, found=1f 
+# Error: expected output =0e, found=00 
+# Error: expected output =18, found=0e 
+# Error: expected output =0e, found=18 
+# Error: expected output =1f, found=0e 
+# Error: expected output =05, found=1f 
+# Error: expected output =18, found=05 
+# Error: expected output =08, found=18 
+# Error: expected output =1a, found=08 
+# Error: expected output =1f, found=1a 
+# Error: expected output =10, found=1f 
+# Error: expected output =18, found=10 
+# Error: expected output =1f, found=18 
+# Error: expected output =07, found=1f 
+# Error: expected output =08, found=07 
+# Error: expected output =01, found=08 
+# Error: expected output =1f, found=01 
+# Error: expected output =00, found=1f 
+# Error: expected output =1d, found=00 
+# Error: expected output =18, found=1d 
+# Error: expected output =10, found=18 
+# Error: expected output =1c, found=10 
+# Error: expected output =1f, found=1c 
+# Error: expected output =10, found=1f 
+# Error: expected output =00, found=10 
+# Error: expected output =10, found=00 
+# Error: expected output =18, found=10 
+# Error: expected output =11, found=18 
+# Error: expected output =1e, found=11 
+# Error: expected output =0e, found=1e 
+# Error: expected output =07, found=0e 
+# Error: expected output =00, found=07 
+# Error: expected output =0a, found=00 
+# Error: expected output =1e, found=0a 
+# Error: expected output =18, found=1e 
+# Error: expected output =12, found=18 
+# Error: expected output =0e, found=12 
+# Error: expected output =00, found=0e 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =1f, found=18 
+# Error: expected output =00, found=1f 
+# Error: expected output =1f, found=00 
+# Error: expected output =16, found=1f 
+# Error: expected output =07, found=16 
+# Error: expected output =10, found=07 
+# Error: expected output =03, found=10 
+# Error: expected output =18, found=03 
+# Error: expected output =09, found=18 
+# Error: expected output =1f, found=09 
+# Error: expected output =0a, found=1f 
+# Error: expected output =0b, found=0a 
+# Error: expected output =1f, found=0b 
+# Error: expected output =00, found=1f 
+# Error: expected output =1f, found=00 
+# Error: expected output =0a, found=1f 
+# Error: expected output =0e, found=0a 
+# Error: expected output =07, found=0e 
+# Error: expected output =1e, found=07 
+# Error: expected output =1f, found=1e 
+# Error: expected output =00, found=1f 
+# Error: expected output =0e, found=00 
+# Error: expected output =0a, found=0e 
+# Error: expected output =1f, found=0a 
+# Error: expected output =09, found=1f 
+# Error: expected output =01, found=09 
+# Error: expected output =1d, found=01 
+# Error: expected output =0e, found=1d 
+# Error: expected output =1f, found=0e 
+# Error: expected output =19, found=1f 
+# Error: expected output =18, found=19 
+# Error: expected output =0e, found=18 
+# Error: expected output =00, found=0e 
+# Error: expected output =0e, found=00 
+# Error: expected output =00, found=0e 
+# Error: expected output =0e, found=00 
+# Error: expected output =06, found=0e 
+# Error: expected output =0d, found=06 
+# Error: expected output =10, found=0d 
+# Error: expected output =0e, found=10 
+# Error: expected output =01, found=0e 
+# Error: expected output =10, found=01 
+# Error: expected output =1b, found=10 
+# Error: expected output =1f, found=1b 
+# Error: expected output =18, found=1f 
+# Error: expected output =07, found=18 
+# Error: expected output =14, found=07 
+# Error: expected output =1e, found=14 
+# Error: expected output =0d, found=1e 
+# Error: expected output =07, found=0d 
+# Error: expected output =00, found=07 
+# Error: expected output =15, found=00 
+# Error: expected output =00, found=15 
+# Error: expected output =10, found=00 
+# Error: expected output =18, found=10 
+# Error: expected output =02, found=18 
+# Error: expected output =11, found=02 
+# Error: expected output =17, found=11 
+# Error: expected output =08, found=17 
+# Error: expected output =00, found=08 
+# Error: expected output =1f, found=00 
+# Error: expected output =04, found=1f 
+# Error: expected output =07, found=04 
+# Error: expected output =0e, found=07 
+# Error: expected output =02, found=0e 
+# Error: expected output =05, found=02 
+# Error: expected output =03, found=05 
+# Error: expected output =07, found=03 
+# Error: expected output =18, found=07 
+# Error: expected output =00, found=18 
+# Error: expected output =0e, found=00 
+# Error: expected output =18, found=0e 
+# Error: expected output =04, found=18 
+# Error: expected output =18, found=04 
+# Error: expected output =10, found=18 
+# Error: expected output =1c, found=10 
+# Error: expected output =07, found=1c 
+# Error: expected output =19, found=07 
+# Error: expected output =00, found=19 
+# Error: expected output =12, found=00 
+# Error: expected output =18, found=12 
+# Error: expected output =19, found=18 
+# Error: expected output =00, found=19 
+# Error: expected output =03, found=00 
+# Error: expected output =1f, found=03 
+# Error: expected output =0e, found=1f 
+# Error: expected output =06, found=0e 
+# Error: expected output =18, found=06 
+# Error: expected output =04, found=18 
+# Error: expected output =1b, found=04 
+# Error: expected output =00, found=1b 
+# Error: expected output =02, found=00 
+# Error: expected output =1f, found=02 
+# Error: expected output =00, found=1f 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =00, found=18 
+# Error: expected output =12, found=00 
+# Error: expected output =0e, found=12 
+# Error: expected output =1f, found=0e 
+# Error: expected output =03, found=1f 
+# Error: expected output =05, found=03 
+# Error: expected output =06, found=05 
+# Error: expected output =04, found=06 
+# Error: expected output =18, found=04 
+# Error: expected output =10, found=18 
+# Error: expected output =1f, found=10 
+# Error: expected output =18, found=1f 
+# Error: expected output =1f, found=18 
+# Error: expected output =00, found=1f 
+# Error: expected output =0b, found=00 
+# Error: expected output =18, found=0b 
+# Error: expected output =09, found=18 
+# Error: expected output =1c, found=09 
+# Error: expected output =00, found=1c 
+# Error: expected output =18, found=00 
+# Error: expected output =10, found=18 
+# Error: expected output =1f, found=10 
+# Error: expected output =12, found=1f 
+# Error: expected output =1f, found=12 
+# Error: expected output =16, found=1f 
+# Error: expected output =04, found=16 
+# Error: expected output =00, found=04 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =05, found=18 
+# Error: expected output =00, found=05 
+# Error: expected output =09, found=00 
+# Error: expected output =04, found=09 
+# Error: expected output =18, found=04 
+# Error: expected output =10, found=18 
+# Error: expected output =1f, found=10 
+# Error: expected output =00, found=1f 
+# Error: expected output =17, found=00 
+# Error: expected output =03, found=17 
+# Error: expected output =1f, found=03 
+# Error: expected output =00, found=1f 
+# Error: expected output =0e, found=00 
+# Error: expected output =02, found=0e 
+# Error: expected output =1f, found=02 
+# Error: expected output =01, found=1f 
+# Error: expected output =1e, found=01 
+# Error: expected output =05, found=1e 
+# Error: expected output =03, found=05 
+# Error: expected output =07, found=03 
+# Error: expected output =00, found=07 
+# Error: expected output =1f, found=00 
+# Error: expected output =16, found=1f 
+# Error: expected output =0b, found=16 
+# Error: expected output =1c, found=0b 
+# Error: expected output =04, found=1c 
+# Error: expected output =16, found=04 
+# Error: expected output =00, found=16 
+# Error: expected output =14, found=00 
+# Error: expected output =01, found=14 
+# Error: expected output =00, found=01 
+# Error: expected output =1f, found=00 
+# Error: expected output =18, found=1f 
+# Error: expected output =00, found=18 
+# Error: expected output =15, found=00 
+# Error: expected output =06, found=15 
+# Error: expected output =19, found=06 
+# Error: expected output =1e, found=19 
+# Error: expected output =06, found=1e 
+# Error: expected output =05, found=06 
+# Error: expected output =1f, found=05 
+# Error: expected output =0e, found=1f 
+# Error: expected output =0c, found=0e 
+# Error: expected output =10, found=0c 
+# Error: expected output =1a, found=10 
+# Error: expected output =1f, found=1a 
+# Error: expected output =01, found=1f 
+# Error: expected output =0d, found=01 
+# Error: expected output =00, found=0d 
+# Error: expected output =1f, found=00 
+# Error: expected output =07, found=1f 
+# Error: expected output =18, found=07 
+# Error: expected output =00, found=18 
+# Error: expected output =1f, found=00 
+# Error: expected output =1a, found=1f 
+# Error: expected output =0c, found=1a 
+# Error: expected output =1f, found=0c 
+# Error: expected output =0e, found=1f 
+# Error: expected output =00, found=0e 
+# Error: expected output =1e, found=00 
+# Error: expected output =1c, found=1e 
+# Error: expected output =07, found=1c 
+# Error: expected output =03, found=07 
+# Error: expected output =19, found=03 
+# Error: expected output =1b, found=19 
+# Error: expected output =1e, found=1b 
+# Error: expected output =18, found=1e 
+# Error: expected output =0b, found=18 
+# Error: expected output =1f, found=0b 
+# Error: expected output =07, found=1f 
+# Error: expected output =1f, found=07 
+# Error: expected output =00, found=1f 
+# Error: expected output =1f, found=00 
+# Error: expected output =08, found=1f 
+# Error: expected output =1f, found=08 
+# Error: expected output =0e, found=1f 
+# Error: expected output =1a, found=0e 
+# Error: expected output =08, found=1a 
+# Error: expected output =1f, found=08 
+# Error: expected output =04, found=1f 
+# Error: expected output =1f, found=04 
+# Error: expected output =18, found=1f 
+# Error: expected output =11, found=18 
+# Error: expected output =18, found=11 
+# Error: expected output =0e, found=18 
+# Error: expected output =00, found=0e 
+# Error: expected output =1f, found=00 
+# Error: expected output =10, found=1f 
+# Error: expected output =1a, found=10 
+# Error: expected output =18, found=1a 
+# Error: expected output =11, found=18 
+# Error: expected output =18, found=11 
+# Error: expected output =1e, found=18 
+# Error: expected output =1f, found=1e 
+# Error: expected output =0a, found=1f 
+# Error: expected output =07, found=0a 
+# Error: expected output =18, found=07 
+# Error: expected output =14, found=18 
+# Error: expected output =1b, found=14 
+# Error: expected output =07, found=1b 
+# Error: expected output =18, found=07 
+# Error: expected output =07, found=18 
+# Error: expected output =1f, found=07 
+# Error: expected output =1d, found=1f 
+# Error: expected output =0c, found=1d 
+# Error: expected output =1f, found=0c 
+# Error: expected output =00, found=1f 
+# Error: expected output =1f, found=00 
+# Error: expected output =13, found=1f 
+# Error: expected output =00, found=13 
+# Error: expected output =01, found=00 
+# Error: expected output =1c, found=01 
+# Error: expected output =1d, found=1c 
+# Error: expected output =12, found=1d 
+# Error: expected output =00, found=12 
+# Error: expected output =06, found=00 
+# Error: expected output =18, found=06 
+# Error: expected output =15, found=18 
+# Error: expected output =00, found=15 
+# Error: expected output =0e, found=00 
+# Error: expected output =1f, found=0e 
+# Error: expected output =18, found=1f 
+# Error: expected output =0b, found=18 
+# Error: expected output =19, found=0b 
+# Error: expected output =01, found=19 
+# Error: expected output =00, found=01 
+# Error: expected output =0e, found=00 
+# Error: expected output =18, found=0e 
+# Error: expected output =13, found=18 
+# Error: expected output =1f, found=13 
+# Error: expected output =07, found=1f 
+# Error: expected output =1f, found=07 
+# Error: expected output =19, found=1f 
+# Error: expected output =10, found=19 
+# Error: expected output =13, found=10 
+# Error: expected output =1c, found=13 
+# Error: expected output =18, found=1c 
+# Error: expected output =1d, found=18 
+# Error: expected output =02, found=1d 
+# Error: expected output =18, found=02 
+# Error: expected output =10, found=18 
+# Error: expected output =01, found=10 
+# Error: expected output =00, found=01 
+# Error: expected output =18, found=00 
+# Error: expected output =00, found=18 
+# Error: expected output =1f, found=00 
+# Error: expected output =06, found=1f 
+# Error: expected output =03, found=06 
+# Error: expected output =07, found=03 
+# Error: expected output =19, found=07 
+# Error: expected output =03, found=19 
+# Error: expected output =1f, found=03 
+# Error: expected output =00, found=1f 
+# Error: expected output =10, found=00 
+# Error: expected output =07, found=10 
+# Error: expected output =18, found=07 
+# Error: expected output =12, found=18 
+# Error: expected output =0e, found=12 
+# Error: expected output =06, found=0e 
+# Error: expected output =07, found=06 
+# Error: expected output =0e, found=07 
+# Error: expected output =1f, found=0e 
+# Error: expected output =1d, found=1f 
+# Error: expected output =1f, found=1d 
+# Error: expected output =08, found=1f 
+# Error: expected output =05, found=08 
+# Error: expected output =0e, found=05 
+# Error: expected output =00, found=0e 
+# Error: expected output =18, found=00 
+# Error: expected output =1f, found=18 
+# Error: expected output =0d, found=1f 
+# Error: expected output =1c, found=0d 
+# Error: expected output =18, found=1c 
+# Error: expected output =00, found=18 
+# Error: expected output =0e, found=00 
+# Error: expected output =00, found=0e 
+# Error: expected output =13, found=00 
+# Error: expected output =1f, found=13 
+# Error: expected output =00, found=1f 
+# Error: expected output =05, found=00 
+# Error: expected output =18, found=05 
+# Error: expected output =0e, found=18 
+# Error: expected output =1f, found=0e 
+# Error: expected output =18, found=1f 
+# Error: expected output =02, found=18 
+# Error: expected output =0c, found=02 
+# Error: expected output =1f, found=0c 
+# Error: expected output =10, found=1f 
+# Error: expected output =18, found=10 
+# Error: expected output =19, found=18 
+# Error: expected output =00, found=19 
+# Error: expected output =01, found=00 
+# Error: expected output =19, found=01 
+# Error: expected output =10, found=19 
+# Error: expected output =1f, found=10 
+# Error: expected output =0e, found=1f 
+# Error: expected output =16, found=0e 
+# Error: expected output =1f, found=16 
+# Error: expected output =0e, found=1f 
+# Error: expected output =18, found=0e 
+# Error: expected output =1f, found=18 
+# Error: expected output =18, found=1f 
+# Error: expected output =04, found=18 
+# Error: expected output =05, found=04 
+# Error: expected output =13, found=05 
+# Error: expected output =0b, found=13 
+# Error: expected output =11, found=0b 
+# Error: expected output =1b, found=11 
+# Error: expected output =1e, found=1b 
+# Error: expected output =1f, found=1e 
+# Error: expected output =00, found=1f 
+# Error: expected output =07, found=00 
+# Error: expected output =1a, found=07 
+# Error: expected output =10, found=1a 
+# Error: expected output =00, found=10 
+# Error: expected output =0c, found=00 
+# Error: expected output =00, found=0c 
+# Error: expected output =03, found=00 
+# Error: expected output =0c, found=03 
+# Error: expected output =1f, found=0c 
+# Error: expected output =0b, found=1f 
+# Error: expected output =18, found=0b 
+# Error: expected output =07, found=18 
+# Error: expected output =1c, found=07 
+# Error: expected output =1d, found=1c 
+# Error: expected output =18, found=1d 
+# Error: expected output =00, found=18 
+# Error: expected output =0e, found=00 
+# Error: expected output =04, found=0e 
+# Error: expected output =1f, found=04 
+# Error: expected output =07, found=1f 
+# Error: expected output =18, found=07 
+# Error: expected output =1f, found=18 
+# Error: expected output =00, found=1f 
+# Error: expected output =1e, found=00 
+# Error: expected output =1b, found=1e 
+# Error: expected output =0e, found=1b 
+# Error: expected output =18, found=0e 
+# Error: expected output =16, found=18 
+# Error: expected output =17, found=16 
+# Error: expected output =00, found=17 
+# Error: expected output =1f, found=00 
+# Error: expected output =01, found=1f 
+# Error: expected output =1b, found=01 
+# Error: expected output =18, found=1b 
+# Error: expected output =07, found=18 
+# Error: expected output =10, found=07 
+# Error: expected output =00, found=10 
+# Error: expected output =09, found=00 
+# Error: expected output =07, found=09 
+# Error: expected output =1c, found=07 
+# Error: expected output =08, found=1c 
+# Error: expected output =07, found=08 
+# Error: expected output =05, found=07 
+# Error: expected output =0e, found=05 
+# Error: expected output =1e, found=0e 
+# Error: expected output =07, found=1e 
+# Error: expected output =1a, found=07 
+# Error: expected output =16, found=1a 
+# Error: expected output =00, found=16 
+# Error: expected output =1f, found=00 
+# Error: expected output =01, found=1f 
+# Error: expected output =1d, found=01 
+# Error: expected output =00, found=1d 
+# Error: expected output =1b, found=00 
+# Error: expected output =18, found=1b 
+# Test is done: errors found =         944, correct found =          56
+# ** Note: $stop    : adder_tb.sv(57)
+#    Time: 20010 ns  Iteration: 1  Instance: /adder_tb
+# Break in Module adder_tb at adder_tb.sv line 57
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 22:53:20 on Sep 18,2025
+# vcover report adder_tb.ucdb -details -annotate -all -output coverage.txt 
+# ** Error: (vcover-7) Failed to open UCDB file "adder_tb.ucdb" in read mode.
+# ** Note: (vcover-17388) No matching coverage data found in file 'adder_tb.ucdb'.
+# End time: 22:53:20 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 22:54:39 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# -- Compiling package adder_pkg
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 22:54:39 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 22:54:50 on Sep 18,2025, Elapsed time: 0:04:22
+# Errors: 3, Warnings: 16
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 22:54:50 on Sep 18,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.adder_pkg(fast)
+# Loading work.adder_tb(fast)
+# Loading work.adder(fast)
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_min' of Coverpoint 'A'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 17
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'data_min' in Coverpoint 'A' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_maxmin' of Coverpoint 'A_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 22
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #2 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_A .A_trans.data_maxmin'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 22
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_maxmin' in Coverpoint 'A_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_minmax' of Coverpoint 'A_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 23
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #1 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_A .A_trans.data_minmax'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 23
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_minmax' in Coverpoint 'A_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_min' of Coverpoint 'B'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 31
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'data_min' in Coverpoint 'B' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_maxmin' of Coverpoint 'B_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 36
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #2 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_B .B_trans.data_maxmin'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 36
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_maxmin' in Coverpoint 'B_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_minmax' of Coverpoint 'B_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 37
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #1 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_B .B_trans.data_minmax'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 37
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_minmax' in Coverpoint 'B_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# Test is done: errors found =           0, correct found =        1000
+# ** Note: $stop    : adder_tb.sv(57)
+#    Time: 20010 ns  Iteration: 1  Instance: /adder_tb
+# Break in Module adder_tb at adder_tb.sv line 57
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 22:55:00 on Sep 18,2025
+# vcover report adder_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 22:55:00 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit -sim
+# Saving coverage database on exit...
+# End time: 22:58:06 on Sep 18,2025, Elapsed time: 0:03:16
+# Errors: 0, Warnings: 16
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 23:00:29 on Sep 18,2025
+# vlog -reportprogress 300 adder.v adder_tb.sv pkg.sv "+cover" -covercells 
+# -- Compiling module adder
+# -- Compiling module adder_tb
+# -- Importing package adder_pkg
+# -- Compiling package adder_pkg
+# 
+# Top level modules:
+# 	adder_tb
+# End time: 23:00:29 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.adder_tb -coverage 
+# Start time: 23:00:29 on Sep 18,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.adder_pkg(fast)
+# Loading work.adder_tb(fast)
+# Loading work.adder(fast)
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_min' of Coverpoint 'A'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 17
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'data_min' in Coverpoint 'A' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_maxmin' of Coverpoint 'A_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 22
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #2 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_A .A_trans.data_maxmin'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 22
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_maxmin' in Coverpoint 'A_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_minmax' of Coverpoint 'A_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 23
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #1 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_A .A_trans.data_minmax'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 23
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_minmax' in Coverpoint 'A_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_A ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_min' of Coverpoint 'B'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 31
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'data_min' in Coverpoint 'B' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_maxmin' of Coverpoint 'B_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 36
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #2 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_B .B_trans.data_maxmin'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 36
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_maxmin' in Coverpoint 'B_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# ** Warning: (vsim-8474) A higher value '8' is found in bin 'data_minmax' of Coverpoint 'B_trans'. It is invalid and will be ignored.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 37
+# ** Warning: (vsim-8478) The value range list is empty for the transition item #1 of transition set #1 of the bin '\/adder_pkg::adder_cc::Covgrp_B .B_trans.data_minmax'. This may be because all value ranges specified in the transition item are invalid values and can not be casted to the expression type of the coverpoint. This will result in the removal of the whole transition set.
+#    Time: 0 ns  Iteration: 0  Process: /adder_tb/#INITIAL#26 File: pkg.sv Line: 37
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid transitions, the transitions list associated with scalar bin 'data_minmax' in Coverpoint 'B_trans' of Covergroup instance '\/adder_pkg::adder_cc::Covgrp_B ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /adder_tb
+# Test is done: errors found =           0, correct found =        1000
+# ** Note: $stop    : adder_tb.sv(59)
+#    Time: 20010 ns  Iteration: 1  Instance: /adder_tb
+# Break in Module adder_tb at adder_tb.sv line 59
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 23:00:39 on Sep 18,2025
+# vcover report adder_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 23:00:39 on Sep 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit
+# Saving coverage database on exit...
+# End time: 23:01:18 on Sep 18,2025, Elapsed time: 0:00:49
+# Errors: 0, Warnings: 16

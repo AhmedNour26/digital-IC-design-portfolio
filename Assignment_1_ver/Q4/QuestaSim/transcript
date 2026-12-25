@@ -1,0 +1,2443 @@
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:31:48 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 16:31:48 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 16:31:48 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error expected =     42713800824, found = 281473680835685
+# error expected =     94520158656, found =     49743518229
+# error expected =      9635954659, found =      4461225595
+# error expected =     96679439946, found =     18708368127
+# error expected =     44019364476, found =     29685505092
+# error expected =      9988246316, found =      7884783524
+# error expected =     94607181542, found =      5395911741
+# error expected =     13937229354, found =     37482707754
+# error expected =      5899705297, found = 281473917340363
+# error expected =     71111178947, found =     56903326884
+# error expected =     48047209912, found =      7216396282
+# error expected =     50103818286, found =     39185320236
+# error expected =     16884229657, found =     12072355006
+# error expected =     17398660242, found =      7457041617
+# error expected =     30974940639, found =     13031409531
+# error expected =     42276755560, found =     33309364930
+# error expected =     37587542293, found =      9351369055
+# error expected =     48332955253, found =     35023068859
+# error expected =     20325485575, found =     25009315271
+# error expected =     86476915692, found =     46116540426
+# error expected =     66085161649, found =     18552476757
+# error expected =     22631569985, found =      3991317745
+# error expected =     11598518603, found =     11416252103
+# error expected =     50551160474, found =     33052194734
+# error expected =     38526038048, found =      3405185256
+# error expected =     41781626430, found =     22762855702
+# error expected =     38387801277, found =     22759835815
+# error expected =     24451992760, found =      8907191110
+# error expected =     17127779737, found =     15227391287
+# error expected =    106097986812, found =       829635015
+# error expected =     57767803960, found =     33231856755
+# error expected =      2485295915, found =      1566617115
+# error expected =     27007565801, found =      6128587549
+# error expected =     37878745591, found =     45835278501
+# error expected =    101957834265, found =     50856262665
+# error expected =     17676326004, found =      5309587140
+# error expected =     16755068151, found =     33431530173
+# error expected =     56018758016, found =      9772044146
+# error expected =     10532216261, found =     38482101233
+# error expected =     18737974892, found =      7781236684
+# error expected =      7540696206, found =      5951133627
+# error expected =     51932720399, found =     27582214718
+# error expected =      1683760824, found =      1370513516
+# error expected =     22976748858, found =      7529018133
+# error expected =     37126093854, found =      8768186749
+# error expected =     45037020746, found =      5034094492
+# error expected =     47026524042, found =     22168747812
+# error expected =     29529170983, found =     33859903015
+# error expected =      9423186187, found =     10463421215
+# error expected =     65188702355, found =     38875719425
+# error expected =     34039740166, found =       812124690
+# error expected =      3539503115, found =     33572983295
+# error expected =     22671237863, found =      2640357311
+# error expected =     64903174527, found =     32000981917
+# error expected =     36329633008, found =      2328390206
+# error expected =     66804345165, found =     62257493223
+# error expected =     19433529505, found =      2014001215
+# error expected =     60756309510, found =     16127791446
+# error expected =    101317883010, found =     18613607181
+# error expected =     20588872694, found =     16378337012
+# error expected =     34198514439, found = 281474413278379
+# error expected =     19802972619, found =     31236349404
+# error expected =     10713784271, found =      4283849031
+# error expected =     50200589211, found =     26097668251
+# error expected =     10240275875, found =      8036563275
+# error expected =     29377989698, found =     12583740398
+# error expected =     48240041170, found =     22251465590
+# error expected =     15533570854, found =      4875468334
+# error expected =     59706182059, found =      1551515407
+# error expected =     67342105667, found =      4154710449
+# error expected =     37721857620, found =     24935696190
+# error expected =     22162380098, found =      1443548708
+# error expected =     10956285140, found =      1161093836
+# error expected =     47283341289, found =     23830409157
+# error expected =     31974696545, found =      7494607671
+# error expected =     38057987175, found =     19041718615
+# error expected =     56158255445, found =      6292097065
+# error expected =     10022054601, found =      4364572326
+# error expected =     18547913184, found =      3156864831
+# error expected =     57975366174, found =      5292501782
+# error expected =     27096859640, found =     17306825712
+# error expected =     36136162065, found =      4063587330
+# error expected =     14408567754, found =     27722168410
+# error expected =      4864939275, found =      1405207053
+# error expected =     37923269092, found =     10366990441
+# error expected =     51784545749, found =      4515657250
+# error expected =     26750957839, found =     32515263619
+# error expected =     27280374737, found =     43827716093
+# error expected =     45176126450, found =     17923823058
+# error expected =     15856530681, found =      8545732815
+# error expected =     45997732067, found =     18710142255
+# error expected =     37440750041, found =     44266882241
+# error expected =     15123687784, found =     16486343728
+# error expected =     56003207489, found =     20954318129
+# error expected =     27492811492, found =     16420699828
+# error expected =     61652475728, found =     42279810750
+# error expected =     46078295182, found =     16254241642
+# error expected =     35852681788, found =     29431943572
+# error expected =     38798223956, found =       402722556
+# error expected =      4321225094, found =      3319324074
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(44)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 44
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:32:02 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:32:02 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:34:45 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 16:34:45 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:34:48 on Aug 27,2025, Elapsed time: 0:03:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 16:34:48 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error expected =     42713800824, found = 281473680835685
+# error expected =     94520158656, found =     49743518229
+# error expected =      9635954659, found =      4461225595
+# error expected =     96679439946, found =     18708368127
+# error expected =     44019364476, found =     29685505092
+# error expected =      9988246316, found =      7884783524
+# error expected =     94607181542, found =      5395911741
+# error expected =     13937229354, found =     37482707754
+# error expected =      5899705297, found = 281473917340363
+# error expected =     71111178947, found =     56903326884
+# error expected =     48047209912, found =      7216396282
+# error expected =     50103818286, found =     39185320236
+# error expected =     16884229657, found =     12072355006
+# error expected =     17398660242, found =      7457041617
+# error expected =     30974940639, found =     13031409531
+# error expected =     42276755560, found =     33309364930
+# error expected =     37587542293, found =      9351369055
+# error expected =     48332955253, found =     35023068859
+# error expected =     20325485575, found =     25009315271
+# error expected =     86476915692, found =     46116540426
+# error expected =     66085161649, found =     18552476757
+# error expected =     22631569985, found =      3991317745
+# error expected =     11598518603, found =     11416252103
+# error expected =     50551160474, found =     33052194734
+# error expected =     38526038048, found =      3405185256
+# error expected =     41781626430, found =     22762855702
+# error expected =     38387801277, found =     22759835815
+# error expected =     24451992760, found =      8907191110
+# error expected =     17127779737, found =     15227391287
+# error expected =    106097986812, found =       829635015
+# error expected =     57767803960, found =     33231856755
+# error expected =      2485295915, found =      1566617115
+# error expected =     27007565801, found =      6128587549
+# error expected =     37878745591, found =     45835278501
+# error expected =    101957834265, found =     50856262665
+# error expected =     17676326004, found =      5309587140
+# error expected =     16755068151, found =     33431530173
+# error expected =     56018758016, found =      9772044146
+# error expected =     10532216261, found =     38482101233
+# error expected =     18737974892, found =      7781236684
+# error expected =      7540696206, found =      5951133627
+# error expected =     51932720399, found =     27582214718
+# error expected =      1683760824, found =      1370513516
+# error expected =     22976748858, found =      7529018133
+# error expected =     37126093854, found =      8768186749
+# error expected =     45037020746, found =      5034094492
+# error expected =     47026524042, found =     22168747812
+# error expected =     29529170983, found =     33859903015
+# error expected =      9423186187, found =     10463421215
+# error expected =     65188702355, found =     38875719425
+# error expected =     34039740166, found =       812124690
+# error expected =      3539503115, found =     33572983295
+# error expected =     22671237863, found =      2640357311
+# error expected =     64903174527, found =     32000981917
+# error expected =     36329633008, found =      2328390206
+# error expected =     66804345165, found =     62257493223
+# error expected =     19433529505, found =      2014001215
+# error expected =     60756309510, found =     16127791446
+# error expected =    101317883010, found =     18613607181
+# error expected =     20588872694, found =     16378337012
+# error expected =     34198514439, found = 281474413278379
+# error expected =     19802972619, found =     31236349404
+# error expected =     10713784271, found =      4283849031
+# error expected =     50200589211, found =     26097668251
+# error expected =     10240275875, found =      8036563275
+# error expected =     29377989698, found =     12583740398
+# error expected =     48240041170, found =     22251465590
+# error expected =     15533570854, found =      4875468334
+# error expected =     59706182059, found =      1551515407
+# error expected =     67342105667, found =      4154710449
+# error expected =     37721857620, found =     24935696190
+# error expected =     22162380098, found =      1443548708
+# error expected =     10956285140, found =      1161093836
+# error expected =     47283341289, found =     23830409157
+# error expected =     31974696545, found =      7494607671
+# error expected =     38057987175, found =     19041718615
+# error expected =     56158255445, found =      6292097065
+# error expected =     10022054601, found =      4364572326
+# error expected =     18547913184, found =      3156864831
+# error expected =     57975366174, found =      5292501782
+# error expected =     27096859640, found =     17306825712
+# error expected =     36136162065, found =      4063587330
+# error expected =     14408567754, found =     27722168410
+# error expected =      4864939275, found =      1405207053
+# error expected =     37923269092, found =     10366990441
+# error expected =     51784545749, found =      4515657250
+# error expected =     26750957839, found =     32515263619
+# error expected =     27280374737, found =     43827716093
+# error expected =     45176126450, found =     17923823058
+# error expected =     15856530681, found =      8545732815
+# error expected =     45997732067, found =     18710142255
+# error expected =     37440750041, found =     44266882241
+# error expected =     15123687784, found =     16486343728
+# error expected =     56003207489, found =     20954318129
+# error expected =     27492811492, found =     16420699828
+# error expected =     61652475728, found =     42279810750
+# error expected =     46078295182, found =     16254241642
+# error expected =     35852681788, found =     29431943572
+# error expected =     38798223956, found =       402722556
+# error expected =      4321225094, found =      3319324074
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(45)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 45
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:34:58 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:34:58 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:38:25 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 16:38:25 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:38:27 on Aug 27,2025, Elapsed time: 0:03:39
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 16:38:27 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error expected =     42713800824, found = 281473680835685
+# error expected =     94520158656, found =     49743518229
+# error expected =      9635954659, found =      4461225595
+# error expected =     96679439946, found =     18708368127
+# error expected =     44019364476, found =     29685505092
+# error expected =      9988246316, found =      7884783524
+# error expected =     94607181542, found =      5395911741
+# error expected =     13937229354, found =     37482707754
+# error expected =      5899705297, found = 281473917340363
+# error expected =     71111178947, found =     56903326884
+# error expected =     48047209912, found =      7216396282
+# error expected =     50103818286, found =     39185320236
+# error expected =     16884229657, found =     12072355006
+# error expected =     17398660242, found =      7457041617
+# error expected =     30974940639, found =     13031409531
+# error expected =     42276755560, found =     33309364930
+# error expected =     37587542293, found =      9351369055
+# error expected =     48332955253, found =     35023068859
+# error expected =     20325485575, found =     25009315271
+# error expected =     86476915692, found =     46116540426
+# error expected =     66085161649, found =     18552476757
+# error expected =     22631569985, found =      3991317745
+# error expected =     11598518603, found =     11416252103
+# error expected =     50551160474, found =     33052194734
+# error expected =     38526038048, found =      3405185256
+# error expected =     41781626430, found =     22762855702
+# error expected =     38387801277, found =     22759835815
+# error expected =     24451992760, found =      8907191110
+# error expected =     17127779737, found =     15227391287
+# error expected =    106097986812, found =       829635015
+# error expected =     57767803960, found =     33231856755
+# error expected =      2485295915, found =      1566617115
+# error expected =     27007565801, found =      6128587549
+# error expected =     37878745591, found =     45835278501
+# error expected =    101957834265, found =     50856262665
+# error expected =     17676326004, found =      5309587140
+# error expected =     16755068151, found =     33431530173
+# error expected =     56018758016, found =      9772044146
+# error expected =     10532216261, found =     38482101233
+# error expected =     18737974892, found =      7781236684
+# error expected =      7540696206, found =      5951133627
+# error expected =     51932720399, found =     27582214718
+# error expected =      1683760824, found =      1370513516
+# error expected =     22976748858, found =      7529018133
+# error expected =     37126093854, found =      8768186749
+# error expected =     45037020746, found =      5034094492
+# error expected =     47026524042, found =     22168747812
+# error expected =     29529170983, found =     33859903015
+# error expected =      9423186187, found =     10463421215
+# error expected =     65188702355, found =     38875719425
+# error expected =     34039740166, found =       812124690
+# error expected =      3539503115, found =     33572983295
+# error expected =     22671237863, found =      2640357311
+# error expected =     64903174527, found =     32000981917
+# error expected =     36329633008, found =      2328390206
+# error expected =     66804345165, found =     62257493223
+# error expected =     19433529505, found =      2014001215
+# error expected =     60756309510, found =     16127791446
+# error expected =    101317883010, found =     18613607181
+# error expected =     20588872694, found =     16378337012
+# error expected =     34198514439, found = 281474413278379
+# error expected =     19802972619, found =     31236349404
+# error expected =     10713784271, found =      4283849031
+# error expected =     50200589211, found =     26097668251
+# error expected =     10240275875, found =      8036563275
+# error expected =     29377989698, found =     12583740398
+# error expected =     48240041170, found =     22251465590
+# error expected =     15533570854, found =      4875468334
+# error expected =     59706182059, found =      1551515407
+# error expected =     67342105667, found =      4154710449
+# error expected =     37721857620, found =     24935696190
+# error expected =     22162380098, found =      1443548708
+# error expected =     10956285140, found =      1161093836
+# error expected =     47283341289, found =     23830409157
+# error expected =     31974696545, found =      7494607671
+# error expected =     38057987175, found =     19041718615
+# error expected =     56158255445, found =      6292097065
+# error expected =     10022054601, found =      4364572326
+# error expected =     18547913184, found =      3156864831
+# error expected =     57975366174, found =      5292501782
+# error expected =     27096859640, found =     17306825712
+# error expected =     36136162065, found =      4063587330
+# error expected =     14408567754, found =     27722168410
+# error expected =      4864939275, found =      1405207053
+# error expected =     37923269092, found =     10366990441
+# error expected =     51784545749, found =      4515657250
+# error expected =     26750957839, found =     32515263619
+# error expected =     27280374737, found =     43827716093
+# error expected =     45176126450, found =     17923823058
+# error expected =     15856530681, found =      8545732815
+# error expected =     45997732067, found =     18710142255
+# error expected =     37440750041, found =     44266882241
+# error expected =     15123687784, found =     16486343728
+# error expected =     56003207489, found =     20954318129
+# error expected =     27492811492, found =     16420699828
+# error expected =     61652475728, found =     42279810750
+# error expected =     46078295182, found =     16254241642
+# error expected =     35852681788, found =     29431943572
+# error expected =     38798223956, found =       402722556
+# error expected =      4321225094, found =      3319324074
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(44)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 44
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:38:37 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:38:37 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:49:40 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 16:49:40 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 16:49:43 on Aug 27,2025, Elapsed time: 0:11:16
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 16:49:43 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 000b94f1da15
+# error as expected = 00023e58ffe3, and found = 000109e8e67b
+# error as expected = 0016828b2e4a, and found = 00045b1b0aff
+# error as expected = 000a3fc2327c, and found = 0006e964dc44
+# error as expected = 000253588b2c, and found = 0001d5f83fa4
+# error as expected = 0016070706e6, and found = 0001419f143d
+# error as expected = 00033eb93e2a, and found = 0008ba24bb2a
+# error as expected = 00015fa65bd1, and found = ffffc0db4acb
+# error as expected = 00108e8e7ac3, and found = 000d3fb3dca4
+# error as expected = 000b2fd63db8, and found = 0001ae2177fa
+# error as expected = 000baa6b982e, and found = 00091fa0892c
+# error as expected = 0003ee60e619, and found = 0002cf9184be
+# error as expected = 00040d0a7c92, and found = 0001bc796cd1
+# error as expected = 0007364015df, and found = 000308bb877b
+# error as expected = 0009d7e41868, and found = 0007c16492c2
+# error as expected = 0008c0646115, and found = 00022d62915f
+# error as expected = 000b40de5e75, and found = 000827899ebb
+# error as expected = 0004bb7e4c07, and found = 0005d2abddc7
+# error as expected = 0014226d03ec, and found = 000abcc2900a
+# error as expected = 000f62fb8ab1, and found = 000451d05455
+# error as expected = 000544f25a41, and found = 0000ede6acf1
+# error as expected = 0002b353594b, and found = 0002a8762ec7
+# error as expected = 000bc5157e9a, and found = 0007b21077ae
+# error as expected = 0008f854b020, and found = 0000caf700e8
+# error as expected = 0009ba61063e, and found = 00054cc59d16
+# error as expected = 0008f0175cbd, and found = 00054c9788a7
+# error as expected = 0005b173ccb8, and found = 000212e8f346
+# error as expected = 0003fce52d99, and found = 00038b9f8d37
+# error as expected = 0018b3eeccfc, and found = 0000317339c7
+# error as expected = 000d733abc38, and found = 0007bcc5e473
+# error as expected = 000094229b2b, and found = 00005d60ae1b
+# error as expected = 000649c6bfe9, and found = 00016d4ad31d
+# error as expected = 0008d1bfc9f7, and found = 000aabfed8a5
+# error as expected = 0017bd291619, and found = 000bd744fc09
+# error as expected = 00041d975474, and found = 00013c79dec4
+# error as expected = 0003e6ae0cf7, and found = 0007c8acaabd
+# error as expected = 000d0afa6980, and found = 000246758f72
+# error as expected = 000273c4ddc5, and found = 0008f5b643f1
+# error as expected = 00045cdece6c, and found = 0001cfcc3fcc
+# error as expected = 0001c175e48e, and found = 000162b717bb
+# error as expected = 000c176e6d0f, and found = 00066c07323e
+# error as expected = 0000645c26b8, and found = 000051b0606c
+# error as expected = 000559855d3a, and found = 0001c0c3b315
+# error as expected = 0008a4e33c1e, and found = 00020a9fe97d
+# error as expected = 000a7c6a664a, and found = 00012c0e2f9c
+# error as expected = 000af2ffcf8a, and found = 0005295c3f24
+# error as expected = 0006e0136427, and found = 0007e2351e27
+# error as expected = 000231aa690b, and found = 00026fab231f
+# error as expected = 000f2d8ca893, and found = 00090d2c6701
+# error as expected = 0007eced3706, and found = 000030680a12
+# error as expected = 0000d2f8880b, and found = 0007d11b11ff
+# error as expected = 0005474fa2e7, and found = 00009d60a7bf
+# error as expected = 000f1c87d97f, and found = 000773683b9d
+# error as expected = 0008756a34f0, and found = 00008ac86a3e
+# error as expected = 000f8dd9694d, and found = 000e7ed5f4e7
+# error as expected = 0004865420a1, and found = 0000780b383f
+# error as expected = 000e255bb606, and found = 0003c14a9156
+# error as expected = 001797043482, and found = 000455751b0d
+# error as expected = 0004cb3143f6, and found = 0003d03996f4
+# error as expected = 0007f663eb07, and found = ffffde6ab4ab
+# error as expected = 00049c5961cb, and found = 000745d4dddc
+# error as expected = 00027e975fcf, and found = 0000ff565947
+# error as expected = 000bb030339b, and found = 0006138ad09b
+# error as expected = 0002625e35a3, and found = 0001df04394b
+# error as expected = 0006d7108c42, and found = 0002ee0ca3ee
+# error as expected = 000b3b549cd2, and found = 00052e4a6b76
+# error as expected = 00039ddf7b26, and found = 00012299be2e
+# error as expected = 000de6c409ab, and found = 00005c7a3f0f
+# error as expected = 000fade6fc43, and found = 0000f7a3d9b1
+# error as expected = 0008c865de54, and found = 0005ce48873e
+# error as expected = 000528fb1542, and found = 0000560ace24
+# error as expected = 00028d0ba4d4, and found = 00004534e2cc
+# error as expected = 000b024e87e9, and found = 00058c672fc5
+# error as expected = 000771d72661, and found = 0001beb6a337
+# error as expected = 0008dc6ecc67, and found = 00046ef99157
+# error as expected = 000d134af955, and found = 00017709c829
+# error as expected = 0002555c6ac9, and found = 0001042616a6
+# error as expected = 0004518ab1e0, and found = 0000bc29ef3f
+# error as expected = 000d7f99e21e, and found = 00013b752b16
+# error as expected = 00064f1943f8, and found = 0004079133f0
+# error as expected = 000869e21311, and found = 0000f2356c02
+# error as expected = 00035ad14bca, and found = 0006745eb85a
+# error as expected = 000121f9150b, and found = 000053c1c20d
+# error as expected = 0008d46729e4, and found = 000269ebb869
+# error as expected = 000c0e9975d5, and found = 00010d277622
+# error as expected = 00063a7b390f, and found = 0007920f8c83
+# error as expected = 00065a097bd1, and found = 000a3455dffd
+# error as expected = 000a84b4fbf2, and found = 00042c57d5d2
+# error as expected = 0003b11f74f9, and found = 0001fd5d88cf
+# error as expected = 000ab5adb0e3, and found = 00045b361d2f
+# error as expected = 0008b7a481d9, and found = 000a4e8304c1
+# error as expected = 000385712968, and found = 0003d6a9a430
+# error as expected = 000d0a0d2141, and found = 0004e0f98531
+# error as expected = 000666b302e4, and found = 0003d2bffeb4
+# error as expected = 000e5ac61f50, and found = 0009d812b6be
+# error as expected = 000aba7afc8e, and found = 0003c8d40b6a
+# error as expected = 000858fc823c, and found = 0006da47d194
+# error as expected = 0009088dea54, and found = 000018010efc
+# error as expected = 00010190a986, and found = 0000c5d8ddaa
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(44)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 44
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 16:49:53 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 16:49:53 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Causality operation skipped due to absence of debug database file
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 16:59:40 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# ** Error: DSP_tb.sv(55): (vlog-2730) Undefined variable: 'ADD'.
+# ** Error: DSP_tb.sv(58): (vlog-2730) Undefined variable: 'SUBTRACT'.
+# End time: 16:59:40 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog DSP.v DSP_tb.sv  +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:00:00 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# ** Error: DSP_tb.sv(55): (vlog-2730) Undefined variable: 'ADD'.
+# ** Error: DSP_tb.sv(58): (vlog-2730) Undefined variable: 'SUBTRACT'.
+# End time: 17:00:00 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# ** Error: C:/questasim64_2021.1/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_2021.1/win64/vlog failed.
+#     while executing
+# "vlog DSP.v DSP_tb.sv  +cover -covercells"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:00:13 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:00:13 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:00:21 on Aug 27,2025, Elapsed time: 0:10:38
+# Errors: 2, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:00:21 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 000061604716
+# error as expected = 00054a6509f8, and found = 000068ebf5f0
+# error as expected = 0005598e2eb3, and found = 00052d3e0bfc
+# error as expected = 0002cc45be96, and found = 000555563b47
+# error as expected = 00027d234178, and found = 000358a6bb8c
+# error as expected = 0014a340cf85, and found = 0001f7da4841
+# error as expected = 0013d07eb9fb, and found = 000701713e54
+# error as expected = 0002ada539aa, and found = 0007f3cf397b
+# error as expected = 0007f657cf62, and found = 00031e23125e
+# error as expected = 0006005568f1, and found = 0001941093a9
+# error as expected = 000984294309, and found = 0006209c7c39
+# error as expected = 000ab7b22690, and found = 0008fac8a33c
+# error as expected = 000c51bda78c, and found = 0001c04164c4
+# error as expected = 0003d80a6b0a, and found = 000b9b568c39
+# error as expected = 000e6e2ca077, and found = 000485a6c186
+# error as expected = 0007b783b008, and found = 000656ed4e84
+# error as expected = 00036adf1539, and found = 000123b1edc2
+# error as expected = 000c26ec54f3, and found = 0003af7c9d19
+# error as expected = 0002d0cd54d9, and found = 000c400ef6bc
+# error as expected = 000bece03759, and found = 0001507c2d05
+# error as expected = 000e6e179841, and found = 00030ff8fa0d
+# error as expected = 0009be27fa67, and found = 000db1541449
+# error as expected = 0009a5ad6594, and found = 0009d24a4d74
+# error as expected = 0009f1803bac, and found = 000a0ea8bf9e
+# error as expected = 000b79d41ef2, and found = 0009aeab4a0b
+# error as expected = 00131abacaaf, and found = 0002873c7630
+# error as expected = 000c7da341da, and found = 000730cebc14
+# error as expected = 0002f9f23248, and found = 000cddb5faf4
+# error as expected = 0011132650c8, and found = 0001872218d5
+# error as expected = 001749db9ae2, and found = 0001c094adec
+# error as expected = 00070c49afad, and found = 0009eadcc0b2
+# error as expected = 000ced7a40a7, and found = 000701a33adf
+# error as expected = 000b7ef73ef7, and found = 00043e8cc616
+# error as expected = 0003c32725c1, and found = 000bdcb6dffe
+# error as expected = 000ca2f05c49, and found = 00033a40af9c
+# error as expected = 00041dc04d49, and found = 0003b83f9ca7
+# error as expected = 0003ca87a408, and found = 0003df47532c
+# error as expected = 000889dba96e, and found = 00040bf8a440
+# error as expected = 0000b914e0b0, and found = 00088a8c88a1
+# error as expected = 00103616cb4b, and found = 0000177b9c93
+# error as expected = 0000d2cae706, and found = 000235068271
+# error as expected = 0008c5f2d410, and found = 0001688c1f01
+# error as expected = 000487139787, and found = 0008540db50a
+# error as expected = 000982a81f14, and found = 0004faa348af
+# error as expected = 00014f02da5f, and found = 0001f80deb3a
+# error as expected = 0002cee08548, and found = 0002073d7cdf
+# error as expected = 000331da8731, and found = 000214955e29
+# error as expected = 00067e27dcec, and found = 0000f262ed2d
+# error as expected = 000339b15a2c, and found = 000128f96846
+# error as expected = 0001b8ae04cf, and found = 0001396cb58a
+# error as expected = 00078f2d3187, and found = 00022ca3ff25
+# error as expected = 0007f5c12269, and found = 000217fcbda4
+# error as expected = 00050e9218d0, and found = 0001f0213773
+# error as expected = 0004bdd55377, and found = 0004ac3c3bdb
+# error as expected = 000d71a0fff1, and found = 000505a83d37
+# error as expected = 000eddef5397, and found = 0001a39997d4
+# error as expected = 0005a949d760, and found = 000e7c82fc1b
+# error as expected = 000e53326099, and found = 0005fa006d5e
+# error as expected = 000cf5827c51, and found = 000e740f9c18
+# error as expected = 000b956dabac, and found = 00034ec59932
+# error as expected = 000387082024, and found = 0000bd4331f6
+# error as expected = 000d01061c23, and found = 0003593a605b
+# error as expected = 000119b5d6d3, and found = 0000d8121443
+# error as expected = 0008d41479ed, and found = 000110b5bf1a
+# error as expected = 00095e0d648c, and found = 0008b7a12f32
+# error as expected = 0006989544ac, and found = 0000dfc53e7b
+# error as expected = 000f28697c6b, and found = 00022dc9b651
+# error as expected = 00087b5cdb55, and found = 000298dac319
+# error as expected = 00048fc5176c, and found = 00093bd9e26c
+# error as expected = 0005ad0b4d28, and found = 0004bf9c7d35
+# error as expected = 00035f3ddaa8, and found = 00054b5f8017
+# error as expected = 000f4eeb1fda, and found = 000137854f8e
+# error as expected = 0004b53a5428, and found = 000f713c269f
+# error as expected = 0006ee2b810d, and found = 000469ef5194
+# error as expected = 0006bdb67434, and found = 000701cb997a
+# error as expected = 0003f79b226e, and found = 000145ba639e
+# error as expected = 0010f79dd6c6, and found = 00010a9f6fee
+# error as expected = 0007b8c1e1ff, and found = 0003c693b3f9
+# error as expected = 000a6a29a426, and found = 000269c1462c
+# error as expected = 000f93e2ed9b, and found = 000ad331c9a3
+# error as expected = 000725af6b4f, and found = 00026dc7805b
+# error as expected = 00088b2c5a83, and found = 0002a1b7ae04
+# error as expected = 00057b7b3b85, and found = 0008e484101d
+# error as expected = 00089e6f3bcf, and found = 0001719b2a6b
+# error as expected = 00119e66f5ec, and found = 000430fa4adb
+# error as expected = 00116c821dfa, and found = 0002ea59b71a
+# error as expected = 0002dff43615, and found = 00042a4e8261
+# error as expected = 00031c14765c, and found = 000124eb0124
+# error as expected = 0001d3fb9244, and found = 0002ddab1368
+# error as expected = 000ed8545557, and found = 00021ae0958b
+# error as expected = 00062654681f, and found = 000312ff06c2
+# error as expected = 0000c8056a79, and found = 0000dd59cf1e
+# error as expected = 000c1a1bd614, and found = 00010b291e4b
+# error as expected = 000866b87961, and found = 000b997afb61
+# error as expected = 00011a51dfbf, and found = 0001f929661c
+# error as expected = 000d05b04c5a, and found = 0000ec6ce05e
+# error as expected = 0003841e397d, and found = 0004de938a12
+# error as expected = 000f2709c484, and found = 000355e51a29
+# error as expected = 000be9d78c20, and found = 00042716d596
+# error as expected = 00045a6c6a7f, and found = 000b534469ff
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(47)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 47
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:00:31 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:00:31 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:01:48 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:01:48 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:01:50 on Aug 27,2025, Elapsed time: 0:01:29
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:01:50 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 000061604716
+# error as expected = 00054a6509f8, and found = 00006345def8
+# error as expected = 0005598e2eb3, and found = 000714682a90
+# error as expected = 0002cc45be96, and found = 00032010e822
+# error as expected = 00027d234178, and found = 0001f90b7e8c
+# error as expected = 0014a340cf85, and found = 0008969de63a
+# error as expected = 0013d07eb9fb, and found = 0005f2467960
+# error as expected = 0002ada539aa, and found = 0006e3426f02
+# error as expected = 0007f657cf62, and found = 000248c72154
+# error as expected = 0006005568f1, and found = 0001d6c9d061
+# error as expected = 000984294309, and found = 000711b4f891
+# error as expected = 000ab7b22690, and found = 0007e91134c0
+# error as expected = 000c51bda78c, and found = 0002061c16cc
+# error as expected = 0003d80a6b0a, and found = 0004a11d0869
+# error as expected = 000e6e2ca077, and found = 0006f0d00da3
+# error as expected = 0007b783b008, and found = 0005a4091afd
+# error as expected = 00036adf1539, and found = 0001829e5d8a
+# error as expected = 000c26ec54f3, and found = 0004658964c1
+# error as expected = 0002d0cd54d9, and found = 000262117249
+# error as expected = 000bece03759, and found = 000296915d9f
+# error as expected = 000e6e179841, and found = 0004822c0c11
+# error as expected = 0009be27fa67, and found = 000e516d0769
+# error as expected = 0009a5ad6594, and found = 0007cd2fc3a7
+# error as expected = 0009f1803bac, and found = 000a264cbc84
+# error as expected = 000b79d41ef2, and found = 000733906305
+# error as expected = 00131abacaaf, and found = 00037d1f170f
+# error as expected = 000c7da341da, and found = 0007cebcb98a
+# error as expected = 0002f9f23248, and found = 0001e3a8fcab
+# error as expected = 0011132650c8, and found = 000cf4f477fd
+# error as expected = 001749db9ae2, and found = 00019fa001d8
+# error as expected = 00070c49afad, and found = 00088b8e0521
+# error as expected = 000ced7a40a7, and found = 00054b6fe50f
+# error as expected = 000b7ef73ef7, and found = 0006b9bd6f25
+# error as expected = 0003c32725c1, and found = 0009a608f2ab
+# error as expected = 000ca2f05c49, and found = 0002b217e3c2
+# error as expected = 00041dc04d49, and found = 0003d2929421
+# error as expected = 0003ca87a408, and found = 0002a9ef68c4
+# error as expected = 000889dba96e, and found = 00085ae3dfda
+# error as expected = 0000b914e0b0, and found = 0000b3a78f10
+# error as expected = 00103616cb4b, and found = 000a96dae161
+# error as expected = 0000d2cae706, and found = 00006ecaa25f
+# error as expected = 0008c5f2d410, and found = 00062af21844
+# error as expected = 000487139787, and found = 0008af505f92
+# error as expected = 000982a81f14, and found = 000448ac4a51
+# error as expected = 00014f02da5f, and found = 0000b53edc16
+# error as expected = 0002cee08548, and found = 00022f1ed6a4
+# error as expected = 000331da8731, and found = 0002b3a3fffd
+# error as expected = 00067e27dcec, and found = 00010d3e173d
+# error as expected = 000339b15a2c, and found = 0000bb9cf118
+# error as expected = 0001b8ae04cf, and found = 000174d052db
+# error as expected = 00078f2d3187, and found = 0002dddfd5a7
+# error as expected = 0007f5c12269, and found = 000321054161
+# error as expected = 00050e9218d0, and found = 00025b9e80ac
+# error as expected = 0004bdd55377, and found = 00027e5ac2e2
+# error as expected = 000d71a0fff1, and found = 000be9811337
+# error as expected = 000eddef5397, and found = 0001e3e62e54
+# error as expected = 0005a949d760, and found = 000607f1856b
+# error as expected = 000e53326099, and found = 000d6ea23e5e
+# error as expected = 000cf5827c51, and found = 000a25754afc
+# error as expected = 000b956dabac, and found = 0003afcb78a2
+# error as expected = 000387082024, and found = 0000afa1b3a4
+# error as expected = 000d01061c23, and found = 00089dec338b
+# error as expected = 000119b5d6d3, and found = 0000a78fa066
+# error as expected = 0008d41479ed, and found = 0003d9e13d4a
+# error as expected = 00095e0d648c, and found = 00085e6a88de
+# error as expected = 0006989544ac, and found = 0000b45c6be7
+# error as expected = 000f28697c6b, and found = 0003c06c018b
+# error as expected = 00087b5cdb55, and found = 000235e60fc1
+# error as expected = 00048fc5176c, and found = 0006914418c7
+# error as expected = 0005ad0b4d28, and found = 000588d133f5
+# error as expected = 00035f3ddaa8, and found = 0001ceb17b04
+# error as expected = 000f4eeb1fda, and found = 00059e3e500e
+# error as expected = 0004b53a5428, and found = 00054c05baf8
+# error as expected = 0006ee2b810d, and found = 0008540f01bc
+# error as expected = 0006bdb67434, and found = 000483a23d4c
+# error as expected = 0003f79b226e, and found = 0001193243af
+# error as expected = 0010f79dd6c6, and found = 00028981e0c6
+# error as expected = 0007b8c1e1ff, and found = 0001b1f8f869
+# error as expected = 000a6a29a426, and found = 000701d61aa6
+# error as expected = 000f93e2ed9b, and found = 0009f3d466eb
+# error as expected = 000725af6b4f, and found = 00013f3f23c7
+# error as expected = 00088b2c5a83, and found = 0005dbc61326
+# error as expected = 00057b7b3b85, and found = 000323d39d43
+# error as expected = 00089e6f3bcf, and found = 0002530b2fb5
+# error as expected = 00119e66f5ec, and found = 0009db121e5c
+# error as expected = 00116c821dfa, and found = 0002b4d420e4
+# error as expected = 0002dff43615, and found = 000100234c75
+# error as expected = 00031c14765c, and found = 0001b328a594
+# error as expected = 0001d3fb9244, and found = 0004ba4873b4
+# error as expected = 000ed8545557, and found = 00035903ba17
+# error as expected = 00062654681f, and found = 0001cd68ce48
+# error as expected = 0000c8056a79, and found = 00007c254ab1
+# error as expected = 000c1a1bd614, and found = 000774d602dc
+# error as expected = 000866b87961, and found = 0005e14260eb
+# error as expected = 00011a51dfbf, and found = 0000cfcd026f
+# error as expected = 000d05b04c5a, and found = 000700c21cb0
+# error as expected = 0003841e397d, and found = 00028ebbec52
+# error as expected = 000f2709c484, and found = 000904243083
+# error as expected = 000be9d78c20, and found = 000472f35b2c
+# error as expected = 00045a6c6a7f, and found = 00071da28f6d
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(46)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 46
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:02:00 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:02:00 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:03:01 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:03:01 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:03:07 on Aug 27,2025, Elapsed time: 0:01:17
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:03:07 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 00007195ef0e
+# error as expected = 0014a340cf85, and found = 0006bc0ccf85
+# error as expected = 0013d07eb9fb, and found = 00082e22b9fb
+# error as expected = 0007f657cf62, and found = 00016f8fcf62
+# error as expected = 000ab7b22690, and found = 00017af62690
+# error as expected = 000e6e2ca077, and found = 0006d424a077
+# error as expected = 0007b783b008, and found = 0000fb2fb008
+# error as expected = 0002d0cd54d9, and found = 00010ded54d9
+# error as expected = 000bece03759, and found = 00033e583759
+# error as expected = 000b79d41ef2, and found = 0002b7401ef2
+# error as expected = 00131abacaaf, and found = 0006dcc2caaf
+# error as expected = 0002f9f23248, and found = 0001c9263248
+# error as expected = 0011132650c8, and found = 0001dc3250c8
+# error as expected = 001749db9ae2, and found = 000993d79ae2
+# error as expected = 000ced7a40a7, and found = 000476da40a7
+# error as expected = 000ca2f05c49, and found = 000375cc5c49
+# error as expected = 00103616cb4b, and found = 0001df4ecb4b
+# error as expected = 000982a81f14, and found = 0002a67c1f14
+# error as expected = 000331da8731, and found = 000060e68731
+# error as expected = 00067e27dcec, and found = 00018efbdcec
+# error as expected = 000339b15a2c, and found = 000118dd5a2c
+# error as expected = 00078f2d3187, and found = 00030d3d3187
+# error as expected = 0007f5c12269, and found = 000130a52269
+# error as expected = 000d71a0fff1, and found = 0001bf5cfff1
+# error as expected = 000cf5827c51, and found = 00035d8e7c51
+# error as expected = 000b956dabac, and found = 0000a931abac
+# error as expected = 000d01061c23, and found = 0000aaa61c23
+# error as expected = 000119b5d6d3, and found = 0000c3b1d6d3
+# error as expected = 00095e0d648c, and found = 000147d1648c
+# error as expected = 0006989544ac, and found = 00019d4944ac
+# error as expected = 000f28697c6b, and found = 00038c097c6b
+# error as expected = 00035f3ddaa8, and found = 0001486ddaa8
+# error as expected = 0006bdb67434, and found = 0000c3d67434
+# error as expected = 0003f79b226e, and found = 000157c7226e
+# error as expected = 0010f79dd6c6, and found = 0004081dd6c6
+# error as expected = 0007b8c1e1ff, and found = 0002c519e1ff
+# error as expected = 000f93e2ed9b, and found = 00023bd2ed9b
+# error as expected = 000725af6b4f, and found = 0002af776b4f
+# error as expected = 00057b7b3b85, and found = 00024c173b85
+# error as expected = 00089e6f3bcf, and found = 00035a933bcf
+# error as expected = 00119e66f5ec, and found = 00033386f5ec
+# error as expected = 00116c821dfa, and found = 000455ca1dfa
+# error as expected = 0002dff43615, and found = 000104603615
+# error as expected = 000ed8545557, and found = 0002b65c5557
+# error as expected = 00062654681f, and found = 00017410681f
+# error as expected = 000866b87961, and found = 00015cf47961
+# error as expected = 00011a51dfbf, and found = 0000eb11dfbf
+# error as expected = 000d05b04c5a, and found = 0004b1e44c5a
+# error as expected = 000f2709c484, and found = 00042ff5c484
+# test is done, found:          49 errors, and          52 correct solutions
+# ** Note: $stop    : DSP_tb.sv(47)
+#    Time: 16240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 47
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:03:17 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:03:17 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:05:19 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:05:19 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:05:21 on Aug 27,2025, Elapsed time: 0:02:14
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:05:21 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 00007195ef0e
+# error as expected = 0014a340cf85, and found = 0006bc0ccf85
+# error as expected = 0013d07eb9fb, and found = 00082e22b9fb
+# error as expected = 0007f657cf62, and found = 00016f8fcf62
+# error as expected = 000ab7b22690, and found = 00017af62690
+# error as expected = 000e6e2ca077, and found = 0006d424a077
+# error as expected = 0007b783b008, and found = 0000fb2fb008
+# error as expected = 0002d0cd54d9, and found = 00010ded54d9
+# error as expected = 000bece03759, and found = 00033e583759
+# error as expected = 000b79d41ef2, and found = 0002b7401ef2
+# error as expected = 00131abacaaf, and found = 0006dcc2caaf
+# error as expected = 0002f9f23248, and found = 0001c9263248
+# error as expected = 0011132650c8, and found = 0001dc3250c8
+# error as expected = 001749db9ae2, and found = 000993d79ae2
+# error as expected = 000ced7a40a7, and found = 000476da40a7
+# error as expected = 000ca2f05c49, and found = 000375cc5c49
+# error as expected = 00103616cb4b, and found = 0001df4ecb4b
+# error as expected = 000982a81f14, and found = 0002a67c1f14
+# error as expected = 000331da8731, and found = 000060e68731
+# error as expected = 00067e27dcec, and found = 00018efbdcec
+# error as expected = 000339b15a2c, and found = 000118dd5a2c
+# error as expected = 00078f2d3187, and found = 00030d3d3187
+# error as expected = 0007f5c12269, and found = 000130a52269
+# error as expected = 000d71a0fff1, and found = 0001bf5cfff1
+# error as expected = 000cf5827c51, and found = 00035d8e7c51
+# error as expected = 000b956dabac, and found = 0000a931abac
+# error as expected = 000d01061c23, and found = 0000aaa61c23
+# error as expected = 000119b5d6d3, and found = 0000c3b1d6d3
+# error as expected = 00095e0d648c, and found = 000147d1648c
+# error as expected = 0006989544ac, and found = 00019d4944ac
+# error as expected = 000f28697c6b, and found = 00038c097c6b
+# error as expected = 00035f3ddaa8, and found = 0001486ddaa8
+# error as expected = 0006bdb67434, and found = 0000c3d67434
+# error as expected = 0003f79b226e, and found = 000157c7226e
+# error as expected = 0010f79dd6c6, and found = 0004081dd6c6
+# error as expected = 0007b8c1e1ff, and found = 0002c519e1ff
+# error as expected = 000f93e2ed9b, and found = 00023bd2ed9b
+# error as expected = 000725af6b4f, and found = 0002af776b4f
+# error as expected = 00057b7b3b85, and found = 00024c173b85
+# error as expected = 00089e6f3bcf, and found = 00035a933bcf
+# error as expected = 00119e66f5ec, and found = 00033386f5ec
+# error as expected = 00116c821dfa, and found = 000455ca1dfa
+# error as expected = 0002dff43615, and found = 000104603615
+# error as expected = 000ed8545557, and found = 0002b65c5557
+# error as expected = 00062654681f, and found = 00017410681f
+# error as expected = 000866b87961, and found = 00015cf47961
+# error as expected = 00011a51dfbf, and found = 0000eb11dfbf
+# error as expected = 000d05b04c5a, and found = 0004b1e44c5a
+# error as expected = 000f2709c484, and found = 00042ff5c484
+# test is done, found:          49 errors, and          52 correct solutions
+# ** Note: $stop    : DSP_tb.sv(47)
+#    Time: 16240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 47
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:05:30 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:05:30 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:14:59 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:14:59 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:15:02 on Aug 27,2025, Elapsed time: 0:09:41
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:15:03 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 000061604716
+# error as expected = 00054a6509f8, and found = 00006345def8
+# error as expected = 0005598e2eb3, and found = 000714682a90
+# error as expected = 0002cc45be96, and found = 00032010e822
+# error as expected = 00027d234178, and found = 0001f90b7e8c
+# error as expected = 0014a340cf85, and found = 0008969de63a
+# error as expected = 0013d07eb9fb, and found = 0005f2467960
+# error as expected = 0002ada539aa, and found = 0006e3426f02
+# error as expected = 0007f657cf62, and found = 000248c72154
+# error as expected = 0006005568f1, and found = 0001d6c9d061
+# error as expected = 000984294309, and found = 000711b4f891
+# error as expected = 000ab7b22690, and found = 0007e91134c0
+# error as expected = 000c51bda78c, and found = 0002061c16cc
+# error as expected = 0003d80a6b0a, and found = 0004a11d0869
+# error as expected = 000e6e2ca077, and found = 0006f0d00da3
+# error as expected = 0007b783b008, and found = 0005a4091afd
+# error as expected = 00036adf1539, and found = 0001829e5d8a
+# error as expected = 000c26ec54f3, and found = 0004658964c1
+# error as expected = 0002d0cd54d9, and found = 000262117249
+# error as expected = 000bece03759, and found = 000296915d9f
+# error as expected = 000e6e179841, and found = 0004822c0c11
+# error as expected = 0009be27fa67, and found = 000e516d0769
+# error as expected = 0009a5ad6594, and found = 0007cd2fc3a7
+# error as expected = 0009f1803bac, and found = 000a264cbc84
+# error as expected = 000b79d41ef2, and found = 000733906305
+# error as expected = 00131abacaaf, and found = 00037d1f170f
+# error as expected = 000c7da341da, and found = 0007cebcb98a
+# error as expected = 0002f9f23248, and found = 0001e3a8fcab
+# error as expected = 0011132650c8, and found = 000cf4f477fd
+# error as expected = 001749db9ae2, and found = 00019fa001d8
+# error as expected = 00070c49afad, and found = 00088b8e0521
+# error as expected = 000ced7a40a7, and found = 00054b6fe50f
+# error as expected = 000b7ef73ef7, and found = 0006b9bd6f25
+# error as expected = 0003c32725c1, and found = 0009a608f2ab
+# error as expected = 000ca2f05c49, and found = 0002b217e3c2
+# error as expected = 00041dc04d49, and found = 0003d2929421
+# error as expected = 0003ca87a408, and found = 0002a9ef68c4
+# error as expected = 000889dba96e, and found = 00085ae3dfda
+# error as expected = 0000b914e0b0, and found = 0000b3a78f10
+# error as expected = 00103616cb4b, and found = 000a96dae161
+# error as expected = 0000d2cae706, and found = 00006ecaa25f
+# error as expected = 0008c5f2d410, and found = 00062af21844
+# error as expected = 000487139787, and found = 0008af505f92
+# error as expected = 000982a81f14, and found = 000448ac4a51
+# error as expected = 00014f02da5f, and found = 0000b53edc16
+# error as expected = 0002cee08548, and found = 00022f1ed6a4
+# error as expected = 000331da8731, and found = 0002b3a3fffd
+# error as expected = 00067e27dcec, and found = 00010d3e173d
+# error as expected = 000339b15a2c, and found = 0000bb9cf118
+# error as expected = 0001b8ae04cf, and found = 000174d052db
+# error as expected = 00078f2d3187, and found = 0002dddfd5a7
+# error as expected = 0007f5c12269, and found = 000321054161
+# error as expected = 00050e9218d0, and found = 00025b9e80ac
+# error as expected = 0004bdd55377, and found = 00027e5ac2e2
+# error as expected = 000d71a0fff1, and found = 000be9811337
+# error as expected = 000eddef5397, and found = 0001e3e62e54
+# error as expected = 0005a949d760, and found = 000607f1856b
+# error as expected = 000e53326099, and found = 000d6ea23e5e
+# error as expected = 000cf5827c51, and found = 000a25754afc
+# error as expected = 000b956dabac, and found = 0003afcb78a2
+# error as expected = 000387082024, and found = 0000afa1b3a4
+# error as expected = 000d01061c23, and found = 00089dec338b
+# error as expected = 000119b5d6d3, and found = 0000a78fa066
+# error as expected = 0008d41479ed, and found = 0003d9e13d4a
+# error as expected = 00095e0d648c, and found = 00085e6a88de
+# error as expected = 0006989544ac, and found = 0000b45c6be7
+# error as expected = 000f28697c6b, and found = 0003c06c018b
+# error as expected = 00087b5cdb55, and found = 000235e60fc1
+# error as expected = 00048fc5176c, and found = 0006914418c7
+# error as expected = 0005ad0b4d28, and found = 000588d133f5
+# error as expected = 00035f3ddaa8, and found = 0001ceb17b04
+# error as expected = 000f4eeb1fda, and found = 00059e3e500e
+# error as expected = 0004b53a5428, and found = 00054c05baf8
+# error as expected = 0006ee2b810d, and found = 0008540f01bc
+# error as expected = 0006bdb67434, and found = 000483a23d4c
+# error as expected = 0003f79b226e, and found = 0001193243af
+# error as expected = 0010f79dd6c6, and found = 00028981e0c6
+# error as expected = 0007b8c1e1ff, and found = 0001b1f8f869
+# error as expected = 000a6a29a426, and found = 000701d61aa6
+# error as expected = 000f93e2ed9b, and found = 0009f3d466eb
+# error as expected = 000725af6b4f, and found = 00013f3f23c7
+# error as expected = 00088b2c5a83, and found = 0005dbc61326
+# error as expected = 00057b7b3b85, and found = 000323d39d43
+# error as expected = 00089e6f3bcf, and found = 0002530b2fb5
+# error as expected = 00119e66f5ec, and found = 0009db121e5c
+# error as expected = 00116c821dfa, and found = 0002b4d420e4
+# error as expected = 0002dff43615, and found = 000100234c75
+# error as expected = 00031c14765c, and found = 0001b328a594
+# error as expected = 0001d3fb9244, and found = 0004ba4873b4
+# error as expected = 000ed8545557, and found = 00035903ba17
+# error as expected = 00062654681f, and found = 0001cd68ce48
+# error as expected = 0000c8056a79, and found = 00007c254ab1
+# error as expected = 000c1a1bd614, and found = 000774d602dc
+# error as expected = 000866b87961, and found = 0005e14260eb
+# error as expected = 00011a51dfbf, and found = 0000cfcd026f
+# error as expected = 000d05b04c5a, and found = 000700c21cb0
+# error as expected = 0003841e397d, and found = 00028ebbec52
+# error as expected = 000f2709c484, and found = 000904243083
+# error as expected = 000be9d78c20, and found = 000472f35b2c
+# error as expected = 00045a6c6a7f, and found = 00071da28f6d
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(46)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 46
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:15:12 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:15:12 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:16:13 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:16:13 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:16:17 on Aug 27,2025, Elapsed time: 0:01:14
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:16:17 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 00007195ef0e
+# error as expected = 0014a340cf85, and found = 0006bc0ccf85
+# error as expected = 0013d07eb9fb, and found = 00082e22b9fb
+# error as expected = 0007f657cf62, and found = 00016f8fcf62
+# error as expected = 000ab7b22690, and found = 00017af62690
+# error as expected = 000e6e2ca077, and found = 0006d424a077
+# error as expected = 0007b783b008, and found = 0000fb2fb008
+# error as expected = 0002d0cd54d9, and found = 00010ded54d9
+# error as expected = 000bece03759, and found = 00033e583759
+# error as expected = 000b79d41ef2, and found = 0002b7401ef2
+# error as expected = 00131abacaaf, and found = 0006dcc2caaf
+# error as expected = 0002f9f23248, and found = 0001c9263248
+# error as expected = 0011132650c8, and found = 0001dc3250c8
+# error as expected = 001749db9ae2, and found = 000993d79ae2
+# error as expected = 000ced7a40a7, and found = 000476da40a7
+# error as expected = 000ca2f05c49, and found = 000375cc5c49
+# error as expected = 00103616cb4b, and found = 0001df4ecb4b
+# error as expected = 000982a81f14, and found = 0002a67c1f14
+# error as expected = 000331da8731, and found = 000060e68731
+# error as expected = 00067e27dcec, and found = 00018efbdcec
+# error as expected = 000339b15a2c, and found = 000118dd5a2c
+# error as expected = 00078f2d3187, and found = 00030d3d3187
+# error as expected = 0007f5c12269, and found = 000130a52269
+# error as expected = 000d71a0fff1, and found = 0001bf5cfff1
+# error as expected = 000cf5827c51, and found = 00035d8e7c51
+# error as expected = 000b956dabac, and found = 0000a931abac
+# error as expected = 000d01061c23, and found = 0000aaa61c23
+# error as expected = 000119b5d6d3, and found = 0000c3b1d6d3
+# error as expected = 00095e0d648c, and found = 000147d1648c
+# error as expected = 0006989544ac, and found = 00019d4944ac
+# error as expected = 000f28697c6b, and found = 00038c097c6b
+# error as expected = 00035f3ddaa8, and found = 0001486ddaa8
+# error as expected = 0006bdb67434, and found = 0000c3d67434
+# error as expected = 0003f79b226e, and found = 000157c7226e
+# error as expected = 0010f79dd6c6, and found = 0004081dd6c6
+# error as expected = 0007b8c1e1ff, and found = 0002c519e1ff
+# error as expected = 000f93e2ed9b, and found = 00023bd2ed9b
+# error as expected = 000725af6b4f, and found = 0002af776b4f
+# error as expected = 00057b7b3b85, and found = 00024c173b85
+# error as expected = 00089e6f3bcf, and found = 00035a933bcf
+# error as expected = 00119e66f5ec, and found = 00033386f5ec
+# error as expected = 00116c821dfa, and found = 000455ca1dfa
+# error as expected = 0002dff43615, and found = 000104603615
+# error as expected = 000ed8545557, and found = 0002b65c5557
+# error as expected = 00062654681f, and found = 00017410681f
+# error as expected = 000866b87961, and found = 00015cf47961
+# error as expected = 00011a51dfbf, and found = 0000eb11dfbf
+# error as expected = 000d05b04c5a, and found = 0004b1e44c5a
+# error as expected = 000f2709c484, and found = 00042ff5c484
+# test is done, found:          49 errors, and          52 correct solutions
+# ** Note: $stop    : DSP_tb.sv(47)
+#    Time: 10240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 47
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:16:27 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:16:27 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:19:18 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:19:19 on Aug 27,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:19:21 on Aug 27,2025, Elapsed time: 0:03:04
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:19:21 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 00007195ef0e
+# error as expected = 0014a340cf85, and found = 0006bc0ccf85
+# error as expected = 0013d07eb9fb, and found = 00082e22b9fb
+# error as expected = 0007f657cf62, and found = 00016f8fcf62
+# error as expected = 000ab7b22690, and found = 00017af62690
+# error as expected = 000e6e2ca077, and found = 0006d424a077
+# error as expected = 0007b783b008, and found = 0000fb2fb008
+# error as expected = 0002d0cd54d9, and found = 00010ded54d9
+# error as expected = 000bece03759, and found = 00033e583759
+# error as expected = 000b79d41ef2, and found = 0002b7401ef2
+# error as expected = 00131abacaaf, and found = 0006dcc2caaf
+# error as expected = 0002f9f23248, and found = 0001c9263248
+# error as expected = 0011132650c8, and found = 0001dc3250c8
+# error as expected = 001749db9ae2, and found = 000993d79ae2
+# error as expected = 000ced7a40a7, and found = 000476da40a7
+# error as expected = 000ca2f05c49, and found = 000375cc5c49
+# error as expected = 00103616cb4b, and found = 0001df4ecb4b
+# error as expected = 000982a81f14, and found = 0002a67c1f14
+# error as expected = 000331da8731, and found = 000060e68731
+# error as expected = 00067e27dcec, and found = 00018efbdcec
+# error as expected = 000339b15a2c, and found = 000118dd5a2c
+# error as expected = 00078f2d3187, and found = 00030d3d3187
+# error as expected = 0007f5c12269, and found = 000130a52269
+# error as expected = 000d71a0fff1, and found = 0001bf5cfff1
+# error as expected = 000cf5827c51, and found = 00035d8e7c51
+# error as expected = 000b956dabac, and found = 0000a931abac
+# error as expected = 000d01061c23, and found = 0000aaa61c23
+# error as expected = 000119b5d6d3, and found = 0000c3b1d6d3
+# error as expected = 00095e0d648c, and found = 000147d1648c
+# error as expected = 0006989544ac, and found = 00019d4944ac
+# error as expected = 000f28697c6b, and found = 00038c097c6b
+# error as expected = 00035f3ddaa8, and found = 0001486ddaa8
+# error as expected = 0006bdb67434, and found = 0000c3d67434
+# error as expected = 0003f79b226e, and found = 000157c7226e
+# error as expected = 0010f79dd6c6, and found = 0004081dd6c6
+# error as expected = 0007b8c1e1ff, and found = 0002c519e1ff
+# error as expected = 000f93e2ed9b, and found = 00023bd2ed9b
+# error as expected = 000725af6b4f, and found = 0002af776b4f
+# error as expected = 00057b7b3b85, and found = 00024c173b85
+# error as expected = 00089e6f3bcf, and found = 00035a933bcf
+# error as expected = 00119e66f5ec, and found = 00033386f5ec
+# error as expected = 00116c821dfa, and found = 000455ca1dfa
+# error as expected = 0002dff43615, and found = 000104603615
+# error as expected = 000ed8545557, and found = 0002b65c5557
+# error as expected = 00062654681f, and found = 00017410681f
+# error as expected = 000866b87961, and found = 00015cf47961
+# error as expected = 00011a51dfbf, and found = 0000eb11dfbf
+# error as expected = 000d05b04c5a, and found = 0004b1e44c5a
+# error as expected = 000f2709c484, and found = 00042ff5c484
+# test is done, found:          49 errors, and          52 correct solutions
+# ** Note: $stop    : DSP_tb.sv(47)
+#    Time: 12240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 47
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:19:31 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:19:31 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:26:23 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:26:23 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:26:25 on Aug 27,2025, Elapsed time: 0:07:04
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:26:25 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 00007195ef0e
+# error as expected = 0014a340cf85, and found = 0006bc0ccf85
+# error as expected = 0013d07eb9fb, and found = 00082e22b9fb
+# error as expected = 0007f657cf62, and found = 00016f8fcf62
+# error as expected = 000ab7b22690, and found = 00017af62690
+# error as expected = 000e6e2ca077, and found = 0006d424a077
+# error as expected = 0007b783b008, and found = 0000fb2fb008
+# error as expected = 0002d0cd54d9, and found = 00010ded54d9
+# error as expected = 000bece03759, and found = 00033e583759
+# error as expected = 000b79d41ef2, and found = 0002b7401ef2
+# error as expected = 00131abacaaf, and found = 0006dcc2caaf
+# error as expected = 0002f9f23248, and found = 0001c9263248
+# error as expected = 0011132650c8, and found = 0001dc3250c8
+# error as expected = 001749db9ae2, and found = 000993d79ae2
+# error as expected = 000ced7a40a7, and found = 000476da40a7
+# error as expected = 000ca2f05c49, and found = 000375cc5c49
+# error as expected = 00103616cb4b, and found = 0001df4ecb4b
+# error as expected = 000982a81f14, and found = 0002a67c1f14
+# error as expected = 000331da8731, and found = 000060e68731
+# error as expected = 00067e27dcec, and found = 00018efbdcec
+# error as expected = 000339b15a2c, and found = 000118dd5a2c
+# error as expected = 00078f2d3187, and found = 00030d3d3187
+# error as expected = 0007f5c12269, and found = 000130a52269
+# error as expected = 000d71a0fff1, and found = 0001bf5cfff1
+# error as expected = 000cf5827c51, and found = 00035d8e7c51
+# error as expected = 000b956dabac, and found = 0000a931abac
+# error as expected = 000d01061c23, and found = 0000aaa61c23
+# error as expected = 000119b5d6d3, and found = 0000c3b1d6d3
+# error as expected = 00095e0d648c, and found = 000147d1648c
+# error as expected = 0006989544ac, and found = 00019d4944ac
+# error as expected = 000f28697c6b, and found = 00038c097c6b
+# error as expected = 00035f3ddaa8, and found = 0001486ddaa8
+# error as expected = 0006bdb67434, and found = 0000c3d67434
+# error as expected = 0003f79b226e, and found = 000157c7226e
+# error as expected = 0010f79dd6c6, and found = 0004081dd6c6
+# error as expected = 0007b8c1e1ff, and found = 0002c519e1ff
+# error as expected = 000f93e2ed9b, and found = 00023bd2ed9b
+# error as expected = 000725af6b4f, and found = 0002af776b4f
+# error as expected = 00057b7b3b85, and found = 00024c173b85
+# error as expected = 00089e6f3bcf, and found = 00035a933bcf
+# error as expected = 00119e66f5ec, and found = 00033386f5ec
+# error as expected = 00116c821dfa, and found = 000455ca1dfa
+# error as expected = 0002dff43615, and found = 000104603615
+# error as expected = 000ed8545557, and found = 0002b65c5557
+# error as expected = 00062654681f, and found = 00017410681f
+# error as expected = 000866b87961, and found = 00015cf47961
+# error as expected = 00011a51dfbf, and found = 0000eb11dfbf
+# error as expected = 000d05b04c5a, and found = 0004b1e44c5a
+# error as expected = 000f2709c484, and found = 00042ff5c484
+# test is done, found:          49 errors, and          52 correct solutions
+# ** Note: $stop    : DSP_tb.sv(47)
+#    Time: 12240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 47
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:26:38 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:26:38 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:28:58 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:28:58 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:29:00 on Aug 27,2025, Elapsed time: 0:02:35
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:29:00 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000c6935ef0e, and found = 000061604716
+# error as expected = 00054a6509f8, and found = 00082f45def8
+# error as expected = 0005598e2eb3, and found = 000714682a90
+# error as expected = 0002cc45be96, and found = 00032010e822
+# error as expected = 00027d234178, and found = 0001f90b7e8c
+# error as expected = 0014a340cf85, and found = 0008969de63a
+# error as expected = 0013d07eb9fb, and found = 001194a27960
+# error as expected = 0002ada539aa, and found = 0010e7f26f02
+# error as expected = 0007f657cf62, and found = 000248c72154
+# error as expected = 0006005568f1, and found = 000ac38dd061
+# error as expected = 000984294309, and found = 000711b4f891
+# error as expected = 000ab7b22690, and found = 0007e91134c0
+# error as expected = 000c51bda78c, and found = 000dba6016cc
+# error as expected = 0003d80a6b0a, and found = 0004a11d0869
+# error as expected = 000e6e2ca077, and found = 0006f0d00da3
+# error as expected = 0007b783b008, and found = 000c605d1afd
+# error as expected = 00036adf1539, and found = 000b77825d8a
+# error as expected = 000c26ec54f3, and found = 0004658964c1
+# error as expected = 0002d0cd54d9, and found = 000262117249
+# error as expected = 000bece03759, and found = 000b45195d9f
+# error as expected = 000e6e179841, and found = 0012c30c0c11
+# error as expected = 0009be27fa67, and found = 000e516d0769
+# error as expected = 0009a5ad6594, and found = 0007cd2fc3a7
+# error as expected = 0009f1803bac, and found = 000a264cbc84
+# error as expected = 000b79d41ef2, and found = 000733906305
+# error as expected = 00131abacaaf, and found = 000fbb17170f
+# error as expected = 000c7da341da, and found = 00152b1cb98a
+# error as expected = 0002f9f23248, and found = 0001e3a8fcab
+# error as expected = 0011132650c8, and found = 001c2be877fd
+# error as expected = 001749db9ae2, and found = 000f55a401d8
+# error as expected = 00070c49afad, and found = 001431de0521
+# error as expected = 000ced7a40a7, and found = 00054b6fe50f
+# error as expected = 000b7ef73ef7, and found = 0014d6f16f25
+# error as expected = 0003c32725c1, and found = 0009a608f2ab
+# error as expected = 000ca2f05c49, and found = 0002b217e3c2
+# error as expected = 00041dc04d49, and found = 000d4d9e9421
+# error as expected = 0003ca87a408, and found = 0002a9ef68c4
+# error as expected = 000889dba96e, and found = 00085ae3dfda
+# error as expected = 0000b914e0b0, and found = 0000b3a78f10
+# error as expected = 00103616cb4b, and found = 000a96dae161
+# error as expected = 0000d2cae706, and found = 00012ad6a25f
+# error as expected = 0008c5f2d410, and found = 00062af21844
+# error as expected = 000487139787, and found = 0008af505f92
+# error as expected = 000982a81f14, and found = 000448ac4a51
+# error as expected = 00014f02da5f, and found = 00028b52dc16
+# error as expected = 0002cee08548, and found = 00022f1ed6a4
+# error as expected = 000331da8731, and found = 0002b3a3fffd
+# error as expected = 00067e27dcec, and found = 0005fc6a173d
+# error as expected = 000339b15a2c, and found = 0002dc70f118
+# error as expected = 0001b8ae04cf, and found = 00044d4852db
+# error as expected = 00078f2d3187, and found = 0002dddfd5a7
+# error as expected = 0007f5c12269, and found = 0009e6214161
+# error as expected = 00050e9218d0, and found = 000b949680ac
+# error as expected = 0004bdd55377, and found = 00027e5ac2e2
+# error as expected = 000d71a0fff1, and found = 000be9811337
+# error as expected = 000eddef5397, and found = 001053aa2e54
+# error as expected = 0005a949d760, and found = 000607f1856b
+# error as expected = 000e53326099, and found = 000d6ea23e5e
+# error as expected = 000cf5827c51, and found = 000a25754afc
+# error as expected = 000b956dabac, and found = 000e9c0778a2
+# error as expected = 000387082024, and found = 00050b21b3a4
+# error as expected = 000d01061c23, and found = 00089dec338b
+# error as expected = 000119b5d6d3, and found = 0000fd93a066
+# error as expected = 0008d41479ed, and found = 000c4fed3d4a
+# error as expected = 00095e0d648c, and found = 00085e6a88de
+# error as expected = 0006989544ac, and found = 0005afa86be7
+# error as expected = 000f28697c6b, and found = 000f5ccc018b
+# error as expected = 00087b5cdb55, and found = 000c0fb60fc1
+# error as expected = 00048fc5176c, and found = 0006914418c7
+# error as expected = 0005ad0b4d28, and found = 000588d133f5
+# error as expected = 00035f3ddaa8, and found = 0001ceb17b04
+# error as expected = 000f4eeb1fda, and found = 0015418e500e
+# error as expected = 0004b53a5428, and found = 00054c05baf8
+# error as expected = 0006ee2b810d, and found = 0008540f01bc
+# error as expected = 0006bdb67434, and found = 000483a23d4c
+# error as expected = 0003f79b226e, and found = 0003b90643af
+# error as expected = 0010f79dd6c6, and found = 000f7901e0c6
+# error as expected = 0007b8c1e1ff, and found = 0006a5a0f869
+# error as expected = 000a6a29a426, and found = 001593d61aa6
+# error as expected = 000f93e2ed9b, and found = 0009f3d466eb
+# error as expected = 000725af6b4f, and found = 0005b57723c7
+# error as expected = 00088b2c5a83, and found = 001167d21326
+# error as expected = 00057b7b3b85, and found = 000323d39d43
+# error as expected = 00089e6f3bcf, and found = 000796e72fb5
+# error as expected = 00119e66f5ec, and found = 001845f21e5c
+# error as expected = 00116c821dfa, and found = 000fcb8c20e4
+# error as expected = 0002dff43615, and found = 0002dbb74c75
+# error as expected = 00031c14765c, and found = 0005780ca594
+# error as expected = 0001d3fb9244, and found = 0004ba4873b4
+# error as expected = 000ed8545557, and found = 00035903ba17
+# error as expected = 00062654681f, and found = 00067facce48
+# error as expected = 0000c8056a79, and found = 000141554ab1
+# error as expected = 000c1a1bd614, and found = 000774d602dc
+# error as expected = 000866b87961, and found = 0005e14260eb
+# error as expected = 00011a51dfbf, and found = 0000ff0d026f
+# error as expected = 000d05b04c5a, and found = 000f548e1cb0
+# error as expected = 0003841e397d, and found = 0005f5c7ec52
+# error as expected = 000f2709c484, and found = 000904243083
+# error as expected = 000be9d78c20, and found = 00105e235b2c
+# error as expected = 00045a6c6a7f, and found = 00071da28f6d
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(46)
+#    Time: 8240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 46
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:29:10 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:29:10 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:29:40 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:29:40 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:29:42 on Aug 27,2025, Elapsed time: 0:00:42
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:29:42 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# test is done, found:           0 errors, and         101 correct solutions
+# ** Note: $stop    : DSP_tb.sv(46)
+#    Time: 10240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 46
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:29:52 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:29:52 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:32:39 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:32:39 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:32:41 on Aug 27,2025, Elapsed time: 0:02:59
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:32:41 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 000a7a524d89
+# error as expected = 00023e58ffe3, and found = 001643b12243
+# error as expected = 0016828b2e4a, and found = 0002340b0dcf
+# error as expected = 000a3fc2327c, and found = 0016890ba057
+# error as expected = 000253588b2c, and found = 0009f4ea11e6
+# error as expected = 0016070706e6, and found = 0001d6efa433
+# error as expected = 00033eb93e2a, and found = 0016aa8fea2d
+# error as expected = 00015fa65bd1, and found = 00026ffd308d
+# error as expected = 00108e8e7ac3, and found = 00015a016dc6
+# error as expected = 000b2fd63db8, and found = 00111efb79e4
+# error as expected = 000baa6b982e, and found = 000b97bab287
+# error as expected = 0003ee60e619, and found = 000b6d23cdb4
+# error as expected = 00040d0a7c92, and found = 0004158bec67
+# error as expected = 0007364015df, and found = 00032f961cd7
+# error as expected = 0009d7e41868, and found = 00074e34dc0f
+# error as expected = 0008c0646115, and found = 000ab2f1541e
+# error as expected = 000b40de5e75, and found = 0008972c1ac3
+# error as expected = 0004bb7e4c07, and found = 000ac1015f75
+# error as expected = 0014226d03ec, and found = 0004906827b1
+# error as expected = 000f62fb8ab1, and found = 0014c8e00139
+# error as expected = 000544f25a41, and found = 000ed35cb592
+# error as expected = 0002b353594b, and found = 0005c0558137
+# error as expected = 000bc5157e9a, and found = 0002bf470763
+# error as expected = 0008f854b020, and found = 000b222efd54
+# error as expected = 0009ba61063e, and found = 00091f7c0e6f
+# error as expected = 0008f0175cbd, and found = 000a2cdd1123
+# error as expected = 0005b173ccb8, and found = 000866599ba9
+# error as expected = 0003fce52d99, and found = 0005f4a4913f
+# error as expected = 0018b3eeccfc, and found = 0003f72f7f8d
+# error as expected = 000d733abc38, and found = 0019038c799b
+# error as expected = 000094229b2b, and found = 000d8c40506a
+# error as expected = 000649c6bfe9, and found = 00003d0b607d
+# error as expected = 0008d1bfc9f7, and found = 0005fec0c353
+# error as expected = 0017bd291619, and found = 00095ab7db09
+# error as expected = 00041d975474, and found = 00170296baa4
+# error as expected = 0003e6ae0cf7, and found = 00050808e049
+# error as expected = 000d0afa6980, and found = 0003d51482d4
+# error as expected = 000273c4ddc5, and found = 000d2bb59dc1
+# error as expected = 00045cdece6c, and found = 00020c6f54f6
+# error as expected = 0001c175e48e, and found = 0003ccd9d94c
+# error as expected = 000c176e6d0f, and found = 0001cb3590a2
+# error as expected = 0000645c26b8, and found = 000cbc858459
+# error as expected = 000559855d3a, and found = 0000604832b0
+# error as expected = 0008a4e33c1e, and found = 0005073aaa95
+# error as expected = 000a7c6a664a, and found = 0008db18da8b
+# error as expected = 000af2ffcf8a, and found = 000aaca61eaa
+# error as expected = 0006e0136427, and found = 000a97622ed3
+# error as expected = 000231aa690b, and found = 000703e3b66f
+# error as expected = 000f2d8ca893, and found = 0002a0a2b9e9
+# error as expected = 0007eced3706, and found = 000e95e5c363
+# error as expected = 0000d2f8880b, and found = 0008002aa92d
+# error as expected = 0005474fa2e7, and found = 000131749ec8
+# error as expected = 000f1c87d97f, and found = 0004c28765dd
+# error as expected = 0008756a34f0, and found = 000f9c27187e
+# error as expected = 000f8dd9694d, and found = 00088b177b1c
+# error as expected = 0004865420a1, and found = 000f83c20139
+# error as expected = 000e255bb606, and found = 00047478167d
+# error as expected = 001797043482, and found = 000e5999d86e
+# error as expected = 0004cb3143f6, and found = 00175be60c0c
+# error as expected = 0007f663eb07, and found = 000459771f13
+# error as expected = 00049c5961cb, and found = 00081d50d355
+# error as expected = 00027e975fcf, and found = 00046cbf276b
+# error as expected = 000bb030339b, and found = 000304a28adb
+# error as expected = 0002625e35a3, and found = 000b87f4114b
+# error as expected = 0006d7108c42, and found = 0002b320d444
+# error as expected = 000b3b549cd2, and found = 00060156b297
+# error as expected = 00039ddf7b26, and found = 000b45addae7
+# error as expected = 000de6c409ab, and found = 00042c721c43
+# error as expected = 000fade6fc43, and found = 000d49991871
+# error as expected = 0008c865de54, and found = 001051f6478b
+# error as expected = 000528fb1542, and found = 00081761eef2
+# error as expected = 00028d0ba4d4, and found = 0005a3dd3a37
+# error as expected = 000b024e87e9, and found = 0002ad5fe715
+# error as expected = 000771d72661, and found = 000b2e3fb641
+# error as expected = 0008dc6ecc67, and found = 00070efac99b
+# error as expected = 000d134af955, and found = 00094d513549
+# error as expected = 0002555c6ac9, and found = 000d2bbb2f86
+# error as expected = 0004518ab1e0, and found = 000191783941
+# error as expected = 000d7f99e21e, and found = 0004db8aaaf4
+# error as expected = 00064f1943f8, and found = 000cd05d4ac0
+# error as expected = 000869e21311, and found = 0006f5722d44
+# error as expected = 00035ad14bca, and found = 000844a146c7
+# error as expected = 000121f9150b, and found = 0003519255b7
+# error as expected = 0008d46729e4, and found = 000128ae4319
+# error as expected = 000c0e9975d5, and found = 0008c5a585c6
+# error as expected = 00063a7b390f, and found = 000ba8a4cb09
+# error as expected = 00065a097bd1, and found = 00064b121530
+# error as expected = 000a84b4fbf2, and found = 0006e4f12ce7
+# error as expected = 0003b11f74f9, and found = 000a71058bcb
+# error as expected = 000ab5adb0e3, and found = 0003494fae29
+# error as expected = 0008b7a481d9, and found = 000b065f2185
+# error as expected = 000385712968, and found = 0008992f739c
+# error as expected = 000d0a0d2141, and found = 0003dc30ac15
+# error as expected = 000666b302e4, and found = 000c896afc40
+# error as expected = 000e5ac61f50, and found = 0006e2f3c7dc
+# error as expected = 000aba7afc8e, and found = 000e75951586
+# error as expected = 000858fc823c, and found = 000a76363206
+# error as expected = 0009088dea54, and found = 0007dec0bf47
+# error as expected = 00010190a986, and found = 0009ad02c19d
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(44)
+#    Time: 8230 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 44
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:32:51 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:32:51 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:34:41 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:34:41 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:34:43 on Aug 27,2025, Elapsed time: 0:02:02
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:34:43 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 000a7a524d89
+# error as expected = 00023e58ffe3, and found = 001643b12243
+# error as expected = 0016828b2e4a, and found = 0002340b0dcf
+# error as expected = 000a3fc2327c, and found = 0016890ba057
+# error as expected = 000253588b2c, and found = 0009f4ea11e6
+# error as expected = 0016070706e6, and found = 0001d6efa433
+# error as expected = 00033eb93e2a, and found = 0016aa8fea2d
+# error as expected = 00015fa65bd1, and found = 00026ffd308d
+# error as expected = 00108e8e7ac3, and found = 00015a016dc6
+# error as expected = 000b2fd63db8, and found = 00111efb79e4
+# error as expected = 000baa6b982e, and found = 000b97bab287
+# error as expected = 0003ee60e619, and found = 000b6d23cdb4
+# error as expected = 00040d0a7c92, and found = 0004158bec67
+# error as expected = 0007364015df, and found = 00032f961cd7
+# error as expected = 0009d7e41868, and found = 00074e34dc0f
+# error as expected = 0008c0646115, and found = 000ab2f1541e
+# error as expected = 000b40de5e75, and found = 0008972c1ac3
+# error as expected = 0004bb7e4c07, and found = 000ac1015f75
+# error as expected = 0014226d03ec, and found = 0004906827b1
+# error as expected = 000f62fb8ab1, and found = 0014c8e00139
+# error as expected = 000544f25a41, and found = 000ed35cb592
+# error as expected = 0002b353594b, and found = 0005c0558137
+# error as expected = 000bc5157e9a, and found = 0002bf470763
+# error as expected = 0008f854b020, and found = 000b222efd54
+# error as expected = 0009ba61063e, and found = 00091f7c0e6f
+# error as expected = 0008f0175cbd, and found = 000a2cdd1123
+# error as expected = 0005b173ccb8, and found = 000866599ba9
+# error as expected = 0003fce52d99, and found = 0005f4a4913f
+# error as expected = 0018b3eeccfc, and found = 0003f72f7f8d
+# error as expected = 000d733abc38, and found = 0019038c799b
+# error as expected = 000094229b2b, and found = 000d8c40506a
+# error as expected = 000649c6bfe9, and found = 00003d0b607d
+# error as expected = 0008d1bfc9f7, and found = 0005fec0c353
+# error as expected = 0017bd291619, and found = 00095ab7db09
+# error as expected = 00041d975474, and found = 00170296baa4
+# error as expected = 0003e6ae0cf7, and found = 00050808e049
+# error as expected = 000d0afa6980, and found = 0003d51482d4
+# error as expected = 000273c4ddc5, and found = 000d2bb59dc1
+# error as expected = 00045cdece6c, and found = 00020c6f54f6
+# error as expected = 0001c175e48e, and found = 0003ccd9d94c
+# error as expected = 000c176e6d0f, and found = 0001cb3590a2
+# error as expected = 0000645c26b8, and found = 000cbc858459
+# error as expected = 000559855d3a, and found = 0000604832b0
+# error as expected = 0008a4e33c1e, and found = 0005073aaa95
+# error as expected = 000a7c6a664a, and found = 0008db18da8b
+# error as expected = 000af2ffcf8a, and found = 000aaca61eaa
+# error as expected = 0006e0136427, and found = 000a97622ed3
+# error as expected = 000231aa690b, and found = 000703e3b66f
+# error as expected = 000f2d8ca893, and found = 0002a0a2b9e9
+# error as expected = 0007eced3706, and found = 000e95e5c363
+# error as expected = 0000d2f8880b, and found = 0008002aa92d
+# error as expected = 0005474fa2e7, and found = 000131749ec8
+# error as expected = 000f1c87d97f, and found = 0004c28765dd
+# error as expected = 0008756a34f0, and found = 000f9c27187e
+# error as expected = 000f8dd9694d, and found = 00088b177b1c
+# error as expected = 0004865420a1, and found = 000f83c20139
+# error as expected = 000e255bb606, and found = 00047478167d
+# error as expected = 001797043482, and found = 000e5999d86e
+# error as expected = 0004cb3143f6, and found = 00175be60c0c
+# error as expected = 0007f663eb07, and found = 000459771f13
+# error as expected = 00049c5961cb, and found = 00081d50d355
+# error as expected = 00027e975fcf, and found = 00046cbf276b
+# error as expected = 000bb030339b, and found = 000304a28adb
+# error as expected = 0002625e35a3, and found = 000b87f4114b
+# error as expected = 0006d7108c42, and found = 0002b320d444
+# error as expected = 000b3b549cd2, and found = 00060156b297
+# error as expected = 00039ddf7b26, and found = 000b45addae7
+# error as expected = 000de6c409ab, and found = 00042c721c43
+# error as expected = 000fade6fc43, and found = 000d49991871
+# error as expected = 0008c865de54, and found = 001051f6478b
+# error as expected = 000528fb1542, and found = 00081761eef2
+# error as expected = 00028d0ba4d4, and found = 0005a3dd3a37
+# error as expected = 000b024e87e9, and found = 0002ad5fe715
+# error as expected = 000771d72661, and found = 000b2e3fb641
+# error as expected = 0008dc6ecc67, and found = 00070efac99b
+# error as expected = 000d134af955, and found = 00094d513549
+# error as expected = 0002555c6ac9, and found = 000d2bbb2f86
+# error as expected = 0004518ab1e0, and found = 000191783941
+# error as expected = 000d7f99e21e, and found = 0004db8aaaf4
+# error as expected = 00064f1943f8, and found = 000cd05d4ac0
+# error as expected = 000869e21311, and found = 0006f5722d44
+# error as expected = 00035ad14bca, and found = 000844a146c7
+# error as expected = 000121f9150b, and found = 0003519255b7
+# error as expected = 0008d46729e4, and found = 000128ae4319
+# error as expected = 000c0e9975d5, and found = 0008c5a585c6
+# error as expected = 00063a7b390f, and found = 000ba8a4cb09
+# error as expected = 00065a097bd1, and found = 00064b121530
+# error as expected = 000a84b4fbf2, and found = 0006e4f12ce7
+# error as expected = 0003b11f74f9, and found = 000a71058bcb
+# error as expected = 000ab5adb0e3, and found = 0003494fae29
+# error as expected = 0008b7a481d9, and found = 000b065f2185
+# error as expected = 000385712968, and found = 0008992f739c
+# error as expected = 000d0a0d2141, and found = 0003dc30ac15
+# error as expected = 000666b302e4, and found = 000c896afc40
+# error as expected = 000e5ac61f50, and found = 0006e2f3c7dc
+# error as expected = 000aba7afc8e, and found = 000e75951586
+# error as expected = 000858fc823c, and found = 000a76363206
+# error as expected = 0009088dea54, and found = 0007dec0bf47
+# error as expected = 00010190a986, and found = 0009ad02c19d
+# test is done, found:         100 errors, and           1 correct solutions
+# ** Note: $stop    : DSP_tb.sv(45)
+#    Time: 8230 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 45
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:34:53 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:34:53 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:36:02 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:36:02 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:36:04 on Aug 27,2025, Elapsed time: 0:01:21
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:36:04 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# test is done, found:           0 errors, and         101 correct solutions
+# ** Note: $stop    : DSP_tb.sv(45)
+#    Time: 10240 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 45
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:36:14 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:36:14 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:40:31 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:40:31 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:40:34 on Aug 27,2025, Elapsed time: 0:04:30
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:40:34 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000000000000, and found = xxxxxxxxxxxx
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 001b20f5da15
+# error as expected = 00023e58ffe3, and found = 0002699ce67b
+# error as expected = 0016828b2e4a, and found = 00126e2f0aff
+# error as expected = 000a3fc2327c, and found = 001241acdc44
+# error as expected = 000253588b2c, and found = 0001d5f83fa4
+# error as expected = 0016070706e6, and found = 000ea253143d
+# error as expected = 00033eb93e2a, and found = 00154424bb2a
+# error as expected = 00015fa65bd1, and found = ffffc0db4acb
+# error as expected = 00108e8e7ac3, and found = 001cb55fdca4
+# error as expected = 000b2fd63db8, and found = 0011529577fa
+# error as expected = 000baa6b982e, and found = 00091fa0892c
+# error as expected = 0003ee60e619, and found = 0002cf9184be
+# error as expected = 00040d0a7c92, and found = 0005f4256cd1
+# error as expected = 0007364015df, and found = 000308bb877b
+# error as expected = 0009d7e41868, and found = 0010c77892c2
+# error as expected = 0008c0646115, and found = 000ef75a915f
+# error as expected = 000b40de5e75, and found = 000827899ebb
+# error as expected = 0004bb7e4c07, and found = 0005d2abddc7
+# error as expected = 0014226d03ec, and found = 000abcc2900a
+# error as expected = 000f62fb8ab1, and found = 000f552c5455
+# error as expected = 000544f25a41, and found = 000428eeacf1
+# error as expected = 0002b353594b, and found = 000614be2ec7
+# error as expected = 000bc5157e9a, and found = 0007b21077ae
+# error as expected = 0008f854b020, and found = 000a306300e8
+# error as expected = 0009ba61063e, and found = 00054cc59d16
+# error as expected = 0008f0175cbd, and found = 000bb47f88a7
+# error as expected = 0005b173ccb8, and found = 0008b3a4f346
+# error as expected = 0003fce52d99, and found = 00038b9f8d37
+# error as expected = 0018b3eeccfc, and found = 000f361739c7
+# error as expected = 000d733abc38, and found = 00134799e473
+# error as expected = 000094229b2b, and found = 000090a0ae1b
+# error as expected = 000649c6bfe9, and found = 000824bad31d
+# error as expected = 0008d1bfc9f7, and found = 000aabfed8a5
+# error as expected = 0017bd291619, and found = 000bd744fc09
+# error as expected = 00041d975474, and found = 00043ac9dec4
+# error as expected = 0003e6ae0cf7, and found = 00157018aabd
+# error as expected = 000d0afa6980, and found = 000246758f72
+# error as expected = 000273c4ddc5, and found = 00155ece43f1
+# error as expected = 00045cdece6c, and found = 0001cfcc3fcc
+# error as expected = 0001c175e48e, and found = 000162b717bb
+# error as expected = 000c176e6d0f, and found = 00066c07323e
+# error as expected = 0000645c26b8, and found = 000051b0606c
+# error as expected = 000559855d3a, and found = 0005d28fb315
+# error as expected = 0008a4e33c1e, and found = 000a21f3e97d
+# error as expected = 000a7c6a664a, and found = 000e0a662f9c
+# error as expected = 000af2ffcf8a, and found = 0005295c3f24
+# error as expected = 0006e0136427, and found = 0012502d1e27
+# error as expected = 000231aa690b, and found = 00026fab231f
+# error as expected = 000f2d8ca893, and found = 00090d2c6701
+# error as expected = 0007eced3706, and found = 000a590c0a12
+# error as expected = 0000d2f8880b, and found = 0007d11b11ff
+# error as expected = 0005474fa2e7, and found = 00009d60a7bf
+# error as expected = 000f1c87d97f, and found = 001657a03b9d
+# error as expected = 0008756a34f0, and found = 0008ff706a3e
+# error as expected = 000f8dd9694d, and found = 000e7ed5f4e7
+# error as expected = 0004865420a1, and found = 00039db7383f
+# error as expected = 000e255bb606, and found = 000e705a9156
+# error as expected = 001797043482, and found = 001143711b0d
+# error as expected = 0004cb3143f6, and found = 0008550196f4
+# error as expected = 0007f663eb07, and found = 000f1d92b4ab
+# error as expected = 00049c5961cb, and found = 000745d4dddc
+# error as expected = 00027e975fcf, and found = 0000ff565947
+# error as expected = 000bb030339b, and found = 0006138ad09b
+# error as expected = 0002625e35a3, and found = 00055ba4394b
+# error as expected = 0006d7108c42, and found = 0002ee0ca3ee
+# error as expected = 000b3b549cd2, and found = 000d9d8e6b76
+# error as expected = 00039ddf7b26, and found = 000509f9be2e
+# error as expected = 000de6c409ab, and found = 000c48023f0f
+# error as expected = 000fade6fc43, and found = 000a2bebd9b1
+# error as expected = 0008c865de54, and found = 000d40cc873e
+# error as expected = 000528fb1542, and found = 0005aaa6ce24
+# error as expected = 00028d0ba4d4, and found = 0004d294e2cc
+# error as expected = 000b024e87e9, and found = 00058c672fc5
+# error as expected = 000771d72661, and found = 000e6b62a337
+# error as expected = 0008dc6ecc67, and found = 00046ef99157
+# error as expected = 000d134af955, and found = 000ad02dc829
+# error as expected = 0002555c6ac9, and found = 00027eaa16a6
+# error as expected = 0004518ab1e0, and found = 0004d235ef3f
+# error as expected = 000d7f99e21e, and found = 000905152b16
+# error as expected = 00064f1943f8, and found = 000a647133f0
+# error as expected = 000869e21311, and found = 000d5d496c02
+# error as expected = 00035ad14bca, and found = 0006745eb85a
+# error as expected = 000121f9150b, and found = 000053c1c20d
+# error as expected = 0008d46729e4, and found = 0009f90fb869
+# error as expected = 000c0e9975d5, and found = 0007975b7622
+# error as expected = 00063a7b390f, and found = 0011063f8c83
+# error as expected = 00065a097bd1, and found = 000a3455dffd
+# error as expected = 000a84b4fbf2, and found = 00042c57d5d2
+# error as expected = 0003b11f74f9, and found = 000dd4d188cf
+# error as expected = 000ab5adb0e3, and found = 00045b361d2f
+# error as expected = 0008b7a481d9, and found = 000a4e8304c1
+# error as expected = 000385712968, and found = 0003d6a9a430
+# error as expected = 000d0a0d2141, and found = 0004e0f98531
+# error as expected = 000666b302e4, and found = 000b70cffeb4
+# error as expected = 000e5ac61f50, and found = 0009d812b6be
+# error as expected = 000aba7afc8e, and found = 001006c40b6a
+# error as expected = 000858fc823c, and found = 0006da47d194
+# error as expected = 0009088dea54, and found = 000e09250efc
+# error as expected = 00010190a986, and found = 0000c5d8ddaa
+# test is done, found:         101 errors, and           0 correct solutions
+# ** Note: $stop    : DSP_tb.sv(43)
+#    Time: 10160 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 43
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:40:44 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:40:44 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:43:58 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:43:58 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:44:02 on Aug 27,2025, Elapsed time: 0:03:28
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:44:02 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000000000000, and found = xxxxxxxxxxxx
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 001b20f5da15
+# error as expected = 00023e58ffe3, and found = 0002699ce67b
+# error as expected = 0016828b2e4a, and found = 00126e2f0aff
+# error as expected = 000a3fc2327c, and found = 001241acdc44
+# error as expected = 000253588b2c, and found = 0001d5f83fa4
+# error as expected = 0016070706e6, and found = 000ea253143d
+# error as expected = 00033eb93e2a, and found = 00154424bb2a
+# error as expected = 00015fa65bd1, and found = ffffc0db4acb
+# error as expected = 00108e8e7ac3, and found = 001cb55fdca4
+# error as expected = 000b2fd63db8, and found = 0011529577fa
+# error as expected = 000baa6b982e, and found = 00091fa0892c
+# error as expected = 0003ee60e619, and found = 0002cf9184be
+# error as expected = 00040d0a7c92, and found = 0005f4256cd1
+# error as expected = 0007364015df, and found = 000308bb877b
+# error as expected = 0009d7e41868, and found = 0010c77892c2
+# error as expected = 0008c0646115, and found = 000ef75a915f
+# error as expected = 000b40de5e75, and found = 000827899ebb
+# error as expected = 0004bb7e4c07, and found = 0005d2abddc7
+# error as expected = 0014226d03ec, and found = 000abcc2900a
+# error as expected = 000f62fb8ab1, and found = 000f552c5455
+# error as expected = 000544f25a41, and found = 000428eeacf1
+# error as expected = 0002b353594b, and found = 000614be2ec7
+# error as expected = 000bc5157e9a, and found = 0007b21077ae
+# error as expected = 0008f854b020, and found = 000a306300e8
+# error as expected = 0009ba61063e, and found = 00054cc59d16
+# error as expected = 0008f0175cbd, and found = 000bb47f88a7
+# error as expected = 0005b173ccb8, and found = 0008b3a4f346
+# error as expected = 0003fce52d99, and found = 00038b9f8d37
+# error as expected = 0018b3eeccfc, and found = 000f361739c7
+# error as expected = 000d733abc38, and found = 00134799e473
+# error as expected = 000094229b2b, and found = 000090a0ae1b
+# error as expected = 000649c6bfe9, and found = 000824bad31d
+# error as expected = 0008d1bfc9f7, and found = 000aabfed8a5
+# error as expected = 0017bd291619, and found = 000bd744fc09
+# error as expected = 00041d975474, and found = 00043ac9dec4
+# error as expected = 0003e6ae0cf7, and found = 00157018aabd
+# error as expected = 000d0afa6980, and found = 000246758f72
+# error as expected = 000273c4ddc5, and found = 00155ece43f1
+# error as expected = 00045cdece6c, and found = 0001cfcc3fcc
+# error as expected = 0001c175e48e, and found = 000162b717bb
+# error as expected = 000c176e6d0f, and found = 00066c07323e
+# error as expected = 0000645c26b8, and found = 000051b0606c
+# error as expected = 000559855d3a, and found = 0005d28fb315
+# error as expected = 0008a4e33c1e, and found = 000a21f3e97d
+# error as expected = 000a7c6a664a, and found = 000e0a662f9c
+# error as expected = 000af2ffcf8a, and found = 0005295c3f24
+# error as expected = 0006e0136427, and found = 0012502d1e27
+# error as expected = 000231aa690b, and found = 00026fab231f
+# error as expected = 000f2d8ca893, and found = 00090d2c6701
+# error as expected = 0007eced3706, and found = 000a590c0a12
+# error as expected = 0000d2f8880b, and found = 0007d11b11ff
+# error as expected = 0005474fa2e7, and found = 00009d60a7bf
+# error as expected = 000f1c87d97f, and found = 001657a03b9d
+# error as expected = 0008756a34f0, and found = 0008ff706a3e
+# error as expected = 000f8dd9694d, and found = 000e7ed5f4e7
+# error as expected = 0004865420a1, and found = 00039db7383f
+# error as expected = 000e255bb606, and found = 000e705a9156
+# error as expected = 001797043482, and found = 001143711b0d
+# error as expected = 0004cb3143f6, and found = 0008550196f4
+# error as expected = 0007f663eb07, and found = 000f1d92b4ab
+# error as expected = 00049c5961cb, and found = 000745d4dddc
+# error as expected = 00027e975fcf, and found = 0000ff565947
+# error as expected = 000bb030339b, and found = 0006138ad09b
+# error as expected = 0002625e35a3, and found = 00055ba4394b
+# error as expected = 0006d7108c42, and found = 0002ee0ca3ee
+# error as expected = 000b3b549cd2, and found = 000d9d8e6b76
+# error as expected = 00039ddf7b26, and found = 000509f9be2e
+# error as expected = 000de6c409ab, and found = 000c48023f0f
+# error as expected = 000fade6fc43, and found = 000a2bebd9b1
+# error as expected = 0008c865de54, and found = 000d40cc873e
+# error as expected = 000528fb1542, and found = 0005aaa6ce24
+# error as expected = 00028d0ba4d4, and found = 0004d294e2cc
+# error as expected = 000b024e87e9, and found = 00058c672fc5
+# error as expected = 000771d72661, and found = 000e6b62a337
+# error as expected = 0008dc6ecc67, and found = 00046ef99157
+# error as expected = 000d134af955, and found = 000ad02dc829
+# error as expected = 0002555c6ac9, and found = 00027eaa16a6
+# error as expected = 0004518ab1e0, and found = 0004d235ef3f
+# error as expected = 000d7f99e21e, and found = 000905152b16
+# error as expected = 00064f1943f8, and found = 000a647133f0
+# error as expected = 000869e21311, and found = 000d5d496c02
+# error as expected = 00035ad14bca, and found = 0006745eb85a
+# error as expected = 000121f9150b, and found = 000053c1c20d
+# error as expected = 0008d46729e4, and found = 0009f90fb869
+# error as expected = 000c0e9975d5, and found = 0007975b7622
+# error as expected = 00063a7b390f, and found = 0011063f8c83
+# error as expected = 00065a097bd1, and found = 000a3455dffd
+# error as expected = 000a84b4fbf2, and found = 00042c57d5d2
+# error as expected = 0003b11f74f9, and found = 000dd4d188cf
+# error as expected = 000ab5adb0e3, and found = 00045b361d2f
+# error as expected = 0008b7a481d9, and found = 000a4e8304c1
+# error as expected = 000385712968, and found = 0003d6a9a430
+# error as expected = 000d0a0d2141, and found = 0004e0f98531
+# error as expected = 000666b302e4, and found = 000b70cffeb4
+# error as expected = 000e5ac61f50, and found = 0009d812b6be
+# error as expected = 000aba7afc8e, and found = 001006c40b6a
+# error as expected = 000858fc823c, and found = 0006da47d194
+# error as expected = 0009088dea54, and found = 000e09250efc
+# error as expected = 00010190a986, and found = 0000c5d8ddaa
+# test is done, found:         101 errors, and           0 correct solutions
+# ** Note: $stop    : DSP_tb.sv(43)
+#    Time: 8151 ns  Iteration: 0  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 43
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:44:12 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:44:12 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:45:40 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:45:40 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:45:43 on Aug 27,2025, Elapsed time: 0:01:41
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:45:43 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000000000000, and found = xxxxxxxxxxxx
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 001b20f5da15
+# error as expected = 00023e58ffe3, and found = 0002699ce67b
+# error as expected = 0016828b2e4a, and found = 00126e2f0aff
+# error as expected = 000a3fc2327c, and found = 001241acdc44
+# error as expected = 000253588b2c, and found = 0001d5f83fa4
+# error as expected = 0016070706e6, and found = 000ea253143d
+# error as expected = 00033eb93e2a, and found = 00154424bb2a
+# error as expected = 00015fa65bd1, and found = ffffc0db4acb
+# error as expected = 00108e8e7ac3, and found = 001cb55fdca4
+# error as expected = 000b2fd63db8, and found = 0011529577fa
+# error as expected = 000baa6b982e, and found = 00091fa0892c
+# error as expected = 0003ee60e619, and found = 0002cf9184be
+# error as expected = 00040d0a7c92, and found = 0005f4256cd1
+# error as expected = 0007364015df, and found = 000308bb877b
+# error as expected = 0009d7e41868, and found = 0010c77892c2
+# error as expected = 0008c0646115, and found = 000ef75a915f
+# error as expected = 000b40de5e75, and found = 000827899ebb
+# error as expected = 0004bb7e4c07, and found = 0005d2abddc7
+# error as expected = 0014226d03ec, and found = 000abcc2900a
+# error as expected = 000f62fb8ab1, and found = 000f552c5455
+# error as expected = 000544f25a41, and found = 000428eeacf1
+# error as expected = 0002b353594b, and found = 000614be2ec7
+# error as expected = 000bc5157e9a, and found = 0007b21077ae
+# error as expected = 0008f854b020, and found = 000a306300e8
+# error as expected = 0009ba61063e, and found = 00054cc59d16
+# error as expected = 0008f0175cbd, and found = 000bb47f88a7
+# error as expected = 0005b173ccb8, and found = 0008b3a4f346
+# error as expected = 0003fce52d99, and found = 00038b9f8d37
+# error as expected = 0018b3eeccfc, and found = 000f361739c7
+# error as expected = 000d733abc38, and found = 00134799e473
+# error as expected = 000094229b2b, and found = 000090a0ae1b
+# error as expected = 000649c6bfe9, and found = 000824bad31d
+# error as expected = 0008d1bfc9f7, and found = 000aabfed8a5
+# error as expected = 0017bd291619, and found = 000bd744fc09
+# error as expected = 00041d975474, and found = 00043ac9dec4
+# error as expected = 0003e6ae0cf7, and found = 00157018aabd
+# error as expected = 000d0afa6980, and found = 000246758f72
+# error as expected = 000273c4ddc5, and found = 00155ece43f1
+# error as expected = 00045cdece6c, and found = 0001cfcc3fcc
+# error as expected = 0001c175e48e, and found = 000162b717bb
+# error as expected = 000c176e6d0f, and found = 00066c07323e
+# error as expected = 0000645c26b8, and found = 000051b0606c
+# error as expected = 000559855d3a, and found = 0005d28fb315
+# error as expected = 0008a4e33c1e, and found = 000a21f3e97d
+# error as expected = 000a7c6a664a, and found = 000e0a662f9c
+# error as expected = 000af2ffcf8a, and found = 0005295c3f24
+# error as expected = 0006e0136427, and found = 0012502d1e27
+# error as expected = 000231aa690b, and found = 00026fab231f
+# error as expected = 000f2d8ca893, and found = 00090d2c6701
+# error as expected = 0007eced3706, and found = 000a590c0a12
+# error as expected = 0000d2f8880b, and found = 0007d11b11ff
+# error as expected = 0005474fa2e7, and found = 00009d60a7bf
+# error as expected = 000f1c87d97f, and found = 001657a03b9d
+# error as expected = 0008756a34f0, and found = 0008ff706a3e
+# error as expected = 000f8dd9694d, and found = 000e7ed5f4e7
+# error as expected = 0004865420a1, and found = 00039db7383f
+# error as expected = 000e255bb606, and found = 000e705a9156
+# error as expected = 001797043482, and found = 001143711b0d
+# error as expected = 0004cb3143f6, and found = 0008550196f4
+# error as expected = 0007f663eb07, and found = 000f1d92b4ab
+# error as expected = 00049c5961cb, and found = 000745d4dddc
+# error as expected = 00027e975fcf, and found = 0000ff565947
+# error as expected = 000bb030339b, and found = 0006138ad09b
+# error as expected = 0002625e35a3, and found = 00055ba4394b
+# error as expected = 0006d7108c42, and found = 0002ee0ca3ee
+# error as expected = 000b3b549cd2, and found = 000d9d8e6b76
+# error as expected = 00039ddf7b26, and found = 000509f9be2e
+# error as expected = 000de6c409ab, and found = 000c48023f0f
+# error as expected = 000fade6fc43, and found = 000a2bebd9b1
+# error as expected = 0008c865de54, and found = 000d40cc873e
+# error as expected = 000528fb1542, and found = 0005aaa6ce24
+# error as expected = 00028d0ba4d4, and found = 0004d294e2cc
+# error as expected = 000b024e87e9, and found = 00058c672fc5
+# error as expected = 000771d72661, and found = 000e6b62a337
+# error as expected = 0008dc6ecc67, and found = 00046ef99157
+# error as expected = 000d134af955, and found = 000ad02dc829
+# error as expected = 0002555c6ac9, and found = 00027eaa16a6
+# error as expected = 0004518ab1e0, and found = 0004d235ef3f
+# error as expected = 000d7f99e21e, and found = 000905152b16
+# error as expected = 00064f1943f8, and found = 000a647133f0
+# error as expected = 000869e21311, and found = 000d5d496c02
+# error as expected = 00035ad14bca, and found = 0006745eb85a
+# error as expected = 000121f9150b, and found = 000053c1c20d
+# error as expected = 0008d46729e4, and found = 0009f90fb869
+# error as expected = 000c0e9975d5, and found = 0007975b7622
+# error as expected = 00063a7b390f, and found = 0011063f8c83
+# error as expected = 00065a097bd1, and found = 000a3455dffd
+# error as expected = 000a84b4fbf2, and found = 00042c57d5d2
+# error as expected = 0003b11f74f9, and found = 000dd4d188cf
+# error as expected = 000ab5adb0e3, and found = 00045b361d2f
+# error as expected = 0008b7a481d9, and found = 000a4e8304c1
+# error as expected = 000385712968, and found = 0003d6a9a430
+# error as expected = 000d0a0d2141, and found = 0004e0f98531
+# error as expected = 000666b302e4, and found = 000b70cffeb4
+# error as expected = 000e5ac61f50, and found = 0009d812b6be
+# error as expected = 000aba7afc8e, and found = 001006c40b6a
+# error as expected = 000858fc823c, and found = 0006da47d194
+# error as expected = 0009088dea54, and found = 000e09250efc
+# error as expected = 00010190a986, and found = 0000c5d8ddaa
+# test is done, found:         101 errors, and           0 correct solutions
+# ** Note: $stop    : DSP_tb.sv(43)
+#    Time: 8161 ns  Iteration: 0  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 43
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:45:53 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:45:53 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:49:39 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:49:39 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:49:42 on Aug 27,2025, Elapsed time: 0:03:59
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:49:42 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# error as expected = 000000000000, and found = xxxxxxxxxxxx
+# error as expected = 0009f1f0e078, and found = ffffb2c28465
+# error as expected = 001601d729c0, and found = 001b20f5da15
+# error as expected = 00023e58ffe3, and found = 0002699ce67b
+# error as expected = 0016828b2e4a, and found = 00126e2f0aff
+# error as expected = 000a3fc2327c, and found = 001241acdc44
+# error as expected = 000253588b2c, and found = 0001d5f83fa4
+# error as expected = 0016070706e6, and found = 000ea253143d
+# error as expected = 00033eb93e2a, and found = 00154424bb2a
+# error as expected = 00015fa65bd1, and found = ffffc0db4acb
+# error as expected = 00108e8e7ac3, and found = 001cb55fdca4
+# error as expected = 000b2fd63db8, and found = 0011529577fa
+# error as expected = 000baa6b982e, and found = 00091fa0892c
+# error as expected = 0003ee60e619, and found = 0002cf9184be
+# error as expected = 00040d0a7c92, and found = 0005f4256cd1
+# error as expected = 0007364015df, and found = 000308bb877b
+# error as expected = 0009d7e41868, and found = 0010c77892c2
+# error as expected = 0008c0646115, and found = 000ef75a915f
+# error as expected = 000b40de5e75, and found = 000827899ebb
+# error as expected = 0004bb7e4c07, and found = 0005d2abddc7
+# error as expected = 0014226d03ec, and found = 000abcc2900a
+# error as expected = 000f62fb8ab1, and found = 000f552c5455
+# error as expected = 000544f25a41, and found = 000428eeacf1
+# error as expected = 0002b353594b, and found = 000614be2ec7
+# error as expected = 000bc5157e9a, and found = 0007b21077ae
+# error as expected = 0008f854b020, and found = 000a306300e8
+# error as expected = 0009ba61063e, and found = 00054cc59d16
+# error as expected = 0008f0175cbd, and found = 000bb47f88a7
+# error as expected = 0005b173ccb8, and found = 0008b3a4f346
+# error as expected = 0003fce52d99, and found = 00038b9f8d37
+# error as expected = 0018b3eeccfc, and found = 000f361739c7
+# error as expected = 000d733abc38, and found = 00134799e473
+# error as expected = 000094229b2b, and found = 000090a0ae1b
+# error as expected = 000649c6bfe9, and found = 000824bad31d
+# error as expected = 0008d1bfc9f7, and found = 000aabfed8a5
+# error as expected = 0017bd291619, and found = 000bd744fc09
+# error as expected = 00041d975474, and found = 00043ac9dec4
+# error as expected = 0003e6ae0cf7, and found = 00157018aabd
+# error as expected = 000d0afa6980, and found = 000246758f72
+# error as expected = 000273c4ddc5, and found = 00155ece43f1
+# error as expected = 00045cdece6c, and found = 0001cfcc3fcc
+# error as expected = 0001c175e48e, and found = 000162b717bb
+# error as expected = 000c176e6d0f, and found = 00066c07323e
+# error as expected = 0000645c26b8, and found = 000051b0606c
+# error as expected = 000559855d3a, and found = 0005d28fb315
+# error as expected = 0008a4e33c1e, and found = 000a21f3e97d
+# error as expected = 000a7c6a664a, and found = 000e0a662f9c
+# error as expected = 000af2ffcf8a, and found = 0005295c3f24
+# error as expected = 0006e0136427, and found = 0012502d1e27
+# error as expected = 000231aa690b, and found = 00026fab231f
+# error as expected = 000f2d8ca893, and found = 00090d2c6701
+# error as expected = 0007eced3706, and found = 000a590c0a12
+# error as expected = 0000d2f8880b, and found = 0007d11b11ff
+# error as expected = 0005474fa2e7, and found = 00009d60a7bf
+# error as expected = 000f1c87d97f, and found = 001657a03b9d
+# error as expected = 0008756a34f0, and found = 0008ff706a3e
+# error as expected = 000f8dd9694d, and found = 000e7ed5f4e7
+# error as expected = 0004865420a1, and found = 00039db7383f
+# error as expected = 000e255bb606, and found = 000e705a9156
+# error as expected = 001797043482, and found = 001143711b0d
+# error as expected = 0004cb3143f6, and found = 0008550196f4
+# error as expected = 0007f663eb07, and found = 000f1d92b4ab
+# error as expected = 00049c5961cb, and found = 000745d4dddc
+# error as expected = 00027e975fcf, and found = 0000ff565947
+# error as expected = 000bb030339b, and found = 0006138ad09b
+# error as expected = 0002625e35a3, and found = 00055ba4394b
+# error as expected = 0006d7108c42, and found = 0002ee0ca3ee
+# error as expected = 000b3b549cd2, and found = 000d9d8e6b76
+# error as expected = 00039ddf7b26, and found = 000509f9be2e
+# error as expected = 000de6c409ab, and found = 000c48023f0f
+# error as expected = 000fade6fc43, and found = 000a2bebd9b1
+# error as expected = 0008c865de54, and found = 000d40cc873e
+# error as expected = 000528fb1542, and found = 0005aaa6ce24
+# error as expected = 00028d0ba4d4, and found = 0004d294e2cc
+# error as expected = 000b024e87e9, and found = 00058c672fc5
+# error as expected = 000771d72661, and found = 000e6b62a337
+# error as expected = 0008dc6ecc67, and found = 00046ef99157
+# error as expected = 000d134af955, and found = 000ad02dc829
+# error as expected = 0002555c6ac9, and found = 00027eaa16a6
+# error as expected = 0004518ab1e0, and found = 0004d235ef3f
+# error as expected = 000d7f99e21e, and found = 000905152b16
+# error as expected = 00064f1943f8, and found = 000a647133f0
+# error as expected = 000869e21311, and found = 000d5d496c02
+# error as expected = 00035ad14bca, and found = 0006745eb85a
+# error as expected = 000121f9150b, and found = 000053c1c20d
+# error as expected = 0008d46729e4, and found = 0009f90fb869
+# error as expected = 000c0e9975d5, and found = 0007975b7622
+# error as expected = 00063a7b390f, and found = 0011063f8c83
+# error as expected = 00065a097bd1, and found = 000a3455dffd
+# error as expected = 000a84b4fbf2, and found = 00042c57d5d2
+# error as expected = 0003b11f74f9, and found = 000dd4d188cf
+# error as expected = 000ab5adb0e3, and found = 00045b361d2f
+# error as expected = 0008b7a481d9, and found = 000a4e8304c1
+# error as expected = 000385712968, and found = 0003d6a9a430
+# error as expected = 000d0a0d2141, and found = 0004e0f98531
+# error as expected = 000666b302e4, and found = 000b70cffeb4
+# error as expected = 000e5ac61f50, and found = 0009d812b6be
+# error as expected = 000aba7afc8e, and found = 001006c40b6a
+# error as expected = 000858fc823c, and found = 0006da47d194
+# error as expected = 0009088dea54, and found = 000e09250efc
+# error as expected = 00010190a986, and found = 0000c5d8ddaa
+# test is done, found:         101 errors, and           0 correct solutions
+# ** Note: $stop    : DSP_tb.sv(42)
+#    Time: 8160 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 42
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:49:52 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:49:52 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 17:56:29 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 17:56:29 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 17:56:32 on Aug 27,2025, Elapsed time: 0:06:50
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 17:56:32 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# test is done, found:           0 errors, and         101 correct solutions
+# ** Note: $stop    : DSP_tb.sv(42)
+#    Time: 8160 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 42
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 17:56:42 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 17:56:42 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:05:49 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 18:05:49 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:05:53 on Aug 27,2025, Elapsed time: 0:09:21
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 18:05:53 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# test is done, found:           0 errors, and        1001 correct solutions
+# ** Note: $stop    : DSP_tb.sv(41)
+#    Time: 80160 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 41
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:06:03 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:06:03 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 18:13:09 on Aug 27,2025
+# vlog -reportprogress 300 DSP.v DSP_tb.sv "+cover" -covercells 
+# -- Compiling module DSP
+# -- Compiling module DSP_tb
+# 
+# Top level modules:
+# 	DSP_tb
+# End time: 18:13:09 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Saving coverage database on exit...
+# End time: 18:13:13 on Aug 27,2025, Elapsed time: 0:07:20
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.DSP_tb -coverage 
+# Start time: 18:13:13 on Aug 27,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading work.DSP_tb(fast)
+# Loading work.DSP(fast)
+# test is done, found:           0 errors, and         101 correct solutions
+# ** Note: $stop    : DSP_tb.sv(41)
+#    Time: 8160 ns  Iteration: 1  Instance: /DSP_tb
+# Break in Module DSP_tb at DSP_tb.sv line 41
+# QuestaSim-64 vcover 2021.1 Coverage Utility 2021.01 Jan 19 2021
+# Start time: 18:13:26 on Aug 27,2025
+# vcover report DSP_tb.ucdb -details -annotate -all -output coverage.txt 
+# End time: 18:13:26 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+quit
+# Saving coverage database on exit...
+# End time: 18:24:42 on Aug 27,2025, Elapsed time: 0:11:29
+# Errors: 0, Warnings: 0

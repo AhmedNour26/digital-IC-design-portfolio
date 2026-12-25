@@ -1,0 +1,244 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /config_tb/DUT
+=== Design Unit: work.config_reg
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         76        76         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /config_tb/DUT --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                      address[0-2]           1           1                              100.00 
+                                               clk           1           1                              100.00 
+                                     data_in[0-15]           1           1                              100.00 
+                                    data_out[15-0]           1           1                              100.00 
+                                             reset           1           1                              100.00 
+                                             write           1           1                              100.00 
+
+Total Node Count     =         38 
+Toggled Node Count   =         38 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (76 of 76 bins)
+
+=================================================================================
+=== Instance: /config_tb
+=== Design Unit: work.config_tb
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /config_tb
+NOTE: The modification timestamp for source file 'config_tb.sv' has been altered since compilation.
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File config_tb.sv
+------------------------------------IF Branch------------------------------------
+    86                                       152     Count coming in to IF
+    86              1                         97         if (te != td) begin
+    90              1                         55             errors++;
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /config_tb --
+NOTE: The modification timestamp for source file 'config_tb.sv' has been altered since compilation.
+
+  File config_tb.sv
+----------------Focused Condition View-------------------
+Line       86 Item    1  (te != td)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+  (te != td)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (te != td)_0          -                             
+  Row   2:          1  (te != td)_1          -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      54        54         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /config_tb --
+NOTE: The modification timestamp for source file 'config_tb.sv' has been altered since compilation.
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File config_tb.sv
+    1                                                module config_tb;
+    2                                                    bit clk;
+    3                                                    bit reset;
+    4                                                    bit write;
+    5                                                    bit [15:0] data_in;
+    6                                                    bit [2:0] address;
+    7                                                    logic [15:0] data_out;
+    8                                                
+    9                                                    typedef enum {adc0_reg, adc1_reg, temp_sensor0_reg, temp_sensor1_reg, analog_test, digital_test, amp_gain, digital_config} reg_t;
+    10                                               
+    11                                                   bit [15:0] reset_assoc[string];
+    12                                                   int errors = 0, corrects = 0;
+    13                                                   reg_t reg1;
+    14                                               
+    15                                                   config_reg DUT (
+    16                                                       .clk(clk),
+    17                                                       .reset(reset),
+    18                                                       .write(write),
+    19                                                       .data_in(data_in),
+    20                                                       .address(address),
+    21                                                       .data_out(data_out)
+    22                                                   );
+    23                                               
+    24                                                   initial begin
+    25              1                          1             clk = 0;
+    26              1                          1             forever begin
+    27              1                        581                 #1 clk = ~clk;
+    27              2                        580     
+    28                                                       end
+    29                                                   end
+    30                                               
+    31                                                   initial begin
+    32              1                          1         reset_assoc["ADC0_REG"] = 16'hFFFF;
+    33              1                          1         reset_assoc["ADC1_REG"] = 16'h0;
+    34              1                          1         reset_assoc["TEMP_SENSOR0_REG"] = 16'h0;
+    35              1                          1         reset_assoc["TEMP_SENSOR1_REG"] = 16'h0;
+    36              1                          1         reset_assoc["ANALOG_TEST"] = 16'hABCD;
+    37              1                          1         reset_assoc["DIGITAL_TEST"] = 16'h0;
+    38              1                          1         reset_assoc["AMP_GAIN"] = 16'h0;
+    39              1                          1         reset_assoc["DIGITAL_CONFIG"] = 16'h1;
+    40                                               
+    41                                                   //CONFIG_1
+    42              1                          1         assert_reset();
+    43                                               
+    44                                                   //CONFIG_2
+    45              1                          1         write = 1;
+    46                                                   
+    47              1                          1         for (int i=0;i<8;i++) begin
+    47              2                          8     
+    48              1                          8             address = reg1;
+    49              1                          8             data_in = 16'hFFFF;
+    50              1                          8             @(negedge clk);
+    51              1                          8             reg1 = reg1.next;
+    52                                                   end
+    53                                               
+    54              1                          1         write = 0;
+    55                                               
+    56              1                          1         for (int i=0;i<8;i++) begin
+    56              2                          8     
+    57              1                          8             address = reg1;
+    58              1                          8             check(reg1.name, 16'hFFFF, data_out);
+    59              1                          8             reg1 = reg1.next;
+    60                                                   end
+    61                                               
+    62                                                   //CONFIG_1
+    63              1                          1         assert_reset();
+    64                                               
+    65                                                   //CONFIG_3
+    66                                               
+    67              1                          1         for (int i=0;i<8;i++) begin
+    67              2                          8     
+    68              1                          8             for (int j=0;j<16;j++) begin
+    68              2                        128     
+    69              1                        128                 address = reg1;
+    70              1                        128                 data_in = 0;
+    71              1                        128                 data_in[j]=1;
+    72              1                        128                 write = 1;
+    73              1                        128                 @(negedge clk);
+    74              1                        128                 write = 0;
+    75              1                        128                 check(reg1.name, data_in, data_out);
+    76              1                        128                 reg1 = reg1.next;
+    77                                                       end 
+    78                                                   end 
+    79                                               
+    80              1                          1         $display("test done and found error = %d and correct = %d", errors, corrects);
+    81              1                          1         $stop;
+    82                                               end 
+    83                                               
+    84                                               task check(input string reg_now, input bit [15:0] te, td);
+    85              1                        152         @(negedge clk);
+    86                                                   if (te != td) begin
+    87              1                         97             $display("%s: ",reg_now);
+    88              1                         97             $display("ii. Expected Behavior: Read %h",te);
+    89                                                       $display("iii. Observed Behavior: Read %h",td);
+    90                                                       errors++;
+    91              1                         55         end
+    92                                                   else
+    93                                                       corrects++;
+    94                                               endtask 
+    95              1                          2     
+    96              1                          2     task assert_reset;
+    97              1                          2         reset = 0; 
+    98              1                          2         #3;
+    98              2                         16     
+    99              1                         16         reset = 1;
+    100             1                         16         for (int i=0;i<reg1.last+1;i++) begin
+    101             1                         16             address = reg1;
+    102                                                      check(reg1.name, reset_assoc[reg1.name], data_out);
+    103             1                          2             reg1 = reg1.next;
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        212       108       104    50.94%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /config_tb --
+
+                                              Node      1H->0L      0L->1H                          "Coverage"
+                                              ---------------------------------------------------------------
+                                      address[0-2]           1           1                              100.00 
+                                               clk           1           1                              100.00 
+                                     corrects[0-4]           1           1                              100.00 
+                                       corrects[5]           0           1                               50.00 
+                                    corrects[6-31]           0           0                                0.00 
+                                     data_in[0-15]           1           1                              100.00 
+                                    data_out[0-15]           1           1                              100.00 
+                                       errors[0-5]           1           1                              100.00 
+                                         errors[6]           0           1                               50.00 
+                                      errors[7-31]           0           0                                0.00 
+                                              reg1               ENUM type       Value       Count 
+                                                                  adc0_reg           1      100.00 
+                                                                  adc1_reg           1      100.00 
+                                                          temp_sensor0_reg           1      100.00 
+                                                          temp_sensor1_reg           1      100.00 
+                                                               analog_test           1      100.00 
+                                                              digital_test           1      100.00 
+                                                                  amp_gain           1      100.00 
+                                                            digital_config           1      100.00 
+                                             reset           1           1                              100.00 
+                                             write           1           1                              100.00 
+
+Total Node Count     =        110 
+Toggled Node Count   =         57 
+Untoggled Node Count =         53 
+
+Toggle Coverage      =      50.94% (108 of 212 bins)
+
+
+Total Coverage By Instance (filtered view): 90.97%
+
